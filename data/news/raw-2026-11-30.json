@@ -1,0 +1,482 @@
+{
+"fetched": "2026-11-29T20:30:03.660592+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 25",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 11",
+"The Conversation: 10",
+"澳联储 RBA: 0",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 4",
+"维州州长新闻稿: 失败 ParseError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "Conditions 'likely to intensify' Flinders Island fire today",
+"link": "https://www.abc.net.au/news/2026-11-30/tas-flinders-island-fire-latest-volunteers/107440962",
+"when": "2026-11-29T20:28:47+00:00",
+"desc": "After 12 days, fire officers and volunteers on Flinders Island have managed to control 75 per cent of the fire's perimeter but conditions are forecast to worsen today.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Jess Wilson on notice to honour promise to restore trains to Mildura and Horsham",
+"link": "https://www.abc.net.au/news/2026-11-30/costings-may-derail-passenger-train-pledge-jess-wilson-nationals/107439642",
+"when": "2026-11-29T20:24:35+00:00",
+"desc": "One of the newly elected government's key promises was to return passenger trains to the Wimmera Mallee but there are concerns the pledge was not accurately costed.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "'Jinxed' Russell suffers more bad luck as Antonelli offers to let him win",
+"link": "https://www.abc.net.au/news/2026-11-30/george-russell-loses-to-kimi-antonelli-in-qatar/107441060",
+"when": "2026-11-29T20:21:33+00:00",
+"desc": "George Russell's disappointing 2026 F1 season is encapsulated by the Qatar Grand Prix, where bad luck left him watching his teammate win another race.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Live: Plibersek defends Labor's record after backbench senator takes aim at tax changes",
+"link": "https://www.abc.net.au/news/2026-11-30/federal-politics-live-blog-november-30/107435324",
+"when": "2026-11-29T20:14:46+00:00",
+"desc": "Labor frontbencher Tanya Plibersek has dismissed criticism from a backbench senator over the government's tax changes. Follow live.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Wet weather to move north cooling SEQ as summer nears",
+"link": "https://www.abc.net.au/news/2026-11-30/weather-rain-central-qld-reprieve-seq/107439764",
+"when": "2026-11-29T20:02:46+00:00",
+"desc": "South-east Queenslanders are set to get a break from persistent wet weather as storms move north of the Sunshine Coast into central Queensland.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Live: Wall Street extends its rally supported by AI rebound, ASX set to gain",
+"link": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418",
+"when": "2026-11-29T19:52:42+00:00",
+"desc": "Wall Street capped off a solid week's rebound with another AI-driven spurt, while the ASX should extend its winning streak. Follow the day's events and insights from our business reporters on the ABC ",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Morning Mail: Angus Taylor looks to scale up Victoria victory; NT pushes back on datacentres; and could Australia shut the door to refugees?",
+"link": "https://www.theguardian.com/australia-news/2026/nov/30/morning-mail-monday-ntwnfb",
+"when": "2026-11-29T19:50:25+00:00",
+"desc": "Want to get this in your inbox every weekday? Sign up for the Morning Mail here , and finish your day with our Politics, really newsletter . Good morning. After the Victorian Liberals’ election triump",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "More women opting for apartments for extra security, experts say",
+"link": "https://www.abc.net.au/news/2026-11-30/qld-housing-apartments-crime-safety/107418730",
+"when": "2026-11-29T19:44:40+00:00",
+"desc": "Homebuyers are looking to buy apartments rather than houses for extra security and safety amid crime concerns.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Businesses reap benefits of new Powerhouse as visitors turn out in droves",
+"link": "https://www.abc.net.au/news/2026-11-30/powerhouse-parramatta-financial-boost-for-local-businesses/107438278",
+"when": "2026-11-29T19:32:48+00:00",
+"desc": "Visitor numbers at Sydney's new museum have \"exceeded expectations\", and nearby businesses report a noticeable economic boost.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Kidnapped by Islamic State as a child, Kristina survived and built a life in Australia. Will the nation turn its back on refugees like her?",
+"link": "https://www.theguardian.com/australia-news/2026/nov/30/kristina-escaped-isis-australia-one-nation-refugee-policy-ntwnfb",
+"when": "2026-11-29T19:23:57+00:00",
+"desc": "Advocates fear for loved ones stuck in conflict zones overseas as One Nation pushes to slash refugee intake by 90% and Coalition pledges to halve it Get our daily political email , free app or daily n",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Israeli 'unity government' doubtful after Netanyahu and Eisenkot meet",
+"link": "https://www.abc.net.au/news/2026-11-30/netanyahu-eisenkot-meeting-israel/107440948",
+"when": "2026-11-29T19:14:58+00:00",
+"desc": "Gadi Eisenkot appears to reject the idea of sharing the prime ministership with Benjamin Netanyahu after a two-hour meeting, as negotiations to form a new government in Israel continue.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "The soil gives us food, clothing and clean air. But no international treaty protects it",
+"link": "https://theconversation.com/the-soil-gives-us-food-clothing-and-clean-air-but-no-international-treaty-protects-it-296949",
+"when": "2026-11-29T19:14:20+00:00",
+"desc": "A single teaspoon of soil holds more living organisms than there are people on Earth.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "What happens when one rogue kid tells other children the truth about Santa",
+"link": "https://theconversation.com/what-happens-when-one-rogue-kid-tells-other-children-the-truth-about-santa-297651",
+"when": "2026-11-29T19:14:08+00:00",
+"desc": "Some children are captivated by Santa’s magic, others are beginning to question it. Some have moved beyond believing altogether.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "France scores after full-time to win epic Test rugby final over Springboks",
+"link": "https://www.abc.net.au/news/2026-11-30/france-defeat-south-africa-springboks-nations-championship-final/107439860",
+"when": "2026-11-29T19:13:14+00:00",
+"desc": "France defeats South Africa to win the inaugural Nations Championship, claiming victory in an epic final 40–34.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "‘You can fake anything nowadays’: new study unpacks assumptions about online news",
+"link": "https://theconversation.com/you-can-fake-anything-nowadays-new-study-unpacks-assumptions-about-online-news-297503",
+"when": "2026-11-29T19:09:07+00:00",
+"desc": "Paying attention to people’s assumptions about online news and interrogating them can help tackle the problem of misinformation.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Proposed changes will give super funds more flexibility. What does it mean for your super?",
+"link": "https://theconversation.com/proposed-changes-will-give-super-funds-more-flexibility-what-does-it-mean-for-your-super-296943",
+"when": "2026-11-29T19:08:12+00:00",
+"desc": "Treasurer Jim Chalmers wants super funds to be able to invest up to 5% in riskier long-term bets in housing and clean energy.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Smelter owner seeks billions in one of biggest taxpayer handouts ever",
+"link": "https://www.abc.net.au/news/2026-11-30/smelter-owner-nyrstar-asks-for-billions-in-funding/107436926",
+"when": "2026-11-29T18:57:03+00:00",
+"desc": "SA Treasurer Tom Koutsantonis says there has been a request for taxpayers to fork out billions of dollars to expand and subsidise Nyrstar's ongoing operations in Australia.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Employers which failed workplace gender reporting laws named",
+"link": "https://www.abc.net.au/news/2026-11-30/employers-which-failed-workplace-gender-reporting-laws-named/107434770",
+"when": "2026-11-29T18:51:27+00:00",
+"desc": "Employers with 100 or more staff must report key statistics each year to the Workplace Gender Equality Agency but this year's list could be the last in its current form following a recommendation from",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Father learns of son's fatal crash through tracking app",
+"link": "https://www.abc.net.au/news/2026-11-30/four-teenagers-killed-lockyer-valley-car-crash-tracking-app/107440218",
+"when": "2026-11-29T18:48:55+00:00",
+"desc": "Paul Woodward experiences every parent's worst nightmare when the Life360 app alerts him that his son was in a crash.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "New exhibition to celebrate blend of German heritage and Indigenous culture",
+"link": "https://www.abc.net.au/news/2026-11-30/new-nt-exhibition-hermannsburg-choir-lutheran-german-mission/107341842",
+"when": "2026-11-29T18:30:00+00:00",
+"desc": "Almost 150 years after the arrival of German Lutheran missionaries in a Central Australian First Nations community, their hymns continue to be sung in the local language. Now, a new exhibition tells t",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Self-playing pianos and sentient robots: inside a new kind of exhibition",
+"link": "https://www.abc.net.au/news/2026-11-30/philippe-parreno-mca-exhibition-summer-2026/107434266",
+"when": "2026-11-29T18:30:00+00:00",
+"desc": "Influential French artist Philippe Parreno uses data-driven elements to create spectacular and dynamic exhibitions.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Are you as master of the past? Take the history quiz",
+"link": "https://www.abc.net.au/news/2026-11-30/this-week-in-history-quiz-november-30/106922728",
+"when": "2026-11-29T18:30:00+00:00",
+"desc": "This week we'll test you on Ed Sheeran, a giant telescope and beer brewing laws.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "How much do you really need to retire?",
+"link": "https://www.abc.net.au/news/2026-11-30/how-much-do-you-really-need-to-retire/107439620",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "A new survey provides advice on how much money you need to retire. But it's rarely a one-size-fits-all solution.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Young people choose trade, healthcare jobs in age of AI",
+"link": "https://www.abc.net.au/news/2026-11-30/picking-a-career-in-the-age-of-ai/107390158",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "It has always been hard for young people to decide what career to pursue, but AI is making that even harder.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Soon after Nepal's floods, children began to disappear",
+"link": "https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "In Nepal, houses remain caked in mud from the devastating floods, but more sinister actions are now afoot as human traffickers look to take advantage.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Victorian election loss should have federal bosses shaking",
+"link": "https://www.abc.net.au/news/2026-11-30/labor-loss-victoria-election/107439898",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "The Liberal Party's landslide victory is something federal Labor should ignore at its own peril.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Chatrooms teaching men to rape are thriving inside a digital 'blind spot'",
+"link": "https://www.abc.net.au/news/2026-11-30/online-rape-academies-hiding-in-plain-sight/107337218",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "Almost two years after the Gisèle Pelicot case, online chatrooms are full of husbands and partners discussing how to render the women in their lives unconscious and ready to be raped by strangers.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Tiny inner-city 1960s time capsule sells $205k over reserve",
+"link": "https://www.realestate.com.au/news/tiny-innercity-1960s-time-capsule-sells-205k-over-reserve/",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "A tiny inner-city 1960s time capsule has attracted 19 registered bidders and sold $205k over reserve at auction. The post Tiny inner-city 1960s time capsule sells $205k over reserve appeared first on ",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "$1.85m African-inspired rammed earth Korobeit home hits market",
+"link": "https://www.realestate.com.au/news/185m-africaninspired-rammed-earth-korobeit-home-hits-market/",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "Inspired by travels in Africa and built with locally quarried rammed earth, this Victorian retreat is chasing up to $1.85m. The post $1.85m African-inspired rammed earth Korobeit home hits market appe",
+"cat": "墨尔本"
+},
+{
+"src": "realestate 新闻",
+"title": "Hawthorn home smashes reserve by $1.3m to fetch $7.735m",
+"link": "https://www.realestate.com.au/news/hawthorn-home-smashes-reserve-by-13m-to-fetch-7735m/",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "Melbourne posts its weakest spring auction finale on record, yet one five-bedroom Hawthorn home fetches more than double the city’s next best sale. The post Hawthorn home smashes reserve by $1.3m to f",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Workers earning under $80,000 priced out of every Brisbane suburb, data reveals",
+"link": "https://www.realestate.com.au/news/workers-earning-under-80000-priced-out-of-every-brisbane-suburb-data-reveals/",
+"when": "2026-11-29T18:00:00+00:00",
+"desc": "New analysis shows Queensland workers in 23 common jobs are locked out of every suburbs across the capital. The post Workers earning under $80,000 priced out of every Brisbane suburb, data reveals app",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "NZ study: why people with borderline personality disorder face higher risk of death",
+"link": "https://theconversation.com/nz-study-why-people-with-borderline-personality-disorder-face-higher-risk-of-death-296686",
+"when": "2026-11-29T17:41:54+00:00",
+"desc": "A study of more than 10,000 New Zealanders reveals a troubling death toll, pointing to gaps in both physical and mental healthcare.",
+"cat": "生活"
+},
+{
+"src": "卫报澳洲",
+"title": "Chris Moseley obituary",
+"link": "https://www.theguardian.com/education/2026/nov/29/chris-moseley-obituary",
+"when": "2026-11-29T17:21:14+00:00",
+"desc": "My friend Chris Moseley, who has died aged 76 after living with chronic heart disease, had three great interests in life: vintage cars, vinyl records and the structure of languages. It was as a lingui",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Marsh century not enough as England seal T20 series with seven-run victory",
+"link": "https://www.abc.net.au/news/2026-11-30/england-defeats-australia-by-seven-runs-in-fourth-t20/107440840",
+"when": "2026-11-29T15:54:32+00:00",
+"desc": "Mitch Marsh took three weeks of frustration out on England's bowlers with a 49-ball century, but it still was not enough to save Australia from a seven-run loss and T20 series defeat at the SCG.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Miller bows out of MotoGP as retiring world champion puts on one last show",
+"link": "https://www.abc.net.au/news/2026-11-30/jack-miller-marc-marquez-final-motogp-race/107439866",
+"when": "2026-11-29T15:12:22+00:00",
+"desc": "Australian Jack Miller's MotoGP career comes to an end, with the Queenslander finishing 20th in his final grand prix.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Piastri provides trademark humour as he claims another F1 podium in Qatar",
+"link": "https://www.abc.net.au/news/2026-11-30/f1-live-qatar-grand-prix-oscar-piastri-george-russell/106998758",
+"when": "2026-11-29T14:25:14+00:00",
+"desc": "Oscar Piastri has finished third in the F1 Qatar Grand Prix, as world champion Kimi Antonelli claimed his 10th win of the season. Follow live.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+"link": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
+"when": "2026-11-29T14:00:14+00:00",
+"desc": "Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house Live votes tracker, map and seat counts Get our daily political email , fre",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+"link": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+"when": "2026-11-29T14:00:14+00:00",
+"desc": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government Beleaguered federal Liberals say Jess Wilson’s victory in ",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+"link": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+"when": "2026-11-29T14:00:13+00:00",
+"desc": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine Get our daily political email , free app or daily news",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "Political skeletons, pent-up wrath and a crumbling base: how Labor’s Victorian empire came crashing down | Paul Strangio",
+"link": "https://www.theguardian.com/commentisfree/2026/nov/30/political-skeletons-pent-up-wrath-and-a-crumbling-base-how-labors-victorian-empire-came-crashing-down",
+"when": "2026-11-29T14:00:13+00:00",
+"desc": "The mind-bending defeat of Ben Carroll on Saturday shows that we are in an age of political insurgency, and no government, including Jess Wilson’s, is far from besiegement Full report: Ben Carroll con",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Saudi Arabia says the Yemen war could end tomorrow if Houthis accept plan",
+"link": "https://www.abc.net.au/news/2026-11-29/saudi-coalition-says-war-could-end-tomorrow/107440420",
+"when": "2026-11-29T12:32:47+00:00",
+"desc": "Saudi-led Coalition spokesperson Major General Turki al-Maliki says if the Houthis agree to the road map set by the Yemeni government, the conflict will end almost immediately.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'I will always be the Antichrist': Beach Boys co-founder Mike Love, who clashed with Brian Wilson, dies at 85",
+"link": "https://www.abc.net.au/news/2026-11-29/mike-love-beach-boys-founder-and-vocalist-dies-at-85/107440244",
+"when": "2026-11-29T09:29:48+00:00",
+"desc": "Love helped form the Beach Boys with three of his cousins and their friend Al Jardine in California in 1961 before going on to sing and co-write hits including Good Vibrations, California Girls and Ko",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'Humbled' Labor giants weigh in as Victorian opposition remains unclear",
+"link": "https://www.abc.net.au/news/2026-11-29/victorian-election-count-continues-coalition-historic-victory/107439982",
+"when": "2026-11-29T07:37:34+00:00",
+"desc": "Former Victorian Labor premiers Daniel Andrews and Jacinta Allan have congratulated the new Coalition government and premier Jess Wilson on a landslide victory.",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "What does Victoria's election mean for politics in the state – video",
+"link": "https://www.theguardian.com/global/video/2026/nov/29/what-does-victorias-election-mean-for-politics-in-the-state-video",
+"when": "2026-11-29T06:58:11+00:00",
+"desc": "After 12 years in opposition, the Coalition led by Jess Wilson has won power in Victoria. But its victory is also a story about the collapse of the Labor party. Victoria state correspondent Benita Kol",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Patients of 'invisible' illness call for treatments to be subsidised",
+"link": "https://www.abc.net.au/news/2026-11-29/calls-for-disease-treatment-to-be-added-to-pbs/107415732",
+"when": "2026-11-29T06:13:59+00:00",
+"desc": "A Victorian firefighter has struggled so much with the cost of Sjögren's disease that he has considered selling the family home.",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "Labor’s doomsday in Victoria: is Albanese next? – Back to Back Barries video",
+"link": "https://www.theguardian.com/australia-news/video/2026/nov/29/labors-doomsday-in-victoria-is-albanese-next-back-to-back-barries-video",
+"when": "2026-11-29T05:38:09+00:00",
+"desc": "Barrie and Tony examine Labor’s ‘catastrophic wipeout’ in Victoria after what both hosts agree is an election result for the ages. The Barries discuss the many lessons learned from the Coalition’s mas",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "One Nation in Victoria managed a strong primary vote, but few lower house seats to show for it",
+"link": "https://theconversation.com/one-nation-in-victoria-managed-a-strong-primary-vote-but-few-lower-house-seats-to-show-for-it-296499",
+"when": "2026-11-29T05:04:51+00:00",
+"desc": "One Nation’s night shows how a strong primary vote can fall short in delivering electoral success in the lower house. Its real test now is the upper house.",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "Labor’s wipeout in Victoria is diabolical for Anthony Albanese. His job to turn around voters begins today | Michael Rowland",
+"link": "https://www.theguardian.com/commentisfree/2026/nov/29/labors-wipeout-in-victoria-is-diabolical-for-anthony-albanese-his-job-to-turn-around-voters-begins-today",
+"when": "2026-11-29T03:44:41+00:00",
+"desc": "The PM faces a herculean task of asking disgruntled voters to perform an electoral somersault in 17 months time. He has no time to waste, writes Michael Rowland Live votes tracker, map and seat counts",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "A ‘loveless landslide’ and a government vanquished – the Victorian election reveals our changing political landscape",
+"link": "https://theconversation.com/a-loveless-landslide-and-a-government-vanquished-the-victorian-election-reveals-our-changing-political-landscape-293536",
+"when": "2026-11-29T03:40:03+00:00",
+"desc": "The Coalition’s thumping win with a barely-changed primary vote shows just how much the political landscape has changed in Australia.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "WA's quarantine camp to become minimum-security jail",
+"link": "https://www.abc.net.au/news/2026-11-29/wa-bullsbrook-quarantine-facility-prison/107439780",
+"when": "2026-11-29T03:21:33+00:00",
+"desc": "The 500-bed Bullsbrook facility was used for the hantavirus-hit cruise ship passengers earlier this year but has largely sat dormant since it was built during the COVID era.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "13th person charged over alleged group bashing during Gold Coast schoolies",
+"link": "https://www.abc.net.au/news/2026-11-29/thirteenth-person-charged-gold-coast-schoolies-alleged-bashing/107439826",
+"when": "2026-11-29T02:18:29+00:00",
+"desc": "An 18-year-old man has been charged over the alleged group attack, which left a 15-year-old on life support.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Six dead, multiple people in hospital after three horror crashes in Qld",
+"link": "https://www.abc.net.au/news/2026-11-29/multiple-dead-in-qld-horror-crashes/107439554",
+"when": "2026-11-29T01:28:59+00:00",
+"desc": "Six people have died and there are fears for four with serious injuries after a spate of crashes on Queensland roads in the past 24 hours.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Father's suspicious death unravelled a daughter's 14-month murder secret",
+"link": "https://www.abc.net.au/news/2026-11-29/raelene-polymiadis-parent-murder-undetected/107229808",
+"when": "2026-11-28T20:48:02+00:00",
+"desc": "Raelene Polymiadis murdered her mother in March 2022, but it wasn't until after her father also died from \"insulin toxicity\" that police discovered her crimes.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "A possible Xi successor is gone as 'death watch' grips Chinese politics",
+"link": "https://www.abc.net.au/news/2026-11-29/chen-jining-corruption-probe-ends-possible-xi-jinping-succession/107429840",
+"when": "2026-11-28T18:00:00+00:00",
+"desc": "Chen Jining is an environmental scientist who was touted by some as China's next president. Now he's facing a corruption probe as questions swirl about what Xi Jinping's anti-corruption crackdown mean",
+"cat": "中澳"
+},
+{
+"src": "卫报澳洲",
+"title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
+"link": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
+"when": "2026-11-28T13:31:11+00:00",
+"desc": "Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success Full report: Victorian Coalition wins majority government as Labor suffe",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "View from The Hill: Victoria’s message to federal Labor – voters can turn on a dime",
+"link": "https://theconversation.com/view-from-the-hill-victorias-message-to-federal-labor-voters-can-turn-on-a-dime-297275",
+"when": "2026-11-28T12:27:00+00:00",
+"desc": "Victorians have delivered a savage indictment of a government they grew to hate, only four years after giving it an increased majority.",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "Coalition wins thumping majority at Victorian election as Labor and Greens in contest for opposition status",
+"link": "https://theconversation.com/coalition-wins-thumping-majority-at-victorian-election-as-labor-and-greens-in-contest-for-opposition-status-297265",
+"when": "2026-11-28T10:37:24+00:00",
+"desc": "The state election has seen the 12-year Labor government decimated, while the Greens have picked up a slew of seats, especially in the inner city.",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "Who is Jess Wilson, Victoria’s new premier?",
+"link": "https://theconversation.com/who-is-jess-wilson-victorias-new-premier-296287",
+"when": "2026-11-28T08:53:59+00:00",
+"desc": "Deeply entrenched in the Liberal Party her whole life, the 36 year old has sometimes been hard to pin down on policy positions and political beliefs.",
+"cat": "墨尔本"
+}
+]
+}
