@@ -1,0 +1,21 @@
+{
+ "in": 0,
+ "out": 0,
+ "searches": 0,
+ "fetches": 0,
+ "schools": 1,
+ "runs": [
+  {
+   "in": 0,
+   "out": 0,
+   "searches": 0,
+   "fetches": 0,
+   "schools": 1,
+   "date": "2026-11-30",
+   "tier": "private_sec",
+   "model": "claude-sonnet-5-5",
+   "est_cost_usd": 0.0
+  }
+ ],
+ "est_cost_usd": 0.0
+}
