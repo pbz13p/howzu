@@ -1,18 +1,18 @@
 == files ==
 raw:
 total 708
-drwxr-xr-x  3 runner runner   4096 Nov 12 13:02 .
-drwxr-xr-x 17 runner runner   4096 Nov 12 13:02 ..
--rw-r--r--  1 runner runner     12 Nov 12 13:03 _manifest.txt
--rw-r--r--  1 runner runner 539003 Nov 12 13:03 school_locations.csv
--rw-r--r--  1 runner runner 165023 Nov 12 13:03 vce_2025.xlsx
-drwxr-xr-x  2 runner runner   4096 Nov 12 13:02 zones
+drwxr-xr-x  3 runner runner   4096 Dec  1 21:03 .
+drwxr-xr-x 23 runner runner   4096 Dec  1 21:03 ..
+-rw-r--r--  1 runner runner     12 Dec  1 21:04 _manifest.txt
+-rw-r--r--  1 runner runner 539003 Dec  1 21:04 school_locations.csv
+-rw-r--r--  1 runner runner 165023 Dec  1 21:04 vce_2025.xlsx
+drwxr-xr-x  2 runner runner   4096 Dec  1 21:03 zones
 
 tmp:
 total 10432
-drwxr-xr-x  2 runner runner     4096 Nov 12 13:02 .
-drwxr-xr-x 17 runner runner     4096 Nov 12 13:02 ..
--rw-r--r--  1 runner runner 10673831 Nov 12 13:02 zones.zip
+drwxr-xr-x  2 runner runner     4096 Dec  1 21:03 .
+drwxr-xr-x 23 runner runner     4096 Dec  1 21:03 ..
+-rw-r--r--  1 runner runner 10673831 Dec  1 21:03 zones.zip
 == zip contents ==
 Archive:  tmp/zones.zip
   Length      Date    Time    Name
@@ -76,54 +76,30 @@ Catholic,2,25,Simonds Catholic College,Secondary,O,273 Victoria Street,,WEST MEL
 Catholic,2,26,St Mary’s College Melbourne,Secondary,O,11 Westbury Street,,ST KILDA EAST,VIC,3183,PO Box 258,,ST KILDA,VIC,3182,03 9529 6611,SOUTH-EASTERN VICTORIA,Bayside Peninsula,590,Port Phillip (C),Metro,144.997001,-37.859365
 Catholic,2,28,St Patrick's College Ballarat,Secondary,O,1431 Sturt Street,,BALLARAT,VIC,3350,Locked Bag 31,,BALLARAT,VIC,3350,03 5331 1688,SOUTH-WESTERN VICTORIA,Central Highlands,57,Ballarat (C),Non Metro,143.831558,-37.559711
 Catholic,2,29,St Patrick's School,Primary,O,119 Drummond Street South,,BALLARAT,VIC,3350,PO Box 82W,,BALLARAT WEST,VIC,3350,03 5332 7680,SOUTH-WESTERN VICTORIA,Central Highlands,57,Ballarat (C),Non Metro,143.847147,-37.564397
-Catholic,2,30,St Alipius' Parish School,Primary,O,106-108 Vict== Standalone_singlesex_2027.geojson (geojson) ==
+Catholic,2,30,St Alipius' Parish School,Primary,O,106-108 Vict== Secondary_Integrated_Year9_2027.geojson (geojson) ==
 [info] 
-==================================================
-Layer:    Standalone_singlesex_2027
---------------------------------------------------
+=========================================
+Layer:    Secondary_Integrated_Year9_2027
+-----------------------------------------
 Type:     polygon
-Records:  5
-Bounds:   144.2871112,-38.219829,145.0994157,-37.691912
+Records:  320
+Bounds:   140.9624162,-39.1366406,149.9774697,-33.981377
 CRS:      +proj=longlat +datum=WGS84
-Source:   tmp/zones/Standalone_singlesex_2027.geojson
+Source:   tmp/zones/Secondary_Integrated_Year9_2027.geojson
 
 Attribute data
----------------+----------------------------------
+---------------+------------------------
  Field         | First value
----------------+----------------------------------
+---------------+------------------------
  Boundary_Year | '2027'
- Campus_Name   | 'Matthew Flinders Girls Secondary College'
- ENTITY_CODE   | 1802201
- School_Name   | 'Matthew Flinders Girls Secondary College'
- Year_Level    | '7 to 12'
----------------+----------------------------------
+ Campus_Name   | 'Ballarat High School'
+ ENTITY_CODE   | 1754001
+ School_Name   | 'Ballarat High School'
+ Year_Level    | '9'
+---------------+------------------------
 
 [proj] Source and destination CRS are the same
-[o] Wrote raw/zones/Standalone_singlesex_2027.json
-== Primary_Integrated_2027.geojson (geojson) ==
-[info] 
-===========================================
-Layer:    Primary_Integrated_2027
--------------------------------------------
-Type:     polygon
-Records:  1,269
-Bounds:   140.9624089,-39.1366537,149.9774646,-33.9813905
-CRS:      +proj=longlat +datum=WGS84
-Source:   tmp/zones/Primary_Integrated_2027.geojson
-
-Attribute data
----------------+---------------------------
- Field         | First value
----------------+---------------------------
- Boundary_Year |    2027
- Campus_Name   | 'Lockwood Primary School'
- ENTITY_CODE   | 1074401
- School_Name   | 'Lockwood Primary School'
- Year_Level    | 'P6'
----------------+---------------------------
-
-[proj] Source and destination CRS are the same
-[o] Wrote raw/zones/Primary_Integrated_2027.json
+[o] Wrote raw/zones/Secondary_Integrated_Year9_2027.json
 == Secondary_Integrated_Year8_2027.geojson (geojson) ==
 [info] 
 =========================================
@@ -148,102 +124,30 @@ Attribute data
 
 [proj] Source and destination CRS are the same
 [o] Wrote raw/zones/Secondary_Integrated_Year8_2027.json
-== Standalone_seniorsec_2027.geojson (geojson) ==
+== Primary_Integrated_2027.geojson (geojson) ==
 [info] 
-==================================================
-Layer:    Standalone_seniorsec_2027
---------------------------------------------------
+===========================================
+Layer:    Primary_Integrated_2027
+-------------------------------------------
 Type:     polygon
-Records:  3
-Bounds:   145.0142781,-37.8370583,145.1265477,-37.7290914
+Records:  1,269
+Bounds:   140.9624089,-39.1366537,149.9774646,-33.9813905
 CRS:      +proj=longlat +datum=WGS84
-Source:   tmp/zones/Standalone_seniorsec_2027.geojson
+Source:   tmp/zones/Primary_Integrated_2027.geojson
 
 Attribute data
----------------+----------------------------------
+---------------+---------------------------
  Field         | First value
----------------+----------------------------------
- Boundary_Year | '2027'
- Campus_Name   | 'Swinburne Senior Secondary College'
- ENTITY_CODE   | 1736601
- School_Name   | 'Swinburne Senior Secondary College'
- Year_Level    | '11 to 12'
----------------+----------------------------------
+---------------+---------------------------
+ Boundary_Year |    2027
+ Campus_Name   | 'Lockwood Primary School'
+ ENTITY_CODE   | 1074401
+ School_Name   | 'Lockwood Primary School'
+ Year_Level    | 'P6'
+---------------+---------------------------
 
 [proj] Source and destination CRS are the same
-[o] Wrote raw/zones/Standalone_seniorsec_2027.json
-== Secondary_Integrated_Year7_2027.geojson (geojson) ==
-[info] 
-=========================================
-Layer:    Secondary_Integrated_Year7_2027
------------------------------------------
-Type:     polygon
-Records:  326
-Bounds:   140.9624092,-39.1366537,149.9774646,-33.9813905
-CRS:      +proj=longlat +datum=WGS84
-Source:   tmp/zones/Secondary_Integrated_Year7_2027.geojson
-
-Attribute data
----------------+------------------------
- Field         | First value
----------------+------------------------
- Boundary_Year | '2027'
- Campus_Name   | 'Ballarat High School'
- ENTITY_CODE   | 1754001
- School_Name   | 'Ballarat High School'
- Year_Level    | '7'
----------------+------------------------
-
-[proj] Source and destination CRS are the same
-[o] Wrote raw/zones/Secondary_Integrated_Year7_2027.json
-== Secondary_Integrated_Year10_2027.geojson (geojson) ==
-[info] 
-==============================================
-Layer:    Secondary_Integrated_Year10_2027
-----------------------------------------------
-Type:     polygon
-Records:  305
-Bounds:   140.9624092,-39.1366537,149.9774646,-33.9813905
-CRS:      +proj=longlat +datum=WGS84
-Source:   tmp/zones/Secondary_Integrated_Year10_2027.geojson
-
-Attribute data
----------------+------------------------------
- Field         | First value
----------------+------------------------------
- Boundary_Year | '2027'
- Campus_Name   | 'Pakenham Secondary College'
- ENTITY_CODE   | 1822301
- School_Name   | 'Pakenham Secondary College'
- Year_Level    | '10'
----------------+------------------------------
-
-[proj] Source and destination CRS are the same
-[o] Wrote raw/zones/Secondary_Integrated_Year10_2027.json
-== Secondary_Integrated_Year11_2027.geojson (geojson) ==
-[info] 
-==============================================
-Layer:    Secondary_Integrated_Year11_2027
-----------------------------------------------
-Type:     polygon
-Records:  293
-Bounds:   140.9624089,-39.1366534,149.9774646,-33.9813899
-CRS:      +proj=longlat +datum=WGS84
-Source:   tmp/zones/Secondary_Integrated_Year11_2027.geojson
-
-Attribute data
----------------+------------------------------
- Field         | First value
----------------+------------------------------
- Boundary_Year | '2027'
- Campus_Name   | 'Pakenham Secondary College'
- ENTITY_CODE   | 1822301
- School_Name   | 'Pakenham Secondary College'
- Year_Level    | '11'
----------------+------------------------------
-
-[proj] Source and destination CRS are the same
-[o] Wrote raw/zones/Secondary_Integrated_Year11_2027.json
+[o] Wrote raw/zones/Primary_Integrated_2027.json
 == Standalone_juniorsec_2027.geojson (geojson) ==
 [info] 
 ========================================
@@ -268,16 +172,88 @@ Attribute data
 
 [proj] Source and destination CRS are the same
 [o] Wrote raw/zones/Standalone_juniorsec_2027.json
-== Secondary_Integrated_Year9_2027.geojson (geojson) ==
+== Standalone_singlesex_2027.geojson (geojson) ==
+[info] 
+==================================================
+Layer:    Standalone_singlesex_2027
+--------------------------------------------------
+Type:     polygon
+Records:  5
+Bounds:   144.2871112,-38.219829,145.0994157,-37.691912
+CRS:      +proj=longlat +datum=WGS84
+Source:   tmp/zones/Standalone_singlesex_2027.geojson
+
+Attribute data
+---------------+----------------------------------
+ Field         | First value
+---------------+----------------------------------
+ Boundary_Year | '2027'
+ Campus_Name   | 'Matthew Flinders Girls Secondary College'
+ ENTITY_CODE   | 1802201
+ School_Name   | 'Matthew Flinders Girls Secondary College'
+ Year_Level    | '7 to 12'
+---------------+----------------------------------
+
+[proj] Source and destination CRS are the same
+[o] Wrote raw/zones/Standalone_singlesex_2027.json
+== Secondary_Integrated_Year11_2027.geojson (geojson) ==
+[info] 
+==============================================
+Layer:    Secondary_Integrated_Year11_2027
+----------------------------------------------
+Type:     polygon
+Records:  293
+Bounds:   140.9624089,-39.1366534,149.9774646,-33.9813899
+CRS:      +proj=longlat +datum=WGS84
+Source:   tmp/zones/Secondary_Integrated_Year11_2027.geojson
+
+Attribute data
+---------------+------------------------------
+ Field         | First value
+---------------+------------------------------
+ Boundary_Year | '2027'
+ Campus_Name   | 'Pakenham Secondary College'
+ ENTITY_CODE   | 1822301
+ School_Name   | 'Pakenham Secondary College'
+ Year_Level    | '11'
+---------------+------------------------------
+
+[proj] Source and destination CRS are the same
+[o] Wrote raw/zones/Secondary_Integrated_Year11_2027.json
+== Secondary_Integrated_Year10_2027.geojson (geojson) ==
+[info] 
+==============================================
+Layer:    Secondary_Integrated_Year10_2027
+----------------------------------------------
+Type:     polygon
+Records:  305
+Bounds:   140.9624092,-39.1366537,149.9774646,-33.9813905
+CRS:      +proj=longlat +datum=WGS84
+Source:   tmp/zones/Secondary_Integrated_Year10_2027.geojson
+
+Attribute data
+---------------+------------------------------
+ Field         | First value
+---------------+------------------------------
+ Boundary_Year | '2027'
+ Campus_Name   | 'Pakenham Secondary College'
+ ENTITY_CODE   | 1822301
+ School_Name   | 'Pakenham Secondary College'
+ Year_Level    | '10'
+---------------+------------------------------
+
+[proj] Source and destination CRS are the same
+[o] Wrote raw/zones/Secondary_Integrated_Year10_2027.json
+== Secondary_Integrated_Year7_2027.geojson (geojson) ==
 [info] 
 =========================================
-Layer:    Secondary_Integrated_Year9_2027
+Layer:    Secondary_Integrated_Year7_2027
 -----------------------------------------
 Type:     polygon
-Records:  320
-Bounds:   140.9624162,-39.1366406,149.9774697,-33.981377
+Records:  326
+Bounds:   140.9624092,-39.1366537,149.9774646,-33.9813905
 CRS:      +proj=longlat +datum=WGS84
-Source:   tmp/zones/Secondary_Integrated_Year9_2027.geojson
+Source:   tmp/zones/Secondary_Integrated_Year7_2027.geojson
 
 Attribute data
 ---------------+------------------------
@@ -287,11 +263,11 @@ Attribute data
  Campus_Name   | 'Ballarat High School'
  ENTITY_CODE   | 1754001
  School_Name   | 'Ballarat High School'
- Year_Level    | '9'
+ Year_Level    | '7'
 ---------------+------------------------
 
 [proj] Source and destination CRS are the same
-[o] Wrote raw/zones/Secondary_Integrated_Year9_2027.json
+[o] Wrote raw/zones/Secondary_Integrated_Year7_2027.json
 == Secondary_Integrated_Year12_2027.geojson (geojson) ==
 [info] 
 ==============================================
@@ -317,16 +293,40 @@ Attribute data
 [proj] Source and destination CRS are the same
 [simplify] Repaired 1 intersection
 [o] Wrote raw/zones/Secondary_Integrated_Year12_2027.json
+== Standalone_seniorsec_2027.geojson (geojson) ==
+[info] 
+==================================================
+Layer:    Standalone_seniorsec_2027
+--------------------------------------------------
+Type:     polygon
+Records:  3
+Bounds:   145.0142781,-37.8370583,145.1265477,-37.7290914
+CRS:      +proj=longlat +datum=WGS84
+Source:   tmp/zones/Standalone_seniorsec_2027.geojson
+
+Attribute data
+---------------+----------------------------------
+ Field         | First value
+---------------+----------------------------------
+ Boundary_Year | '2027'
+ Campus_Name   | 'Swinburne Senior Secondary College'
+ ENTITY_CODE   | 1736601
+ School_Name   | 'Swinburne Senior Secondary College'
+ Year_Level    | '11 to 12'
+---------------+----------------------------------
+
+[proj] Source and destination CRS are the same
+[o] Wrote raw/zones/Standalone_seniorsec_2027.json
 total 12996
-drwxr-xr-x 2 runner runner    4096 Nov 12 13:02 .
-drwxr-xr-x 3 runner runner    4096 Nov 12 13:02 ..
--rw-r--r-- 1 runner runner 3624647 Nov 12 13:03 Primary_Integrated_2027.json
--rw-r--r-- 1 runner runner 1612302 Nov 12 13:03 Secondary_Integrated_Year10_2027.json
--rw-r--r-- 1 runner runner 1571892 Nov 12 13:03 Secondary_Integrated_Year11_2027.json
--rw-r--r-- 1 runner runner 1571560 Nov 12 13:03 Secondary_Integrated_Year12_2027.json
--rw-r--r-- 1 runner runner 1630672 Nov 12 13:03 Secondary_Integrated_Year7_2027.json
--rw-r--r-- 1 runner runner 1630672 Nov 12 13:03 Secondary_Integrated_Year8_2027.json
--rw-r--r-- 1 runner runner 1628135 Nov 12 13:03 Secondary_Integrated_Year9_2027.json
--rw-r--r-- 1 runner runner     765 Nov 12 13:03 Standalone_juniorsec_2027.json
--rw-r--r-- 1 runner runner    1171 Nov 12 13:03 Standalone_seniorsec_2027.json
--rw-r--r-- 1 runner runner    6965 Nov 12 13:03 Standalone_singlesex_2027.json
+drwxr-xr-x 2 runner runner    4096 Dec  1 21:03 .
+drwxr-xr-x 3 runner runner    4096 Dec  1 21:03 ..
+-rw-r--r-- 1 runner runner 3624647 Dec  1 21:04 Primary_Integrated_2027.json
+-rw-r--r-- 1 runner runner 1612302 Dec  1 21:04 Secondary_Integrated_Year10_2027.json
+-rw-r--r-- 1 runner runner 1571892 Dec  1 21:04 Secondary_Integrated_Year11_2027.json
+-rw-r--r-- 1 runner runner 1571560 Dec  1 21:04 Secondary_Integrated_Year12_2027.json
+-rw-r--r-- 1 runner runner 1630672 Dec  1 21:04 Secondary_Integrated_Year7_2027.json
+-rw-r--r-- 1 runner runner 1630672 Dec  1 21:04 Secondary_Integrated_Year8_2027.json
+-rw-r--r-- 1 runner runner 1628135 Dec  1 21:04 Secondary_Integrated_Year9_2027.json
+-rw-r--r-- 1 runner runner     765 Dec  1 21:04 Standalone_juniorsec_2027.json
+-rw-r--r-- 1 runner runner    1171 Dec  1 21:04 Standalone_seniorsec_2027.json
+-rw-r--r-- 1 runner runner    6965 Dec  1 21:04 Standalone_singlesex_2027.json
