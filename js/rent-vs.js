@@ -62,8 +62,24 @@
     const base = `💡 定价参考：${r.group} ${r.label}周租中位数 $${r.median}（过去一年新租约 ${r.n} 套，${qText(r.q)}，维州政府 DFFH，仅供参考）`;
     return base + (pct == null ? "。" : pct >= NEAR ? `，你的定价高约 ${pct}%，偏高的房子可能要等更久才租出。` : pct <= -NEAR ? `，你的定价低约 ${-pct}%。` : "，你的定价接近本区中位数。");
   }
+  // 涨租检查（goals 第 19 条）：x = { suburb, type: "flat"|"house", beds, now, next }；只算涨幅和对比中位数，不判断“合不合法”
+  function rise(x, C) {
+    const now = Number(x && x.now), next = Number(x && x.next);
+    if (!(now > 0) || !(next > 0)) return null;
+    const out = { now, next, amt: next - now, risePct: Math.round((next / now - 1) * 1000) / 10 };
+    const r = ref({ kind: "整套出租", suburb: x.suburb, beds: x.beds, highlights: [x.type === "house" ? "类型 独立屋" : "类型 公寓"] }, C);
+    if (r) Object.assign(out, r, { pct: Math.round((next / r.median - 1) * 100) });
+    return out;
+  }
+  function riseText(o) {
+    if (!o) return null;
+    const head = o.amt > 0 ? `涨 $${o.amt}/周，涨幅 ${o.risePct}%` : o.amt === 0 ? "租金不变" : `降 $${-o.amt}/周（${o.risePct}%）`;
+    if (o.median == null) return { head, ref: "这个区或房型没有足够的政府数据（DFFH 样本不到 10 套或区名对不上），只能算涨幅，不做比较。", high: false };
+    const cmp = o.pct >= NEAR ? `涨后比本区同房型中位数高约 ${o.pct}%` : o.pct <= -NEAR ? `涨后仍比本区同房型中位数低约 ${-o.pct}%` : "涨后接近本区同房型中位数";
+    return { head, cmp, ref: `${o.group} ${o.label}周租中位数 $${o.median}（过去一年新租约 ${o.n} 套，${qText(o.q)}，维州政府 DFFH 租金报告）。中位数包含新旧各种楼，装修、楼层、家具都会影响租金，仅供参考。`, high: o.pct >= NEAR && o.amt > 0 };
+  }
   const CSS = `.rvs{margin:6px 0 10px;padding:9px 11px;border-radius:10px;background:#f4faf7;border:1px solid #cfe6d8;font-size:13px;line-height:1.55;color:#4a524f}.rvs b{display:block;font-size:14.5px;color:#0f6b4f;margin-bottom:2px}.rvs.hi b{color:#8a5a00}.rvs.hi{background:#fffaf0;border-color:#f0dfb8}.rvs a{color:#0f6b4f;white-space:nowrap}`;
-  const api = { compact, ptype, ref, match, postText, short, html, CSS, norm, MIN_N, NEAR };
+  const api = { compact, ptype, ref, match, postText, rise, riseText, short, html, CSS, norm, MIN_N, NEAR };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.RentVs = api;
 })(typeof window !== "undefined" ? window : this);

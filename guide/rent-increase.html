@@ -65,6 +65,20 @@ ul.dot li{margin:0 0 6px}
 .ex td{padding:4px 0}
 .ex td:last-child{text-align:right;font-variant-numeric:tabular-nums}
 .ex tr.t td{border-top:1px solid #dfe3e1;font-weight:700;padding-top:8px}
+.rc{border:1.5px solid #0f6b4f;border-radius:16px;padding:16px 16px 12px;margin:0 0 32px}
+.rc h2{font-size:17px;margin:0 0 4px;color:#0f6b4f}
+.rc .hint{font-size:13px;color:#6b726f;margin:0 0 12px}
+.rc .g{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rc label{display:block;font-size:13px;color:#4a524f;font-weight:600}
+.rc input,.rc select{display:block;width:100%;margin-top:4px;font:inherit;font-size:16px;padding:10px 11px;border:1px solid #cfd6d3;border-radius:10px;background:#fff;color:#1d2321}
+.rc .full{grid-column:1/-1}
+.rc .out{margin-top:12px;padding:12px 13px;border-radius:12px;background:#f4faf7;font-size:14.5px;line-height:1.6;display:none}
+.rc .out.on{display:block}
+.rc .out b{display:block;font-size:17px;color:#0f6b4f}
+.rc .out .c{font-weight:600;margin:4px 0}
+.rc .out.hi{background:#fffaf0}
+.rc .out.hi .c{color:#8a5a00}
+.rc .out small{display:block;font-size:12.5px;color:#6b726f;margin-top:6px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "好租 Howzu", "item": "https://howzu.com.au/"}, {"@type": "ListItem", "position": 2, "name": "房产干货和租房指南", "item": "https://howzu.com.au/guide/property.html"}, {"@type": "ListItem", "position": 3, "name": "房东要涨租怎么办？90 天通知、一年一次、觉得太多怎么申诉", "item": "https://howzu.com.au/guide/rent-increase.html"}]}</script>
 </head>
@@ -80,6 +94,18 @@ ul.dot li{margin:0 0 6px}
 <li><span class="new">新</span>2025 年 11 月 25 日起，涨租要<b>提前至少 90 天</b>书面通知（以前是 60 天），而且要用<b>官方表格</b>。</li><li><b>12 个月内只能涨一次</b>；<b>固定租期内不能涨</b>，除非合同里写明可以涨。</li><li>通知上必须写<b>怎么算出来的</b>（涨租方法），实际涨幅不能超过这个方法算出的数。</li><li>觉得涨太多：收到通知 <b>30 天内</b>可以<b>免费</b>申请 Consumer Affairs Victoria 调查，之后还可以申请 VCAT。</li>
 </ol>
 </section>
+<section class="rc" id="check">
+<h2>🧮 涨得合理吗？一键算一下</h2>
+<p class="hint">填现在和涨后的周租，马上算涨幅，并和本区同房型的政府周租中位数比一比。只在你手机上计算，不会上传。</p>
+<div class="g">
+<label class="full">区域（英文区名，如 Melbourne、Box Hill）<input id="rcSub" list="rcSubs" autocomplete="off" placeholder="输入区名" value="Melbourne"><datalist id="rcSubs"></datalist></label>
+<label>房型<select id="rcType"><option value="flat">公寓</option><option value="house">独立屋</option></select></label>
+<label>卧室<select id="rcBeds"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<label>现在周租 $<input id="rcNow" type="number" inputmode="numeric" min="1" placeholder="如 600"></label>
+<label>涨后周租 $<input id="rcNext" type="number" inputmode="numeric" min="1" placeholder="如 680"></label>
+</div>
+<div class="out" id="rcOut" aria-live="polite"></div>
+</section>
 <h2>合法的涨租通知要满足</h2>
 <ul class="dot">
 <li>用 CAV 的 <b>Notice of proposed rent increase to renter</b> 表格（文末有官方链接）；</li>
@@ -89,7 +115,7 @@ ul.dot li{margin:0 0 6px}
 </ul>
 <p>缺了任何一项，这次涨租通知就可能无效。</p>
 
-<h2>觉得涨太多怎么办？</h2>
+<h2 id="appeal">觉得涨太多怎么办？</h2>
 <ol class="steps">
 <li><b>先谈</b>：拿附近同类房子的挂牌租金跟房东或中介谈，很多时候能少涨或晚涨。</li>
 <li><b>申请 CAV 调查</b>：收到通知 30 天内，在表格最后一页勾选申请，寄或邮件给 CAV（免费），会有房屋租赁检查员联系你。</li>
@@ -111,6 +137,29 @@ ul.dot li{margin:0 0 6px}
 <p>本文只是通俗说明，不构成法律意见；具体以 Consumer Affairs Victoria 官网为准。遇到纠纷可以找 Consumer Affairs Victoria 或 Rental Dispute Resolution Victoria（RDRV）。</p>
 </section>
 </main>
+<script src="/js/rent-vs.js?v=20261201"></script>
+<script>
+(function () {
+  var C = null, used = false, $ = function (id) { return document.getElementById(id); };
+  var esc = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var tc = function (k) { return k.toLowerCase().replace(/\b[a-z]/g, function (m) { return m.toUpperCase(); }); };
+  function run() {
+    var o = RentVs.rise({ suburb: $("rcSub").value, type: $("rcType").value, beds: +$("rcBeds").value, now: +$("rcNow").value, next: +$("rcNext").value }, C), t = RentVs.riseText(o), el = $("rcOut");
+    if (!t) { el.className = "out"; el.innerHTML = ""; return; }
+    el.className = "out on" + (t.high ? " hi" : "");
+    el.innerHTML = "<b>" + esc(t.head) + "</b>" + (t.cmp ? '<div class="c">' + esc(t.cmp) + "</div>" : "") +
+      (t.high ? '<div>觉得涨太多：收到涨租通知 <b style="display:inline;font-size:inherit">30 天内</b>可以免费申请 Consumer Affairs Victoria 调查，之后还可以申请 VCAT。<a href="#appeal">看步骤 ›</a></div>' : "") +
+      "<small>" + esc(t.ref) + "</small>";
+    if (!used) { used = true; try { HowzuTrack.ev("rentcheck:use"); } catch (_) {} }
+  }
+  ["rcSub", "rcType", "rcBeds", "rcNow", "rcNext"].forEach(function (id) { $(id).addEventListener("input", run); $(id).addEventListener("change", run); });
+  fetch("/data/rent_vs.json").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    C = d; if (!d) return;
+    $("rcSubs").innerHTML = Object.keys(d.s).sort().map(function (k) { return '<option value="' + esc(tc(k)) + '">'; }).join("");
+    run();
+  }).catch(function () {});
+})();
+</script>
 <script src="/js/config.js?v=20261107"></script><script src="/js/track.js?v=20261114" defer></script>
 <script src="/js/contact-fab.js?v=20261117" defer></script>
 </body>

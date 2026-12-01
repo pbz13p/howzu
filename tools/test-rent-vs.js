@@ -31,6 +31,16 @@ ok("定价参考：接近中位数", RV.postText({ ...x, rentWeekly: 760 }, C).i
 ok("定价参考：单间 / 认不出房型 → 空", RV.postText({ ...x, kind: "单间出租" }, C) === "" && RV.postText({ ...x, title: "好房出租", address: "12 Smith St", highlights: [] }, C) === "");
 ok("定价参考：英文版", RV.postText({ ...x, rentWeekly: 900 }, C, true).includes("about 20% higher"));
 ok("ref 不影响 match（已租出仍不显示）", RV.ref({ ...x, status: "let" }, C) && RV.match({ ...x, status: "let" }, C) === null);
+// 涨租检查（goals 第 19 条）
+const R1 = RV.rise({ suburb: "Melbourne", type: "flat", beds: 2, now: 750, next: 850 }, C);
+ok("涨租：$750 → $850 涨 $100、13.3%，比中位数高 13%", R1 && R1.amt === 100 && R1.risePct === 13.3 && R1.pct === 13 && R1.median === 750);
+const T1 = RV.riseText(R1);
+ok("涨租：偏高时提示可申诉，写明出处和仅供参考", T1.high && T1.cmp.includes("高约 13%") && T1.ref.includes("DFFH") && T1.ref.includes("仅供参考") && T1.ref.includes("截至 2026 年 6 月"));
+ok("涨租：涨后仍低于中位数 → 不提示申诉", (t => !t.high && t.cmp.includes("低约"))(RV.riseText(RV.rise({ suburb: "Melbourne", type: "flat", beds: 2, now: 600, next: 650 }, C))));
+ok("涨租：没这个区 → 只算涨幅，不比较", (o => o.median == null && o.risePct === 10 && !RV.riseText(o).cmp && !RV.riseText(o).high)(RV.rise({ suburb: "Nowhere", type: "flat", beds: 2, now: 500, next: 550 }, C)));
+ok("涨租：样本不足 10 套 → 不比较", RV.rise({ suburb: "Carlton", type: "house", beds: 3, now: 900, next: 1000 }, C).median == null);
+ok("涨租：没填租金 → null", RV.rise({ suburb: "Melbourne", type: "flat", beds: 2, now: 0, next: 800 }, C) === null && RV.riseText(null) === null);
+ok("涨租：降租写“降”", RV.riseText(RV.rise({ suburb: "Melbourne", type: "flat", beds: 2, now: 800, next: 760 }, C)).head.startsWith("降 $40"));
 // 生成的数据文件和独立页
 const vf = path.join(__dirname, "..", "data/rent_vs.json");
 if (fs.existsSync(vf)) {
