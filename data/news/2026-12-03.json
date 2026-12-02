@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "维州大选打破两党格局，计票比以往更复杂",
+   "s": "选民转投小党和独立人士，最后由工党和联盟党对决的选区变少，计票流程因此更费时。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/news/2026/dec/03/vic-election-two-party-system-complex-vote-count-results"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "逐个投票站看维州大选：哪里谁赢谁输",
+   "s": "卫报把每个投票点的首选票得票第一名画成地图，可以查看自己街区的投票结果。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/02/victoria-election-results-detailed-map-shows-how-votes-were-won-and-lost-each-polling-booth"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "新州长 Jess Wilson 首次向商界发表讲话",
+   "s": "Wilson 谈到与幼儿分享胜选喜悦，并请维州企业界帮忙找出阻碍投资的因素。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/jess-wilson-vic-premier-business-community-address/107453300"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Big Build 官员删除与前 CFMEU 组织者的短信，皇家委员会追问",
+   "s": "维州政府官员 Darren Driscoll 在调查中被问及 2022 年收到前 CFMEU 组织者短信后为何删除。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州工党惨败，历史显示也可能较快翻身",
+   "s": "文章以 2015 年昆州工党胜选为例，说明政党在大败之后也可能很快恢复元气。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/victorian-labor-is-on-its-knees-history-shows-a-recovery-can-happen-sooner-than-expected-297976"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州结果对联邦有何影响？财长 Chalmers 说法与总理不同",
+   "s": "Chalmers 表示维州选举提醒所有在任政府都要警惕，而总理此前淡化其联邦影响。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/view-from-the-hill-chalmers-sends-strong-message-about-federal-implications-of-victoria-after-pm-plays-them-down-297525"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "涉嫌窝藏 Dezi Freeman 的男子出庭",
+   "s": "Mark Mahony 从新州被引渡回维州，被指在 Freeman 于 Porepunkah 枪杀两名警察后让其藏身自己的土地。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/dezi-freeman-accused-bail-application/107450886"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州西部 Netherby 附近草火，疑由收割作业引发",
+   "s": "约 120 名志愿消防员参与扑救，火场已烧过 1,175 公顷以上。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "海平面上升威胁吉普斯兰海岸原住民古迹，新地图助巡护员应对",
+   "s": "研究对比历史航拍和卫星图，显示吉普斯兰海岸线变化之快，以及哪些古迹面临风险。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/rising-seas-threaten-ancestral-sites-along-the-gippsland-coast-this-new-map-will-help-indigenous-rangers-respond-294678"
+  },
+  {
+   "cat": "地产",
+   "t": "房价跌幅超出预期，澳联储行长警告可能继续加息",
+   "s": "Bullock 承认房价跌得比央行预想的多，原因包括利率上升和房产税政策调整。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/video/2026/dec/02/property-price-fall-surprises-rba-as-bullock-warns-of-further-interest-rate-rises-video"
+  },
+  {
+   "cat": "地产",
+   "t": "经济放缓获证实，澳联储将作出年内最后一次利率决定",
+   "s": "最新数据显示经济增长放慢，有房贷的家庭在年底前等待央行的利率决定。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/rba-weighs-final-cash-rate-call-as-economys-latest-slowdown-is-confirmed/"
+  },
+  {
+   "cat": "地产",
+   "t": "第三季度 GDP 年增长放缓至 1.9%",
+   "s": "在多次加息之后，澳洲经济增长低于预期，但仍保持增长。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/gdp-q3-economic-growth/107450724"
+  },
+  {
+   "cat": "地产",
+   "t": "经济增长放缓，澳联储再加息的可能性变小",
+   "s": "作者分析最新 GDP 数据，认为澳洲离衰退还远，但加息压力有所减轻。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/australias-economic-growth-has-slowed-making-another-rba-rate-hike-less-likely-297838"
+  },
+  {
+   "cat": "地产",
+   "t": "等维州 5.5 万印花税减免，买家可能反而多花 7 万",
+   "s": "法律人士提醒，新政府承诺的印花税减免难以快速落地，部分墨尔本市场可能因观望而停滞。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/why-waiting-for-victorias-55000-tax-relief-could-cost-buyers-70000/"
+  },
+  {
+   "cat": "地产",
+   "t": "Mulgrave 老砖房拍卖高出底价 8.9 万成交",
+   "s": "五名买家竞拍一栋原始状态的墨尔本砖房，拍卖师用了一种少见的拍卖手法。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/mulgrave-home-sells-89k-above-reserve-after-comedy-auction/"
+  },
+  {
+   "cat": "地产",
+   "t": "墨尔本音乐人 John Fleming 的 Black Rock 住宅放盘，价约 295 万",
+   "s": "这位 ARIA 获奖音乐人的住宅设计充满童趣，现在挂牌出售。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/scared-weird-little-guys-star-john-flemings-295m-black-rock-home-for-sale/"
+  },
+  {
+   "cat": "地产",
+   "t": "大洋路 Fairhaven 海景“柱子屋”旁物业 283.6 万成交",
+   "s": "两位买家竞争这处少见的大洋路前排物业，但成交价仍未达到卖家底价。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/fairhavens-pole-house-gets-new-neighbours-after-2836m-sale/"
+  },
+  {
+   "cat": "地产",
+   "t": "房价下跌期，可能是换大房的好时机",
+   "s": "文章分析房价回落时，自住业主卖小换大的差价可能缩小。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/why-a-property-downturn-could-be-the-best-time-to-upgrade/"
+  },
+  {
+   "cat": "地产",
+   "t": "建房成本高涨，买家愿为“拎包入住”的房子多付钱",
+   "s": "数据显示，手头宽裕的买家更愿意多付溢价，避免自己翻新或建房。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/buyers-pay-a-premium-for-turnkey-homes-as-building-costs-bite/"
+  },
+  {
+   "cat": "地产",
+   "t": "多次违反租约的租客顶住房东驱逐",
+   "s": "一名女子多次违反租住规定，但仍成功拒绝搬出公寓。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/woman-beats-landlords-eviction-attempts/"
+  },
+  {
+   "cat": "地产",
+   "t": "新州加入联邦计划，帮助 10 万首置买家",
+   "s": "新州是最后一个签约的州，将用这项协议支持建房融资。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/nsw-signs-on-to-federal-plan-to-help-100k-first-home-buyers/"
+  },
+  {
+   "cat": "移民",
+   "t": "新的境内递签附加费 1,500 元怎么收？",
+   "s": "这笔费用 11 月 28 日起适用于部分境内递交的签证，包括配偶、父母、子女、学生和毕业生签证，可能按每位家庭成员收取，政府意在引导海外递交。",
+   "src": "SBS 新闻",
+   "link": "https://www.sbs.com.au/news/article/people-will-think-much-more-carefully-how-australias-new-1-500-visa-fee-will-work/2a73jwms9"
+  },
+  {
+   "cat": "移民",
+   "t": "访客、过境等 17 类签证持有人已不能在境内申请学生签证",
+   "s": "报道称相关人士须在境外递交学生签证；已持学生签证的人不受这条限制影响。",
+   "src": "Wisevoter",
+   "link": "https://wisevoter.com/world/2026/12/02/australia-bars-onshore-student-visa-applications"
+  },
+  {
+   "cat": "移民",
+   "t": "学生签证新规：境内续签只限几种情况，多数学生不能再带家属",
+   "s": "报道列出可在境内续签学生签证的情形，如同一院校延期完成课程、读博或升读更高学历；附加家属也只限博士生、政府奖学金生等少数人。",
+   "src": "Legit.ng",
+   "link": "https://www.legit.ng/world/1744327-australia-bans-foreigners-17-visa-types-applying-student-visas-country"
+  },
+  {
+   "cat": "中澳",
+   "t": "习近平高规格接待金正恩，中朝巩固关系",
+   "s": "专家认为，中方希望加强与朝鲜的关系，朝方则想表明自己并未倒向俄罗斯。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/xi-jinping-kim-jong-un-meeting-key-takeaways/107451058"
+  },
+  {
+   "cat": "中澳",
+   "t": "金正恩乘坐的防弹专列里面什么样",
+   "s": "朝鲜领导人长期偏爱乘火车出行，这列被称为“移动堡垒”的专列速度慢但防护严密。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/inside-kim-jong-un-armoured-bulletproof-green-train/107451650"
+  },
+  {
+   "cat": "生活",
+   "t": "12 月最划算的蔬果：樱桃、黑莓、黄瓜",
+   "s": "黑莓和黄瓜正当季且便宜，番茄开始上市；柑橘类要谨慎，蓝莓要趁早吃。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/business/2026/dec/03/cheers-to-cherries-australias-best-value-fruit-and-veg-this-december"
+  },
+  {
+   "cat": "生活",
+   "t": "Coles、Woolworths 多件优惠可能让人多花钱",
+   "s": "数据显示，多件打折有时只是“省钱错觉”，实际花费比单件特价更多。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/03/how-coles-woolworths-multi-buy-special-deals-prices-can-leave-shoppers-worse-off"
+  },
+  {
+   "cat": "生活",
+   "t": "Aldi 蔬菜供应商 Perfection Fresh 涉价格操纵，或被罚 1,200 万",
+   "s": "澳洲竞争与消费者委员会（ACCC）向联邦法院建议对这家大型生鲜供应商罚款 1,200 万元。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/perfection-fresh-price-fixing-cartel-aldi-vegetables/107364684"
+  },
+  {
+   "cat": "生活",
+   "t": "断电户激增，全澳损失约 2 亿元",
+   "s": "报告指出生活成本压力下更多家庭被断电，政府和慈善机构为此花了 1.14 亿，电力公司承担的份额最少。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/environment/2026/dec/03/electricity-disconnections-surge-australia-cost-of-living"
+  },
+  {
+   "cat": "生活",
+   "t": "能源监管机构：家庭全面电气化可以省很多钱",
+   "s": "监管机构呼吁政府和行业消除家庭电气化的障碍，确保没有人在能源转型中掉队。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-03/power-price-trends-amid-calls-for-full-household-electrification/107447752"
+  },
+  {
+   "cat": "生活",
+   "t": "山火季将至，强制雨水箱规定却被取消",
+   "s": "在 40 度高温和危险山火季的预警下，一项强制安装雨水箱的规定将被废除，引发担忧。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/concerning-rainwater-tank-rule-axed-as-bushfires-loom/"
+  },
+  {
+   "cat": "生活",
+   "t": "弗林德斯岛山火复燃，居民被要求立即撤离",
+   "s": "这场山火已烧了一周、面积超过 1.7 万公顷，天气转干后再次蔓延。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/drier-weather-sees-bushfire-threat-return-on-flinders-island/107453192"
+  },
+  {
+   "cat": "生活",
+   "t": "维珍空乘将加薪最多 42%，但另一工会准备罢工",
+   "s": "部分空乘计划下周罢工，旅客出行仍可能受影响。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/virgin-flight-crew-reach-pay-deal-after-strike-threat/107452694"
+  },
+  {
+   "cat": "生活",
+   "t": "网约车司机租车陷债：车里装蜂鸣器“随车催债”",
+   "s": "Splend 为难以贷款的司机提供租车，部分客户称合同条款苛刻，让他们越陷越深。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-02/splend-rideshare-drivers-rent-to-buy-contract-fees-uber/107430376"
+  },
+  {
+   "cat": "生活",
+   "t": "Bunnings 将在全澳门店扫描顾客面部，为什么允许？",
+   "s": "专家认为，这可能是零售业把人脸识别常态化的开始。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/bunnings-will-soon-start-scanning-customers-faces-around-australia-why-is-this-allowed-298002"
+  },
+  {
+   "cat": "生活",
+   "t": "建议婴儿尽早吃花生后，食物过敏减少 30%",
+   "s": "过去建议推迟接触易过敏食物，现在知道早接触能让婴儿免疫系统学会这些食物是安全的。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/food-allergies-have-dropped-by-30-since-parents-were-advised-to-introduce-peanuts-early-296602"
+  },
+  {
+   "cat": "生活",
+   "t": "财长 Chalmers 承认联邦工党受到警示，但不改政策方向",
+   "s": "在国民账户数据显示经济放缓之际，Chalmers 为政府改革辩护，并拒绝开征天然气税的呼声。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/business/2026/dec/02/australia-economy-gdp-slows-interest-rates-oil-prices-consumer-spending"
+  },
+  {
+   "cat": "生活",
+   "t": "投资大师巴菲特去世，留下耐心投资之道",
+   "s": "文章回顾巴菲特以纪律和信任为基础的投资理念，称其离世标志一个时代结束。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073"
+  }
+ ]
+}
