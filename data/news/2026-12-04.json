@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "Jess Wilson 首届内阁宣誓就职，维州政策重心调整",
+   "s": "新政府部长职位和施政重点有所调整，各方利益团体看法不一。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-04/victorian-government-parliament-cabinet-coalition/107457444"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "ABC 预计自由党赢下 Albert Park，结束工党在该区 76 年的连胜",
+   "s": "计票直播显示 Albert Park 选区将易手；新内阁多数成员此前没有当部长的经验。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-03/victoria-election-blog-live-votes/107454234"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "绿党和 One Nation 都呼吁暂停审批维州数据中心",
+   "s": "两党在反对党角色定位中都提出数据中心暂停令；前规划部长桌上留有九个待批申请。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-03/victoria-election-blog-live-votes/107454234"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Sunshine 亚洲杂货店老板遇袭身亡案：14 岁少女免于入狱",
+   "s": "少女承认斗殴、袭击等罪名，被判六个月青少年监管令；另一名 15 岁男孩被控过失杀人。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-03/victoria-teenage-girl-sentenced-for-role-sunshine-fatal-assault/107457036"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "被控教 Dezi Freeman 躲避警方的女子出庭，夫妇继续羁押",
+   "s": "这对从西澳引渡回维州的夫妇被指协助枪杀警察的嫌犯逃避追捕，法院未准保释。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-03/couple-refused-bail-accused-of-helping-dezi-freeman-avoid-police/107455156"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "ABC 监察专员将调查维州大选当晚的直播报道",
+   "s": "起因是绿党参议员 David Shoebridge 投诉，认为报道有偏向。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/03/abc-ombudsman-to-investigate-victorian-election-night-coverage-greens-complaint"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "前维州副州长 Merlino 撰文：工党惨败后如何重建",
+   "s": "这位前工党副州长认为党“不再倾听选民”，并谈到重建的方向。属评论文章。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/03/the-victorian-election-result-was-as-brutal-as-it-gets-how-on-earth-do-we-rebuild-from-here"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州东北选区议员 Helen Haines 提醒：网上流传她的深度伪造内容",
+   "s": "她的办公室说，社交媒体上有伪造她和丈夫的图片视频及不实健康消息，提醒民众勿信。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/03/helen-haines-issues-warning-over-upsetting-deepfakes-spreading-on-social-media-ntwnfb"
+  },
+  {
+   "cat": "地产",
+   "t": "联邦银行 CEO：房价下跌让市场更可持续",
+   "s": "在预算税改被指加剧房价下滑之际，Matt Comyn 为改革辩护，并呼吁政策要有魄力。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992"
+  },
+  {
+   "cat": "地产",
+   "t": "通胀回升、经济走软、房市转弱：利率会怎么走？",
+   "s": "最新通胀数据推迟了降息预期，但房市转弱也让局面更复杂，文章分析几种可能。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/insights/inflation-is-rising-and-the-economy-is-softening-but-the-housing-market-is-weakening-what-does-it-mean-for-interest-rates/"
+  },
+  {
+   "cat": "地产",
+   "t": "预算改革前，投资房东可以这样省下数千元",
+   "s": "不少房东在联邦预算新规生效前卖房离场；文章列出四个步骤帮助投资者减少损失。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/how-investors-can-save-thousands-ahead-of-federal-budget-changes/"
+  },
+  {
+   "cat": "地产",
+   "t": "预算公布后半年，总理两套投资房估值共跌 120 多万",
+   "s": "房价下滑波及各阶层，连总理名下的两套投资物业也大幅缩水。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/pms-homes-suffer-12m-wipeout-after-budget/"
+  },
+  {
+   "cat": "地产",
+   "t": "专家：一个迹象显示房市正接近谷底",
+   "s": "一个疫情后涨了近八成的地区房价开始回落，专家反而认为这是见底的好信号。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/one-clear-sign-property-market-is-fast-approaching-rock-bottom/"
+  },
+  {
+   "cat": "地产",
+   "t": "预测：明年霍巴特房价涨幅将居各首府之首",
+   "s": "悉尼等多数首府可能继续下跌，新预测认为霍巴特表现最突出。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/hobart-home-prices-set-for-largest-growth-of-any-city/"
+  },
+  {
+   "cat": "地产",
+   "t": "Grand Designs 节目家庭撤回 Mitcham 房屋出售",
+   "s": "加息打击市场信心，即使大幅降价仍未卖出，这家人可能要再紧缩两年。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/grand-designs-mitch-pryor-pulls-mitcham-home-from-sale-amid-market-confidence-slash/"
+  },
+  {
+   "cat": "地产",
+   "t": "Cathy Freeman 的 Brighton 豪宅再降价",
+   "s": "这位奥运冠军和前夫出售 Brighton 豪宅，可能面临六位数的损失。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/cathy-freeman-slashes-brighton-mansion-price-by-500k/"
+  },
+  {
+   "cat": "地产",
+   "t": "演员 Sibylla Budd 拍卖 Flemington 住宅",
+   "s": "《The Secret Life of Us》女演员将她位于墨尔本内城 Flemington 的房子推出拍卖。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/aussie-actress-sibylla-budd-selling-inner-melbourne-home/"
+  },
+  {
+   "cat": "地产",
+   "t": "大洋路 Eastern View 百年农场 900 多万成交",
+   "s": "这处 1879 年以来第二次易手的农场吸引四组买家竞争。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/historic-eastern-view-farm-fetches-9m-in-second-sale-since-1879/"
+  },
+  {
+   "cat": "地产",
+   "t": "吉朗 Waurn Ponds 六房大宅刷新区内房价纪录",
+   "s": "该住宅建在 Austin’s Wines 第一座葡萄园的旧址上，吸引多名买家竞价。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/sprawling-sixbedroom-estate-breaks-waurn-ponds-price-record/"
+  },
+  {
+   "cat": "地产",
+   "t": "房东把花园棚屋违规出租，被罚 34.5 万元",
+   "s": "当局要求他付清罚款，否则可能坐牢；案例提醒房东违规出租的代价。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/try-to-profit-landlord-fined-345k-over-illegal-rental/"
+  },
+  {
+   "cat": "地产",
+   "t": "节能房屋能帮租客省钱，房东有什么好处？",
+   "s": "文章介绍一种新的融资方式，让房东升级保温节能时租客和房东都能受益。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/energy-efficient-homes-can-cut-costs-for-renters-but-whats-in-it-for-landlords-this-approach-could-bridge-the-divide-295976"
+  },
+  {
+   "cat": "地产",
+   "t": "报告：极端天气让澳洲房主承受越来越高的成本",
+   "s": "新研究指出房主面对极端天气的风险加大，并说明哪些人最容易受影响。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/new-report-reveals-the-shocking-cost-of-extreme-weather-for-aussie-homeowners/"
+  },
+  {
+   "cat": "地产",
+   "t": "防灾改造平均花 16.8 万，可减少约 27.9 万损失",
+   "s": "研究估算了为房屋防火、防洪、防风暴和防热浪做准备的成本和收益。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/protecting-aussie-homes-from-disasters-costs-168000-saves-279000/"
+  },
+  {
+   "cat": "移民",
+   "t": "学生签证境内申请限制：移民局列出 8 种例外情况",
+   "s": "自 10 月 2 日起多数临时签证持有人须在境外递交学生签证，但同一院校延长、读博、升读更高学历等情况例外。",
+   "src": "Legit.ng",
+   "link": "https://www.legit.ng/world/1744485-australia-lists-8-exemptions-student-visa-application-restriction-foreigners/"
+  },
+  {
+   "cat": "移民",
+   "t": "截至 11 月 27 日，持有 2027 年学生签证者约 4.77 万人",
+   "s": "约为 29.5 万计划规模的 16%；10 月境外高等教育签证申请比去年同期少约 39%。",
+   "src": "Wisevoter",
+   "link": "https://wisevoter.com/world/au/2026/12/03/australia-student-visa-approvals-fall-2027"
+  },
+  {
+   "cat": "移民",
+   "t": "新法改变行政上诉审裁处（ART）作出移民裁决的方式",
+   "s": "移民行业资讯网站介绍了 ART 审理移民复审案件的新规定。",
+   "src": "Migration Alliance",
+   "link": "https://migrationalliance.com.au/immigration-daily-news/entry/2026-12-new-laws-change-how-the-art-gives-migration-decisions.html"
+  },
+  {
+   "cat": "移民",
+   "t": "政府更新留学生健康保险（OSHC）说明",
+   "s": "官方发布新版海外学生健康保险说明，留学生和家属可核对自己的保险要求。",
+   "src": "Migration Alliance",
+   "link": "https://migrationalliance.com.au/immigration-daily-news/entry/2026-12-australian-government-publishes-updated-overseas-student-health-cover-fact-sheet.html"
+  },
+  {
+   "cat": "中澳",
+   "t": "澳洲想减少对中国关键矿产的依赖，仍面临难关",
+   "s": "澳美承诺为澳洲关键矿产项目投入 60 亿元，但实际到位多少资金仍有疑问。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-04/australia-us-critical-minerals-deal-one-year-high-costs-funding/107349190"
+  },
+  {
+   "cat": "中澳",
+   "t": "英伟达 CEO 黄仁勋在美国参院听证会上被问 AI 芯片走私和涉华间谍案",
+   "s": "议员追问芯片疑遭走私到中国，以及他是否注意到一名疑似中国间谍的“危险信号”。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-04/jensen-huang-testimony-key-takeaways/107460002"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲经济放缓，“衰退”对不少人已是现实",
+   "s": "利率、通胀和失业上升，许多打工族和小企业已经感受到压力。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-04/australian-workers-businesses-economic-slowdown-recession/107452834"
+  },
+  {
+   "cat": "生活",
+   "t": "联邦年中预算更新将以“省钱”为主，部分选民可能吃亏",
+   "s": "政府把年中经济展望定位为“小预算”，要削减开支，说服选民并不容易。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/grattan-on-friday-a-savings-mini-budget-could-be-quite-tart-for-some-voters-297526"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲每年仍给矿企约 50 亿元柴油退税，被指不合理",
+   "s": "财长正找地方省钱，作者认为这项对高利润企业的补贴值得取消。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/australia-is-still-giving-miners-5-billion-a-year-in-diesel-rebates-it-doesnt-add-up-297643"
+  },
+  {
+   "cat": "生活",
+   "t": "新版膳食指南：建议少喝果汁，每天吃 500 克蔬果",
+   "s": "这是十多年来首次更新澳洲膳食指南，也更鼓励植物蛋白。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-03/new-dietary-guidelines-plant-based-protein/107450380"
+  },
+  {
+   "cat": "生活",
+   "t": "Woolworths 积分换保鲜盒活动缺货，被指可能违反“诱饵广告”法",
+   "s": "不少顾客攒够积分却换不到热门保鲜盒，超市被提醒可能违规。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-04/bait-advertising-concerns-woolworths-container-giveaway/107450752"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲迎来早到热浪，可在线追踪各地气温",
+   "s": "ABC 推出实时气温追踪，今年夏天预计比平均更热。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-04/temperatures-heatwave-climate-tracker/107399370"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞灯装饰被当作“滋扰”，有人被罚 2590 元",
+   "s": "一些市政府对过度的圣诞灯光装饰开出高额罚单。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/nuisance-christmas-lights-trigger-2590-fine/"
+  },
+  {
+   "cat": "生活",
+   "t": "今夏海滩可查“蓝瓶子”水母预测",
+   "s": "新的 AI 工具首次让海边游泳的人提前看到蓝瓶子水母可能出现的地点。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/a-bluebottle-sting-can-ruin-an-ocean-swim-this-new-ai-tool-can-forecast-where-they-will-be-295457"
+  },
+  {
+   "cat": "生活",
+   "t": "儿童捏捏玩具（squishy）致烫伤，千万别放进微波炉",
+   "s": "文章解释这类玩具的成分和危险，提醒家长注意。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/squishies-are-causing-burns-in-children-whats-in-these-toys-and-what-can-make-them-dangerous-298005"
+  },
+  {
+   "cat": "生活",
+   "t": "ASIO 提醒：邦迪恐袭周年前后有模仿袭击风险",
+   "s": "澳洲安全情报局已提醒犹太社区团体提高警惕。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-03/asio-warns-copycat-bondi-terror-attack-risk/107459306"
+  },
+  {
+   "cat": "生活",
+   "t": "eSafety：三分之一员工三年内在职场遭遇科技手段的骚扰",
+   "s": "包括伪造裸照和监视等，但只有约 15% 的事件被举报。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/04/technology-facilitated-abuse-australian-workers-bosses-esafety"
+  }
+ ]
+}
