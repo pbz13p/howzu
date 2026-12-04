@@ -110,7 +110,7 @@ async function loadStats() {
   const CONTACT = /^(call|sms|wechat|book-send|lead-send|owner-lead|ask-tbc|callback)(:|@|$)/, Q = E.filter(r => CONTACT.test(r.ev));
   const chOf = r => (r.ev.split("@")[1] || "未记录（11/14 前）");
   const CH = { google: "Google", search: "其它搜索引擎", xiaohongshu: "小红书", facebook: "Facebook / Instagram", wechat: "微信", direct: "直接打开" };
-  const refCh = h => { h = String(h || ""); if (!h) return "直接打开"; if (/(^|\.)google\./.test(h)) return "Google"; if (/xiaohongshu|xhslink/.test(h)) return "小红书"; if (/facebook|fb\.com|instagram/.test(h)) return "Facebook / Instagram"; if (/wechat|weixin/.test(h)) return "微信"; if (/bing|baidu|duckduckgo|yahoo/.test(h)) return "其它搜索引擎"; return CH[h] || h; };
+  const refCh = h => { h = String(h || ""); if (!h) return "直接打开"; if (h === "(site)") return "站内跳转"; if (/(^|\.)google\./.test(h)) return "Google"; if (/xiaohongshu|xhslink/.test(h)) return "小红书"; if (/facebook|fb\.com|instagram/.test(h)) return "Facebook / Instagram"; if (/wechat|weixin/.test(h)) return "微信"; if (/bing|baidu|duckduckgo|yahoo/.test(h)) return "其它搜索引擎"; return CH[h] || h; };
   const by = (arr, f) => { const m = new Map(); arr.forEach(r => { const k = f(r); if (k) m.set(k, (m.get(k) || 0) + 1); }); return [...m].sort((a, b) => b[1] - a[1]); };
   const days = []; for (let i = 0; i < 30; i++) days.push(day(Date.now() - i * 864e5));
   let vd = new Map(by(V, r => day(r.at))), ed = new Map(by(E, r => day(r.at)));
@@ -141,7 +141,7 @@ async function loadStats() {
     tbl("浏览来自哪个渠道", by(V, r => refCh(r.ref))) +
     tbl("询盘明细（动作 · 房源）", by(Q, r => r.ev.split("@")[0])) +
     tbl("其它点击（相关房源、预约入口等）", by(E.filter(r => !CONTACT.test(r.ev)), r => r.ev.split("@")[0])) +
-    tbl("来源网站", by(V, r => r.ref || "直接打开 / 微信等")) +
+    tbl("来源网站", by(V.filter(r => r.ref !== "(site)"), r => r.ref || "直接打开 / 微信等")) +
     (NF.length ? tbl("打不开的链接（404，可能是旧房源或打错的地址）", by(NF, r => r.path.slice(4) + (r.ref ? " ← " + r.ref : ""))) : "");
 }
 let LF = ""; // 询盘筛选：""=全部，"代看房"=只看代看房预约

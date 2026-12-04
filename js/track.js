@@ -7,6 +7,7 @@
   function refHost() {
     try { var h = document.referrer ? new URL(document.referrer).hostname : ""; return h === location.hostname ? "" : h; } catch (e) { return ""; }
   }
+  function sameSite() { try { return !!document.referrer && new URL(document.referrer).hostname === location.hostname; } catch (e) { return false; } }
   // 把来源归到几个渠道；认不出的保留域名
   function classify(utm, host, ua) {
     var s = String(utm || "").toLowerCase().replace(/[^a-z0-9_.-]/g, "").slice(0, 20);
@@ -45,7 +46,8 @@
       if (!U || !K || /localhost|127\.0\.0\.1/.test(location.hostname) || navigator.webdriver) return;
       ev = String(ev || "view");
       // 浏览记来源网站（没有来源但在微信里打开就记 wechat；带 utm 的记 utm 渠道）；咨询事件末尾带首次来源渠道
-      var cur = current(), ref = refHost() || (cur !== "direct" ? cur : "");
+      // 站内点击（从好租的另一页过来）记 "(site)"，这样“直接”只剩真正直接打开的，渠道统计才准
+      var cur = current(), ref = refHost() || (cur !== "direct" ? cur : "") || (sameSite() ? "(site)" : "");
       if (ev !== "view") ev = ev.slice(0, 39 - SRC.length) + "@" + SRC;
       fetch(U + "/rest/v1/pageviews", { method: "POST", keepalive: true,
         headers: { apikey: K, Authorization: "Bearer " + K, "Content-Type": "application/json", Prefer: "return=minimal" },

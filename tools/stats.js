@@ -10,7 +10,8 @@ const root = path.join(__dirname, "..");
 const CONTACT = /^(call|sms|wechat|book-send|lead-send|owner-lead|ask-tbc|callback)(:|@|$)/;
 const LEAD_KINDS = ["求租需求", "房东托管咨询", "买房咨询", "回电请求", "代看房", "找房订阅"];
 const CH = { google: "Google", search: "其它搜索", xiaohongshu: "小红书", facebook: "Facebook", wechat: "微信", direct: "直接", alert: "订阅邮件" };
-const refCh = h => { h = String(h || ""); if (!h) return "直接"; if (/(^|\.)google\./.test(h)) return "Google"; if (/xiaohongshu|xhslink/.test(h)) return "小红书";
+const SELF = "(site)"; // track.js：站内点击（从好租另一页过来）
+const refCh = h => { h = String(h || ""); if (!h) return "直接"; if (h === SELF) return "站内跳转"; if (/(^|\.)google\./.test(h)) return "Google"; if (/xiaohongshu|xhslink/.test(h)) return "小红书";
   if (/facebook|fb\.com|instagram/.test(h)) return "Facebook"; if (/wechat|weixin/.test(h)) return "微信"; if (/bing|baidu|duckduckgo|yahoo/.test(h)) return "其它搜索"; return h; };
 const evCh = ev => { const c = String(ev || "").split("@")[1]; return c ? (CH[c] || c) : "未记录"; };
 const melDay = t => new Date(t).toLocaleDateString("en-CA", { timeZone: "Australia/Melbourne" });
@@ -39,7 +40,10 @@ function summarize({ pv = [], leads = [], own = [], pub = [], now = Date.now() }
     updated: melDay(now), window: "近 30 天（需求热度近 60 天）",
     views30: V.length, enquiries30: Q.length, conversionPct: V.length ? +(Q.length / V.length * 100).toFixed(1) : 0,
     mobilePct: V.length ? Math.round(V.filter(r => r.mobile).length / V.length * 100) : 0,
-    viewChannels: top(V, r => refCh(r.ref)), enquiryChannels: top(Q, r => evCh(r.ev)),
+    viewChannels: top(V, r => refCh(r.ref)),
+    // 进站：去掉站内跳转，剩下的每条≈一次从外面进来（12/4 起 track.js 才区分站内，之前的站内跳转混在“直接”里）
+    entries30: V.filter(r => r.ref !== SELF).length, entryChannels: top(V.filter(r => r.ref !== SELF), r => refCh(r.ref), 6),
+    enquiryChannels: top(Q, r => evCh(r.ev)),
     forms30: byKind, // 表单留资（回电、求租、托管、代看房、订阅……）条数
     liveListings: ownLive.length + pubLive.length, liveOwn: ownLive.length, livePublic: pubLive.length,
     studyAbroad: { views: V.filter(isSA).length, inspectOpen: E.filter(r => /^inspect:open/.test(r.ev)).length, inspectBook: E.filter(r => /^inspect:book/.test(r.ev)).length,
@@ -57,6 +61,7 @@ function metricsBlock(s) {
     `## 📊 自动读数（${s.updated}，近 30 天，每天更新）`,
     `- **月访问量** ${s.views30} 次浏览（手机 ${s.mobilePct}%）· **月询盘** ${s.enquiries30} 次（转化 ${s.conversionPct}%）· **在线房源** ${s.liveListings} 套（自管 ${s.liveOwn} + 房东发布 ${s.livePublic}）`,
     `- 浏览渠道前三：${fmtCh(s.viewChannels)}；询盘渠道前三：${fmtCh(s.enquiryChannels)}`,
+    `- 进站 ${s.entries30} 次（去掉站内跳转；12/4 前的站内跳转仍算在“直接”里，月底才准），进站渠道：${fmtCh(s.entryChannels || [])}`,
     `- 表单留资：${Object.entries(s.forms30).map(([k, n]) => `${k} ${n}`).join("、")}`,
     `- 开学季专区：访问 ${s.studyAbroad.views} · 询盘 ${s.studyAbroad.enquiries} · 代看房入口点击 ${s.studyAbroad.inspectOpen} → 提交 ${s.studyAbroad.inspectBook}（代看房预约 ${s.studyAbroad.inspectRows} 条）· 渠道 ${fmtCh(s.studyAbroad.channels)}`,
     `- 楼盘百科：浏览 ${s.building.views} · 询盘 ${s.building.enquiries} · 楼盘订阅 ${s.building.subs}；找房订阅 ${s.alerts.subscribers} 人，订阅邮件带来浏览 ${s.alerts.views}、询盘 ${s.alerts.enquiries}`,

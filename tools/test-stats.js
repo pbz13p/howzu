@@ -13,6 +13,7 @@ const pv = [
   { at: d(4), path: "/building/eureka-tower.html", ref: "", mobile: true, ev: "alert:sub@direct" },
   { at: d(5), path: "/rentals.html?utm_source=alert", ref: "", mobile: true, ev: "view" },
   { at: d(5), path: "/rent/3005.html", ref: "", mobile: true, ev: "related:x@direct" },
+  { at: d(6), path: "/rentals.html", ref: "(site)", mobile: true, ev: "view" }, // 站内跳转
   { at: d(6), path: "404 /old", ref: "", mobile: true, ev: "view" },
   { at: d(40), path: "/", ref: "", mobile: true, ev: "view" }, // 超出 30 天
 ];
@@ -29,7 +30,8 @@ const leads = [
 const own = [{ id: "a", status: "live" }, { id: "b", status: "live" }, { id: "c", status: "let" }];
 const pub = [{ id: "a", status: "live", kind: "整套出租" }, { id: "z", status: "live", kind: "整套出租" }];
 const s = S.summarize({ pv, leads, own, pub, now });
-ok("浏览只算 30 天内、去掉 404", s.views30 === 5, `(${s.views30})`);
+ok("浏览只算 30 天内、去掉 404", s.views30 === 6, `(${s.views30})`);
+ok("进站去掉站内跳转", s.entries30 === 5 && s.entryChannels.some(([k, n]) => k === "Google" && n === 1) && !s.entryChannels.some(([k]) => k === "站内跳转") && s.viewChannels.some(([k]) => k === "站内跳转"), JSON.stringify(s.entryChannels));
 ok("询盘只算联系动作（电话、回电），不算相关房源/订阅", s.enquiries30 === 2, `(${s.enquiries30})`);
 ok("在线房源去重（自管 2 + 房东 1）", s.liveListings === 3 && s.livePublic === 1);
 ok("开学季专区访问 / 代看房入口 / 询盘", s.studyAbroad.views === 1 && s.studyAbroad.inspectOpen === 1 && s.studyAbroad.enquiries === 1 && s.studyAbroad.inspectRows === 1);
