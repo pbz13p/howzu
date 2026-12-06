@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 722,
+ "views30": 739,
  "enquiries30": 3,
  "conversionPct": 0.4,
  "mobilePct": 83,
  "viewChannels": [
   [
    "直接",
-   682
+   697
   ],
   [
    "Facebook",
-   17
+   19
   ],
   [
    "微信",
    11
   ]
  ],
- "entries30": 722,
+ "entries30": 739,
  "entryChannels": [
   [
    "直接",
-   682
+   697
   ],
   [
    "Facebook",
-   17
+   19
   ],
   [
    "微信",
@@ -81,7 +81,7 @@
   ]
  },
  "building": {
-  "views": 41,
+  "views": 42,
   "enquiries": 0,
   "subs": 0
  },
