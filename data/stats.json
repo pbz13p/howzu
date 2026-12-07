@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-07",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 749,
+ "views30": 750,
  "enquiries30": 3,
  "conversionPct": 0.4,
  "mobilePct": 83,
  "viewChannels": [
   [
    "直接",
-   706
+   707
   ],
   [
    "Facebook",
@@ -19,11 +19,11 @@
    11
   ]
  ],
- "entries30": 749,
+ "entries30": 750,
  "entryChannels": [
   [
    "直接",
-   706
+   707
   ],
   [
    "Facebook",
@@ -68,7 +68,7 @@
  "liveOwn": 4,
  "livePublic": 0,
  "studyAbroad": {
-  "views": 5,
+  "views": 6,
   "inspectOpen": 2,
   "inspectBook": 0,
   "enquiries": 0,
@@ -76,7 +76,7 @@
   "channels": [
    [
     "直接",
-    5
+    6
    ]
   ]
  },
