@@ -33,6 +33,8 @@
 
 每条做完在这里把 [ ] 改成 [x]，并在 LOG 写清楚"之前怎样 → 现在怎样"，最好附上截图路径。
 
+0. [ ] **改正文字：补上“转押金（Portable Rental Bond）”**（来自需求周报 2026-12-07，证据见 DEMAND.md；guide/ 文件归督导改，机器人不要动 guide/）。维州 2026-07-01 起，押金已在 RTBA 的租客搬家时可以把旧押金直接转到新房，付 $25 手续费（新押金更高就补差额），不用先垫第二份押金；旧房东扣押金照旧走流程，政府先垫，有争议找 RDRV。现在网站完全没提：guide/rental-law-changes.html 时间表缺“2026 年 7 月 1 日”一条（页面自称“一览”）；guide/bond.html 和 guide/move-in-cost.html（入住要准备多少钱）都按“要再交一份押金”算。要改：①时间表加 7/1 一条；②押金指南加一节“搬家可以转押金”（条件：旧押金在 RTBA、新租约已签、合租人一起搬；新房东/中介在 RTBA 发起押金请求，租客收到邮件后选择转入）；③入住计算器加一句“从维州另一处搬来、押金在 RTBA：押金这项可能只要 $25 + 差额”。来源：CAV 2026-07-01《Portable rental bonds are now here》、Tenants Victoria《No more double bond for renters》。另外待核：时间表里“2027-06-01 提前退租赔偿上限、额外钥匙”来自 CAV 列表，对应的 Consumer Legislation Amendment Bill 2026 在 7/30 上院二读后休会，是否通过、换政府后是否照常生效还查不到；CAV 官网恢复后核对，不准确就改。
+
 1. [x] 每套房一个独立页面（rentals.html?id=xxx 或 listing 页），有正确的标题、首图和描述分享卡片（og:title/og:image/og:description）。在微信、小红书、Google 里转发出去都能看到图和租金；全部在租房源加进 sitemap.xml（现在只有 4 个网址）。对标：realestate、Domain 每套房都有独立页，能被搜到。
 2. [x] 留住需求："没找到合适的？留下需求，有新房第一时间通知你"。表单只填区域、预算、房型、入住时间、微信或邮箱；存进 Supabase 已有的表，存不下就在 supabase/ 写建表提案，由老板确认。房少的时候，这是把来访者变成租客池最重要的一步。对标：Domain/realestate 的 "Save search + alert"。
 3. [~]（大部分完成，等老板补自管房源的押金/租期） 房源详情加一行关键信息栏：押金 / 可入住 / 租期 / 看房方式，手机上一眼能看到，不用读介绍。对标 realestate 的 Bond / Available 栏。

@@ -60,3 +60,17 @@
 - 法规核对：本周没有新生效的租房规定（CAV 下一批仍是 2027-03-01、2027-06-01）。全站搜了“选举 / 工党 / 州政府”，指南里没有把选举承诺写成规则的地方；news/ 每日新闻页里的选举报道是当天新闻，不算过时。**不需要改正文字**。
 - 清单变化：新增第 19 条（排在 18 后面；清单 1–18 除 3、5、15 外都已完成，所以 19 是机器人下一个要做的新功能）。
 用量：token 总计 1,819,421（输入 38 / 输出 15,947 / 缓存写 166,929 / 缓存读 1,636,507），折合约 $1.06（按 API 价折算，实际扣订阅额度）
+
+## 2026-12-07（每周需求周报）
+说明：小红书、知乎、亿忆网、Reddit、Whirlpool 本周搜索仍找不到近 1–2 周可引用的公开新帖（搜索引擎基本没收录，按规则不登录）；本周证据来自官方、租客组织和行业数据。CAV 官网“新规”页本周仍跳转维护页，CAV 新闻页可读。
+
+| 需求 / 痛点（大白话） | 证据 | 来源 | 好租可以做什么 |
+|---|---|---|---|
+| 搬家要先垫第二份押金，钱紧（12–3 月是搬家高峰） | 2026-07-01 起维州“转押金”上线：押金在 RTBA 的租客可把旧押金转到新房，$25 手续费，新押金更高补差额，合租人要一起搬；州政府 7/24 称开通三周已转 $100 万+，平均每人少垫 $2,500+。Cotality：每年 12 月到 3 月新挂牌租房约多 9%（搬家季） | [CAV 7/1](https://www.consumer.vic.gov.au/latest-news/portable-rental-bonds-are-now-here)、[Tenants Victoria](https://tenantsvic.org.au/news/no-more-double-bond-for-renters/)、[州长新闻 7/24](https://www.premier.vic.gov.au/renters-bank-1-million-worth-portable-bonds)、[SBS（Cotality 季节规律）](https://www.sbs.com.au/news/article/summer-rental-property-market-heating-up/cgrp2mvbv) | **网站完全没提**：新规时间表缺 7/1 一条，押金指南和入住费用计算器按“再交一份押金”算。**清单最前面加第 0 条“改正文字”**（guide/ 归督导改）。以后可在自管房源详情写“支持转押金”（要 Frank 确认 Cendant 流程） |
+| 市场继续转松，租客有底气比价、讲价 | Cotality：11 月全国空置率 2.5%（3 个月前 2.0%，一年前 1.7%），墨尔本租金一个季度只涨 0.2%（基本持平）；SQM：10 月墨尔本空置率 2.0%，首都最高 | [MacroBusiness 12/1（Cotality）](https://www.macrobusiness.com.au/2026/12/tenants-rejoice-as-vacancy-rates-jump-and-rental-growth-eases/)、[API Magazine（SQM）](https://www.apimagazine.com.au/news/article/rental-markets-split-as-perth-tightens-while-sydney-melbourne-ease) | 已由第 16、18、19 条覆盖（均已上线），不加新条 |
+| 租金占收入太高 | National Shelter-SGS 租房负担指数：墨尔本已企稳但仍是有记录以来最差；领 JobSeeker 的单身要拿 62% 收入交租（Tenants Victoria 11/24） | [Tenants Victoria 11/24](https://tenantsvic.org.au/?p=40484) | 已有：入住费用计算器按“租金不超过收入 30%”算。只记录 |
+| 换政府后租房规定会不会变 | 联盟党新政府（Jess Wilson 11/30 前后宣誓）的地产承诺是土地税门槛 5 年提到 $30 万、首置 $100 万以下免印花税、撤短租税，没提租房规定；Consumer Legislation Amendment Bill 2026（提前退租赔偿上限、额外钥匙、网上直接交 RTBA 押金）7/30 在上院二读后休会，是否通过查不到 | [Smart Property Investment 11/30](https://www.smartpropertyinvestment.com.au/investor-strategy/28378-can-victorias-new-government-bring-property-investors-back)、[Elite Agent 11/30](https://eliteagent.com/victoria-election-what-new-property-policy-means/)、[议会记录 7/30](https://www.parliament.vic.gov.au/parliamentary-activity/hansard/hansard-details/HANSARD-974425065-36096) | 待核：新规页里“2027-06-01 提前退租赔偿上限”一条，CAV 官网恢复后核对（已写进第 0 条） |
+
+- 法规核对：全站搜“转押金 / portable / 两份押金”，没有任何一页提到 7/1 生效的转押金 → 已加第 0 条改正文字。其余已有说法（90 天涨租通知、押金上限一个月、9/9 直接交 RTBA、10/13 不收申请费）本周没有变化。
+- 清单变化：最前面新加第 0 条（改正文字，督导改 guide/）。第 16–19 条都已上线，市场转松的证据继续支持它们，不加新功能条。
+用量：token 总计 2,318,624（输入 60 / 输出 29,871 / 缓存写 231,304 / 缓存读 2,057,389），折合约 $1.36（按 API 价折算，实际扣订阅额度）
