@@ -1,0 +1,292 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "墨尔本西区 Altona 一家健身房遭枪击",
+   "s": "警方称昨夜有人向 Altona 一家健身房连开多枪，建筑严重受损。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/vic-altona-gym-shooting/107472830"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "巨石击穿挡风玻璃致巴士司机身亡，涉事卡车车主已联系警方",
+   "s": "上周五 Donnybrook Road 一名 63 岁巴士司机被落石砸中身亡，疑涉事卡车的车主已主动联系警方，司机身份仍在调查。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-07/donnybrook-bus-rock-crash-truck-owner/107470206"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "墨尔本外围非法倾倒垃圾激增，居民呼吁维州尽快改革",
+   "s": "多名业主和居民不满城郊非法倾倒问题越来越严重，批评有关部门处理不力。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/victoria-illegal-dumping-sunbury-diggers-rest-epa/107354478"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州 Jess Wilson 新政府请交通基建专家牵头审查郊区铁路环线",
+   "s": "新政府宣布由一位交通基础设施专家负责审查 Suburban Rail Loop 项目。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Clayton 消防站消防车起火，工会批评前政府投入不足",
+   "s": "Clayton 消防站一辆消防车起火，消防工会称这暴露了前届政府的问题。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "选举后 Kensington 拍卖升温，多套房比预期高出约 10 万",
+   "s": "墨尔本整体清盘率偏弱，但 Kensington 有多套房成交价比预期高出约 10 万元。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/postelection-surge-drives-kensington-auctions-to-sixfigure-premiums/"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "因规划审批延误，《The Block》2027 年 Sunbury 季被取消",
+   "s": "九台宣布取消原定在墨尔本西北 Sunbury 拍摄的 2027 季节目，原因与规划延误有关。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/the-block-sunbury-season-canned-for-2027-planning-delays/"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Templestowe 城堡式豪宅挂牌，标价 380 万",
+   "s": "墨尔本东北一处约一英亩的五卧翻新住宅上市，带泳池和网球场。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/templestowe-castle-home-hits-market-with-38m-price-tag/"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Cape Otway 考拉数量激增，引发扑杀担忧",
+   "s": "维州西南 Cape Otway 的考拉种群快速增长，有人担心最终可能需要扑杀。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-06/cape-otway-koala-population-boom-raises-cull-fears/107383920"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "咖啡加海景：维州海边哪些公寓兼顾生活和地段",
+   "s": "文章介绍维州海滨地区几处兼顾生活方式和交通位置的公寓项目。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/coffee-and-coast-the-victorian-coastal-apartments-that-bring-lifestyle-and-location/"
+  },
+  {
+   "cat": "地产",
+   "t": "澳储行今年最后一次议息，市场预计维持利率不变",
+   "s": "澳储行今天召开年内最后一次会议，普遍预期利率按兵不动。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/asx-markets-business-live-news-december-8-2026/107469304"
+  },
+  {
+   "cat": "地产",
+   "t": "美联储下一步决定，或影响澳洲利率走向",
+   "s": "有房贷的人今天盯着澳储行，但分析认为美联储即将作出的决定同样会影响澳洲利率。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/verrender-column/107470308"
+  },
+  {
+   "cat": "地产",
+   "t": "回顾 2026 年楼市：房贷压力、租金上涨、房价下跌",
+   "s": "ABC 盘点今年各类家庭在房贷、租房和房价下跌中的处境。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/2026-australia-housing-market-wrap-mortgage-rental-pain/107442332"
+  },
+  {
+   "cat": "地产",
+   "t": "调查：三分之二房东计划再次加租",
+   "s": "一项全国房东调查显示，多数人打算再一轮较大幅度加租，并说明了打算加租的时间。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/two-in-three-landlords-plan-to-hike-rents-survey-finds/"
+  },
+  {
+   "cat": "地产",
+   "t": "墨尔本上班族租房观念在变：不只是找一套公寓",
+   "s": "越来越多墨尔本租客对住处的要求超出“有个公寓住”，更看重生活配套。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/the-rental-reset-changing-what-melbourne-professionals-want-from-a-home/"
+  },
+  {
+   "cat": "地产",
+   "t": "新地块成交大跌，但全国地价仍涨两位数",
+   "s": "利率处于 18 年高位，买家远离新开发区，但地块价格最高仍上涨约 23%。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/aus-land-prices-surge-by-double-digits-as-national-block-sales-collapse/"
+  },
+  {
+   "cat": "地产",
+   "t": "银行预测：2027 年布里斯班房价跌幅将居全国之首",
+   "s": "一家大银行预计布里斯班明年房价中位数将下跌数十万元，领跌全国。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/brisbane-predicted-to-be-hit-with-australias-largest-home-price-fall-in-2027/"
+  },
+  {
+   "cat": "地产",
+   "t": "Ray White 经济学家：澳洲能避开衰退，利率仍可能下调",
+   "s": "Nerida Conisbee 认为澳洲可以避免衰退，但家庭承担了很大一部分压力。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/ray-white-economist-nerida-conisbee-explains-why-australia-will-dodge-a-recession/"
+  },
+  {
+   "cat": "地产",
+   "t": "联邦税改后，凯恩斯近 800 套出租房退出市场",
+   "s": "数据显示今年凯恩斯约六分之一的出租房源因投资者抛售而消失。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/nearly-800-cairns-rental-homes-wiped-from-market-after-federal-tax-changes/"
+  },
+  {
+   "cat": "地产",
+   "t": "楼市低迷拖累印花税，昆州预算缺口 17 亿",
+   "s": "待售房屋积压、买家观望，昆州印花税收入短缺居全国之首。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/queensland-faces-17bn-budget-blow-as-property-downturn-slashes-stamp-duty-revenue/"
+  },
+  {
+   "cat": "地产",
+   "t": "TikTok 租房骗局：一对夫妇被迫搬离“梦想出租屋”",
+   "s": "两人以为找到了理想住处，后来才发现是社交平台上的租房诈骗。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/couple-lose-home-in-shock-tiktok-scam/"
+  },
+  {
+   "cat": "地产",
+   "t": "Frasers Property 扩张吉朗，2027 年起建 900 套住宅社区",
+   "s": "吉朗一处旧养牛场将改建为约 900 户的住宅社区，并保留部分历史木构件。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/frasers-property-expands-geelong-footprint-to-deliver-900home-estate-from-2027/"
+  },
+  {
+   "cat": "移民",
+   "t": "过桥签证新规 12 月 5 日生效：申请须挂靠可在境内获批的签证",
+   "s": "BVA、BVB、BVC 的申请条件收紧，须与一个可在澳洲境内批出的实质签证相关联，适用于 12 月 5 日起递交的申请。",
+   "src": "McKkr's 移民",
+   "link": "https://mckkrs.com.au/migration-news/migration-amendment-bridging-visa-reform-regulations-2026"
+  },
+  {
+   "cat": "移民",
+   "t": "境内递签加收 1500 元：一家四口可能多付约 6000 元",
+   "s": "SBS 解读新附加费：伴侣、父母、子女等境内申请也要交，且按每位家庭成员收取，伴侣签境内申请费升至 13210 元。",
+   "src": "SBS 新闻",
+   "link": "https://www.sbs.com.au/news/article/people-will-think-much-more-carefully-how-australias-new-1-500-visa-fee-will-work/2a73jwms9"
+  },
+  {
+   "cat": "移民",
+   "t": "在澳印度女性谈移居感受：生活品质“降级”",
+   "s": "一名在澳生活的印度女性分享了她对澳洲生活的看法，认为是一次“生活方式降级”。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/expat-living-in-australia-describes-it-as-a-lifestyle-downgrade/"
+  },
+  {
+   "cat": "生活",
+   "t": "中期预算更新：失业率预计 2028 年中升至 5.25%",
+   "s": "财长 Chalmers 公布年中经济和财政展望，对经济前景的预测偏悲观。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/treasury-forecasts-unemployment-to-peak-at-5-25-in-mid-2028-in-gloomy-updated-numbers-297522"
+  },
+  {
+   "cat": "中澳",
+   "t": "第十届中澳高级别对话在悉尼举行",
+   "s": "约 40 名代表参加，澳方团长 Craig Emerson 表示双边贸易额自 2015 年以来增长一倍多。",
+   "src": "CGTN",
+   "link": "https://news.cgtn.com/news/2026-12-04/10th-session-of-China-Australia-High-Level-Dialogue-held-in-Sydney-1SB453LXAac/share_amp.html"
+  },
+  {
+   "cat": "中澳",
+   "t": "民调：仅四成澳洲人认为美国在地区安全上靠得住",
+   "s": "UTS 澳中关系研究院民调显示，41% 受访者认为可依赖美国，70% 支持加强与中国的联系。",
+   "src": "UTS 澳中关系研究院",
+   "link": "https://www.uts.edu.au/news/2026/12/australia-china-weekly-brief-december-2026-issues"
+  },
+  {
+   "cat": "中澳",
+   "t": "拟对中国产铝门窗征反倾销税，开发商担心推高房价",
+   "s": "开发商反对拟议的反倾销和反补贴税，贸易救济委员会最终建议预计 12 月 23 日出炉。",
+   "src": "UTS 澳中关系研究院",
+   "link": "https://www.uts.edu.au/news/2026/12/australia-china-weekly-brief-december-2026-issues"
+  },
+  {
+   "cat": "生活",
+   "t": "刚果归国新州男子埃博拉检测呈阴性",
+   "s": "此前疑似感染埃博拉的男子检测结果为阴性，卫生部门称他确诊疟疾，正在接受治疗。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/nsw-traveller-suspected-ebola-case-returns-negative-result-nsw/107470164"
+  },
+  {
+   "cat": "生活",
+   "t": "新冠病例上月激增五成，老年人受影响最大",
+   "s": "11 月新冠病例上升 51%，但总体数量仍明显低于去年同期。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/covid-cases-up-51-per-cent/107471672"
+  },
+  {
+   "cat": "生活",
+   "t": "锂电池起火数百起，圣诞前消防发出警告",
+   "s": "昆州消防部门称今年锂电池已引发 280 起火灾，圣诞前发出提醒。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/qld-lithium-ion-batteries-fire-warning/107471888"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞聚会出事可能被开除，雇主也可能被告",
+   "s": "雇主对员工聚会的法律责任可能比想象的大，甚至延伸到续摊。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/when-christmas-work-parties-go-wrong-you-can-be-fired-employers-can-also-face-court-298113"
+  },
+  {
+   "cat": "生活",
+   "t": "家用电池补贴若大幅削减，或影响 43 万户家庭",
+   "s": "模型显示即使只削减 25%，未来十年也可能少 12.3 万户安装电池。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/environment/2026/dec/07/cheaper-home-batteries-program-cuts-energy-bills-australia-mid-year-budget"
+  },
+  {
+   "cat": "生活",
+   "t": "CSIRO：以可再生能源为主的电网仍是最便宜方案",
+   "s": "澳洲科学机构和能源市场运营商的测算显示，新建发电中可再生能源成本最低。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/renewable-dominant-grid-cheapest-gencost-shows/107462426"
+  },
+  {
+   "cat": "生活",
+   "t": "社媒禁令一年后，研究称多数青少年仍在刷",
+   "s": "新研究认为科技平台在阻止未成年人使用方面做得不够。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/one-year-into-australias-social-media-ban-a-new-study-suggests-most-teens-are-still-scrolling-296931"
+  },
+  {
+   "cat": "生活",
+   "t": "气象局网站访问量大跌，官方称因天气平静和 AI",
+   "s": "气象局把流量下降归因于天气较平稳和 AI 工具，而非对新网站不满。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞将至，更多在职家庭向慈善机构求助",
+   "s": "慈善机构称越来越多有工作的家庭在食物和礼物之间难以两全。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-08/changing-face-of-christmas-hardship/107469334"
+  },
+  {
+   "cat": "生活",
+   "t": "想在家做饭却不会？五个入门建议",
+   "s": "任何人都能学做饭，关键是先开始。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/want-to-cook-at-home-but-never-learned-how-5-tips-to-get-you-started-294232"
+  },
+  {
+   "cat": "生活",
+   "t": "孩子明年上小学？幼教老师教你怎么准备",
+   "s": "学会剥香蕉、用带锁的厕所这类小事，能帮孩子更快适应。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/is-your-child-about-to-start-school-an-early-childhood-teachers-advice-on-how-to-prepare-298109"
+  },
+  {
+   "cat": "生活",
+   "t": "三项民调显示工党支持率再创新低",
+   "s": "最新三份联邦民调中，工党初选票低于单一民族党。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/labor-and-albanese-continue-to-slide-to-record-lows-in-the-polls-297977"
+  }
+ ]
+}
