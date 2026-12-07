@@ -9,6 +9,7 @@ const pv = [
   { at: d(3), path: "/guide/study-abroad.html?utm_source=xhs", ref: "", mobile: true, ev: "view" },
   { at: d(3), path: "/guide/study-abroad.html", ref: "", mobile: true, ev: "inspect:open@xiaohongshu" },
   { at: d(3), path: "/guide/study-abroad.html", ref: "", mobile: true, ev: "callback:代看房@xiaohongshu" },
+  { at: d(3), path: "/guide/study-abroad-monash.html", ref: "www.google.com", mobile: true, ev: "view" }, // 大学分页也算专区
   { at: d(4), path: "/building/eureka-tower.html", ref: "", mobile: true, ev: "view" },
   { at: d(4), path: "/building/eureka-tower.html", ref: "", mobile: true, ev: "alert:sub@direct" },
   { at: d(5), path: "/rentals.html?utm_source=alert", ref: "", mobile: true, ev: "view" },
@@ -30,11 +31,11 @@ const leads = [
 const own = [{ id: "a", status: "live" }, { id: "b", status: "live" }, { id: "c", status: "let" }];
 const pub = [{ id: "a", status: "live", kind: "整套出租" }, { id: "z", status: "live", kind: "整套出租" }];
 const s = S.summarize({ pv, leads, own, pub, now });
-ok("浏览只算 30 天内、去掉 404", s.views30 === 6, `(${s.views30})`);
-ok("进站去掉站内跳转", s.entries30 === 5 && s.entryChannels.some(([k, n]) => k === "Google" && n === 1) && !s.entryChannels.some(([k]) => k === "站内跳转") && s.viewChannels.some(([k]) => k === "站内跳转"), JSON.stringify(s.entryChannels));
+ok("浏览只算 30 天内、去掉 404", s.views30 === 7, `(${s.views30})`);
+ok("进站去掉站内跳转", s.entries30 === 6 && s.entryChannels.some(([k, n]) => k === "Google" && n === 2) && !s.entryChannels.some(([k]) => k === "站内跳转") && s.viewChannels.some(([k]) => k === "站内跳转"), JSON.stringify(s.entryChannels));
 ok("询盘只算联系动作（电话、回电），不算相关房源/订阅", s.enquiries30 === 2, `(${s.enquiries30})`);
 ok("在线房源去重（自管 2 + 房东 1）", s.liveListings === 3 && s.livePublic === 1);
-ok("开学季专区访问 / 代看房入口 / 询盘", s.studyAbroad.views === 1 && s.studyAbroad.inspectOpen === 1 && s.studyAbroad.enquiries === 1 && s.studyAbroad.inspectRows === 1);
+ok("开学季专区访问 / 代看房入口 / 询盘", s.studyAbroad.views === 2 && s.studyAbroad.inspectOpen === 1 && s.studyAbroad.enquiries === 1 && s.studyAbroad.inspectRows === 1);
 ok("楼盘订阅", s.building.views === 1 && s.building.subs === 1);
 ok("找房订阅人数不受 30 天限制、订阅邮件浏览", s.alerts.subscribers === 1 && s.alerts.views === 1);
 ok("询盘渠道", s.enquiryChannels.length === 2 && s.enquiryChannels.some(([k]) => k === "Google"));

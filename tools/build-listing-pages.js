@@ -41,7 +41,7 @@ put("index.html", s => { const R = HR.html(list);
     .replace(/<div class="hr-r" id="hrR">[\s\S]*?<\/div><!--\/hrR-->|<div class="hr-r" id="hrR"><\/div>/, `<div class="hr-r" id="hrR">${R.cards}</div><!--/hrR-->`); });
 // 首页“好租干货”：在租房源下面放最新文章（区域页、学区页除外），新的在前；同一天的租房类排前面
 { const gd = path.join(root, "guide"), N = 6;
-  const posts = fs.readdirSync(gd).filter(f => f.endsWith(".html") && !/^(area-|zone-)/.test(f) && f !== "property.html").map(f => {
+  const posts = fs.readdirSync(gd).filter(f => f.endsWith(".html") && !/^(area-|zone-|study-abroad-)/.test(f) && f !== "property.html").map(f => {
     const h = fs.readFileSync(path.join(gd, f), "utf8"), d = h.match(/(20\d\d) 年 (\d+) 月 (\d+) 日更新/), t = (h.match(/<h1>([^<]*)<\/h1>/) || [])[1], k = (h.match(/class="kick">([^<]*)/) || [])[1] || "";
     const ds = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "";
     return t && d && { f, t, k: k.replace(/^租房指南 · |^房产干货 · /, ""), rent: /租房/.test(k), date: d[1] + String(d[2]).padStart(2, "0") + String(d[3]).padStart(2, "0"), md: `${+d[2]}/${+d[3]}`, ds: ds.slice(0, 46) + (ds.length > 46 ? "…" : "") };
@@ -68,7 +68,7 @@ for (const f of fs.readdirSync(path.join(root, "guide")).filter(f => /^area-.*\.
     live.map(x => `<entry><title>${X(x.title)} · $${X(x.rentWeekly)}/周</title><link href="https://howzu.com.au/rent/${X(x.id)}.html"/><id>https://howzu.com.au/rent/${X(x.id)}.html</id><updated>${X(x.verified || x.listedAt || upd)}T00:00:00+11:00</updated><summary>${X([x.suburb, x.beds != null ? x.beds + " 房" : "", x.baths != null ? x.baths + " 卫" : "", "$" + x.rentWeekly + "/周", x.available ? x.available + " 起可入住" : ""].filter(Boolean).join(" · "))}</summary></entry>`).join("\n") + "\n</feed>\n";
   const ff = path.join(root, "rent", "feed.xml"); if (!fs.existsSync(ff) || fs.readFileSync(ff, "utf8") !== feed) { fs.writeFileSync(ff, feed); n++; } }
 // 留学生专区：每所学校附近在租房源（ul 的 data-subs 写着包含哪些区）
-put("guide/study-abroad.html", s => s.replace(/<ul class="dot" id="sa-([a-z]+)" data-subs="([^"]*)">[\s\S]*?<\/ul>/g, (all, k, subsAttr) => {
+for (const saf of fs.readdirSync(path.join(root, "guide")).filter(f => /^study-abroad(-[a-z]+)?\.html$/.test(f))) put("guide/" + saf, s => s.replace(/<ul class="dot" id="sa-([a-z]+)" data-subs="([^"]*)">[\s\S]*?<\/ul>/g, (all, k, subsAttr) => {
   const subs = JSON.parse(subsAttr.replace(/&quot;/g, '"')), L = live.filter(x => subs.includes(x.suburb));
   const inner = L.length ? L.map(x => `<li><a href="/rent/${e(x.id)}.html">${e(x.title)}${x.rentWeekly ? ` · $${e(x.rentWeekly)}/周` : ""}</a></li>`).join("") : `<li>这几个区暂时没有在租房源。<a href="/rentals.html#leadCard">留下需求</a>，有房第一时间通知你。</li>`;
   return `<ul class="dot" id="sa-${k}" data-subs="${subsAttr}">${inner}</ul>`; }));

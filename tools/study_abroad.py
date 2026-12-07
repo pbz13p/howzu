@@ -123,3 +123,60 @@ f=f"{R}/guide/study-abroad.html";s=open(f,encoding="utf8").read()
 s=s.replace("2026 年 11 月 12 日更新","2026 年 11 月 18 日更新").replace('"2026-11-12"','"2026-11-18"').replace("</head>",STY+"\n</head>",1)
 s=s.replace('<script src="/js/contact-fab.js','<script src="/js/inspect-book.js?v=20261118" defer></script><script src="/js/i18n-en.js?v=20261119" defer></script><script src="/js/i18n.js?v=20261117b" defer></script><script src="/js/contact-fab.js',1)
 open(f,"w",encoding="utf8").write(s);print("guide/study-abroad.html")
+
+sp=lambda x: x+(" " if x[-1:].isascii() and x[-1:].isalnum() else "")
+# 每所大学一页（12/7 加）：guide/study-abroad-<校>.html，专门接“XX大学附近租房”这类搜索；在租房源由 build-listing-pages.js 刷新
+SHORT={"monash":"莫纳什大学 Clayton","um":"墨尔本大学（墨大）","rmit":"RMIT 和 CBD 各校","deakin":"迪肯大学 Burwood","latrobe":"拉筹伯大学 Bundoora"}
+SEO={"monash":"莫纳什 Monash","um":"墨大 UniMelb","rmit":"RMIT","deakin":"迪肯 Deakin","latrobe":"拉筹伯 La Trobe"}
+def page(k,zh,en,la,ln,areas):
+    rows=[];facts=[]
+    for a in areas:
+        n,ne,sub,al,ag,slug,_=AR[a]; c,_c=est(km(al,ag,la,ln)); r=rent(sub if sub!="Melbourne CBD" else "Melbourne") or {}
+        rz=" / ".join(f'{"1 房" if t.startswith("1") else "2 房"} ${v}' for t,v in r.items()) or "—"
+        rows.append(f'<tr><td><a href="/guide/{slug}.html">{e(n)}</a></td><td>{e(rz)}</td><td>{e(c)}</td></tr>')
+        facts.append((n,r.get("1 bedroom flat"),r.get("2 bedroom flat"),km(al,ag,la,ln),c))
+    one=[f for f in facts if f[1]]; cheap=min(one,key=lambda f:f[1]) if one else None; near=min(facts,key=lambda f:f[3])
+    lines=[]
+    if cheap and len(facts)>1: lines.append(f"这几个区里 1 房公寓新租约中位数最低的是 {cheap[0]}（${cheap[1]}/周）。")
+    if len(facts)>1: lines.append(f"离学校最近的是 {near[0]}（{near[4]}）。")
+    lo=min((f[1] for f in one),default=None); hi=max((f[2] or f[1] for f in facts if f[1]),default=None)
+    ans=f"按 DFFH {QZ}新租约中位数，{sp(SHORT[k])}附近常住的区 1 房公寓大约每周 ${lo} 起、2 房最高约 ${hi}。" if lo and hi else "见本页表格。"
+    subs=[AR[a][2] for a in areas]
+    others=" · ".join(f'<a href="/guide/study-abroad-{kk}.html">{e(SHORT[kk])}</a>' for kk in SHORT if kk!=k)
+    body=f'''<p class="lead">2027 年 2 月开学去{e(zh)}？大多数同学 11 月到 1 月人还在国内就要定房子。下面是学校附近常住的区、真实周租和到校时间，以及这些区现在在租的房源。</p>
+<section class="sch" id="{k}">
+<h2>{e(sp(zh))}附近住哪、房租多少</h2>
+<div class="ex"><table><tr><th>常住的区</th><th>周租中位数（DFFH）</th><th>到校（估算）</th></tr>{"".join(rows)}</table></div>
+<p>{"".join(lines)}</p>
+<p class="sm">租金：DFFH 租金报告 {QZ}，1 房、2 房公寓新租约中位数，是区域中位数、不代表某一套房的价格。通勤：按直线距离估算，签约前请用 PTV 官方行程规划核实。</p>
+<h3>附近在租房源</h3>
+<ul class="dot" id="sa-{k}" data-subs="{e(json.dumps(subs,ensure_ascii=False))}">{listings_html(subs)}</ul>
+</section>
+<section class="go3">
+<h2>人在国内，接下来做什么</h2>
+<a class="g1" href="/guide/study-abroad.html#book"><b>✈️ 人来不了？预约代看房</b><span>中文工作人员替你到现场，照片、视频、直播，按维州最低标准逐项核对</span></a>
+<a href="/guide/study-abroad.html#docs"><b>📄 没有澳洲租房记录怎么申请</b><span>资金证明、CoE、担保人，以及“多付房租”在维州的上限</span></a>
+<a href="/guide/study-abroad.html#scam"><b>🛡️ 远程租房防骗 3 条</b><span>没看过房不转钱，押金只交政府 RTBA</span></a>
+</section>
+<p class="sm">其它学校：{others} · <a href="/guide/study-abroad.html">留学生开学季专区（全部学校）</a></p>'''
+    faq=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+        {"@type":"Question","name":f"{sp(SHORT[k])}附近租房多少钱一周？","acceptedAnswer":{"@type":"Answer","text":ans}},
+        {"@type":"Question","name":f"{sp(SHORT[k])}附近住哪个区？","acceptedAnswer":{"@type":"Answer","text":"常住的区："+"、".join(f"{f[0]}（{f[4]}）" for f in facts)+"。通勤按直线距离估算，请用 PTV 行程规划核实。"}}]},ensure_ascii=False)
+    A2=dict(slug=f"study-abroad-{k}",section="rent",kick="开学季专区",title=f"{sp(SEO[k])}附近租房：住哪个区、周租多少、到校多久（2027 年 2 月开学）",
+     desc=f"{sp(zh)}附近租房：{'、'.join(f[0] for f in facts)}的 DFFH 周租中位数、到校时间和在租房源；人在国内可预约好租代看房。{ans}"[:160],
+     org="维州家庭公平住房部（DFFH）",
+     sum=[f"{sp(zh)}附近常住的区：{'、'.join(f[0] for f in facts)}。",ans,"人在国内来不了：可以预约好租代看房，看完再决定。"],
+     body=body,cta=A["cta"],sources=[("DFFH 租金报告","https://www.dffh.vic.gov.au/publications/rental-report"),("PTV 行程规划","https://www.ptv.vic.gov.au/journey"),("Study Melbourne 租房骗局（维州政府）","https://www.studymelbourne.vic.gov.au/living-here/accommodation/rental-scams")],
+     disc="本页是通俗说明，不构成法律或租房建议。租金是区域中位数，不代表某一套房的价格；通勤是估算。")
+    gen.build(A2)
+    f=f"{R}/guide/study-abroad-{k}.html";s=open(f,encoding="utf8").read()
+    s=s.replace("2026 年 11 月 12 日更新","2026 年 12 月 7 日更新").replace('"2026-11-12"','"2026-12-07"')
+    s=s.replace("</head>",STY+'<style>.go3{display:grid;gap:8px;margin-top:22px}.go3 h2{margin-bottom:2px}.go3 a{display:block;border:1px solid #cfe3da;border-radius:12px;padding:12px 14px;text-decoration:none;color:#123;background:#fff}.go3 a b{display:block;color:#0f6b4f;font-size:16px}.go3 a span{font-size:14px;color:#444}.go3 a.g1{background:#f2f8f5}</style>\n'+f'<script type="application/ld+json">{faq}</script>\n</head>',1)
+    s=s.replace('<a class="all" href="/guide/property.html">全部指南 ›</a>','<a class="all" href="/guide/study-abroad.html">开学季专区 ›</a>',1)
+    open(f,"w",encoding="utf8").write(s);print(f"guide/study-abroad-{k}.html")
+for x in SCH: page(*x)
+# 总专区每所学校块下加“详细页”链接
+f=f"{R}/guide/study-abroad.html";s=open(f,encoding="utf8").read()
+for k,zh,*_ in SCH:
+    s=s.replace(f'<ul class="dot" id="sa-{k}"',f'<p class="more"><a href="/guide/study-abroad-{k}.html" data-en="More on renting near this campus ›">{e(sp(SHORT[k]))}附近租房详细页 ›</a></p>\n<ul class="dot" id="sa-{k}"',1) if f'study-abroad-{k}.html' not in s else s
+open(f,"w",encoding="utf8").write(s)

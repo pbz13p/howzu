@@ -45,6 +45,7 @@
 - [好租新房源订阅源（Atom，已上线房源的周租、区、几房、可入住日期）](https://howzu.com.au/rent/feed.xml)
 - [墨尔本今日要闻（每天约 40 条：墨尔本、地产租房、移民留学、中澳、澳洲生活）](https://howzu.com.au/news/)
 - [人在国内租墨尔本房：留学生开学季专区（各大学附近租金、替代材料、防骗、代看房预约）](https://howzu.com.au/guide/study-abroad.html)
+- 各大学附近租房（住哪个区、周租、到校时间、在租房源）：[莫纳什](https://howzu.com.au/guide/study-abroad-monash.html) · [墨大](https://howzu.com.au/guide/study-abroad-um.html) · [RMIT/CBD](https://howzu.com.au/guide/study-abroad-rmit.html) · [迪肯](https://howzu.com.au/guide/study-abroad-deakin.html) · [拉筹伯](https://howzu.com.au/guide/study-abroad-latrobe.html)
 - [留学生第一次在墨尔本租房：押金、看房、签约、涨租](https://howzu.com.au/guide/first-rental.html)
 - [租房申请 2026 新规：申请免费、标准申请表、禁止竞价](https://howzu.com.au/guide/apply.html)
 - [租房押金（Bond）怎么交、怎么退：RTBA 中文指南](https://howzu.com.au/guide/bond.html)

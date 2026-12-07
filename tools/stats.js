@@ -28,7 +28,7 @@ function summarize({ pv = [], leads = [], own = [], pub = [], now = Date.now() }
   const byKind = {}; LEAD_KINDS.forEach(k => { byKind[k] = L30.filter(x => x.kind === k).length; });
   const ownLive = own.filter(x => x.status === "live"), ids = new Set(ownLive.map(x => String(x.id)));
   const pubLive = pub.filter(x => x.status === "live" && !ids.has(String(x.id)) && !LEAD_KINDS.includes(x.kind));
-  const isSA = r => /^\/guide\/study-abroad\.html/.test(r.path || ""), isB = r => /^\/building\//.test(r.path || "");
+  const isSA = r => /^\/guide\/study-abroad(-[a-z]+)?\.html/.test(r.path || ""), isB = r => /^\/building\//.test(r.path || "");
   // 求租需求热度（近 60 天）：区 × 几房，少于 3 条的并入“其它”，不出现任何联系方式或原文
   const D60 = leads.filter(x => x.kind === "求租需求" && Date.parse(x.created_at) >= t60);
   const cell = x => `${String(x.suburb || "区域不限").trim().slice(0, 40)}|${x.beds == null ? "不限" : x.beds === 0 ? "单间" : x.beds + "房"}`;
