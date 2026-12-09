@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 771,
+ "views30": 783,
  "enquiries30": 3,
  "conversionPct": 0.4,
  "mobilePct": 82,
  "viewChannels": [
   [
    "直接",
-   722
+   728
   ],
   [
    "Facebook",
@@ -16,14 +16,14 @@
   ],
   [
    "微信",
-   11
+   14
   ]
  ],
- "entries30": 769,
+ "entries30": 780,
  "entryChannels": [
   [
    "直接",
-   722
+   728
   ],
   [
    "Facebook",
@@ -31,11 +31,11 @@
   ],
   [
    "微信",
-   11
+   14
   ],
   [
    "Google",
-   9
+   10
   ],
   [
    "howmai.com.au",
@@ -43,7 +43,7 @@
   ],
   [
    "其它搜索",
-   3
+   4
   ]
  ],
  "enquiryChannels": [
