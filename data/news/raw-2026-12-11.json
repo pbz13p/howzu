@@ -1,0 +1,978 @@
+{
+"fetched": "2026-12-10T20:30:09.737464+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 25",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 14",
+"The Conversation: 25",
+"澳联储 RBA: 1",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 41",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "Unlikely friendship forged in aftermath of Bondi terror attack",
+"link": "https://www.abc.net.au/news/2026-12-11/nsw-unlikely-friendship-aftermath-bondi-terror-attack/107480840",
+"when": "2026-12-10T20:25:54+00:00",
+"desc": "It seems unlikely a Pakistani Muslim international student, and the legal director of Australia's peak Jewish body would have ever met had it not been for the Bondi terror attack.",
+"cat": "移民"
+},
+{
+"src": "ABC 新闻",
+"title": "'Malicious actor' targets Qld justice department in cyber attack",
+"link": "https://www.abc.net.au/news/2026-12-11/qld-department-of-justice-cyber-attack/107487414",
+"when": "2026-12-10T20:03:26+00:00",
+"desc": "The state government said the attack happened after a “phishing scam and human error”, not a system breach.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Rum distillery revives spirit of abandoned Mossman sugar mill",
+"link": "https://www.abc.net.au/news/2026-12-11/mossman-mill-site-repurposed-distillery/107484098",
+"when": "2026-12-10T19:59:32+00:00",
+"desc": "For almost three years, the rollers at Mossman Mill have sat idle, but a plan to use part of the site as a distillery hopes to revive its 127-year cane industry legacy.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Live: Treasurer to hand down mid-year budget update",
+"link": "https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682",
+"when": "2026-12-10T19:57:25+00:00",
+"desc": "Treasurer Jim Chalmers will hand down the government's much-anticipated mid-year budget update this morning. Follow live.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'Return tomorrow': Rocchiccioli recalls meeting Test star Smith",
+"link": "https://www.abc.net.au/news/2026-12-11/return-tomorrow-rocchiccioli-recalls-meeting-test-star-smith/107487380",
+"when": "2026-12-10T19:51:24+00:00",
+"desc": "Corey Rocchiccioli snares his maiden Test wicket, saying encouragement from Steve Smith seven years ago gave him the confidence to become an international.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Two dead, four injured in car crash near Wagga",
+"link": "https://www.abc.net.au/news/2026-12-11/two-dead-four-injured-in-head-on-collision-near-wagga-wagga/107487368",
+"when": "2026-12-10T19:51:16+00:00",
+"desc": "Police say the two vehicles collided head-on just north of the city last night.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Breaking: Israeli parliament backs new Eisenkot government, ending Netanyahu rule",
+"link": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112",
+"when": "2026-12-10T19:45:34+00:00",
+"desc": "Gadi Eisenkot becomes Israel's next prime minister after a complicated coalition of parties demonstrated it could command a majority on the floor of the Knesset.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Upper Murrumbidgee River in 'abysmal' health, independent review finds",
+"link": "https://www.abc.net.au/news/2026-12-11/act-upper-murrumbidge-river-health-abysmal-independent-review/107484268",
+"when": "2026-12-10T19:38:48+00:00",
+"desc": "An independent review has found the Upper Murrumbidgee River is in an \"abysmal\" state, warning the major waterway faces a \"gradual death\" without government intervention.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Woman critical after being hit by allegedly stolen motorcycle",
+"link": "https://www.abc.net.au/news/2026-12-11/vic-woman-hit-by-stolen-motorcycle-broadmeadows/107487366",
+"when": "2026-12-10T19:34:58+00:00",
+"desc": "Police allege the motorcycle was stolen from a shopping centre shortly before a female pedestrian was hit at Broadmeadows.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Company drops appeal to work near Cape York Aboriginal cultural heritage sites",
+"link": "https://www.abc.net.au/news/2026-12-11/cape-york-company-abandons-bid-work-near-aboriginal-sites/107421244",
+"when": "2026-12-10T19:34:29+00:00",
+"desc": "A mining company with links to a former LNP figure abandons its appeal to conduct mining operations near Aboriginal cultural heritage sites on Cape York, the ABC has confirmed.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Thousands of elderly stranded in hospital as doctors struggle to stay afloat",
+"link": "https://www.abc.net.au/news/2026-12-11/aged-care-patients-stranded-in-australian-hospitals/107486706",
+"when": "2026-12-10T19:25:16+00:00",
+"desc": "The number of older Australians left languishing in public hospitals around the country has increased to almost 4,000, and doctors warn they are struggling to stay afloat.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "High Country radio station broadcasts Neo-Nazi messages",
+"link": "https://www.abc.net.au/news/2026-12-11/ovens-valley-radio-station-neo-nazi-messaging/107443844",
+"when": "2026-12-10T19:24:39+00:00",
+"desc": "A pirate radio station transmitting in Victoria's High Country has been broadcasting offensive and racist content, including racist and Neo-Nazi messaging and discussion justifying killing police offi",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Triumphalism toned down for Whyalla steelworks 3.0 reveal",
+"link": "https://www.abc.net.au/news/2026-12-11/matt-latimore-says-no-empty-promises-for-whyalla-steelworks/107484710",
+"when": "2026-12-10T19:16:02+00:00",
+"desc": "Burned before, Whyalla locals have plenty of reasons to doubt the \"knight in shining armour\" narrative that's haunted their steelworks.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Older LGBTQ+ people face twice the risk of abuse – prevention should be a priority",
+"link": "https://theconversation.com/older-lgbtq-people-face-twice-the-risk-of-abuse-prevention-should-be-a-priority-298119",
+"when": "2026-12-10T19:08:21+00:00",
+"desc": "Many rainbow elders report identity-based harm in healthcare, aged residential care and social services, including dehumanising treatment of people living with HIV.",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "‘It’s not fair!’: how to respond to your child’s meltdown in public",
+"link": "https://theconversation.com/its-not-fair-how-to-respond-to-your-childs-meltdown-in-public-297492",
+"when": "2026-12-10T19:07:42+00:00",
+"desc": "In the weeks before Christmas, shopping centres are more crowded and routines are disrupted. This can lead to more crying, screaming and outbursts from kids.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Lead levels in the blood of Port Pirie children are rising. Any smelter bailout must tackle this issue",
+"link": "https://theconversation.com/lead-levels-in-the-blood-of-port-pirie-children-are-rising-any-smelter-bailout-must-tackle-this-issue-298357",
+"when": "2026-12-10T19:06:57+00:00",
+"desc": "Port Pirie’s lead smelter is a major employer – but the problem of lead pollution has not been solved.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Why do meteor showers happen at the same time every year?",
+"link": "https://theconversation.com/why-do-meteor-showers-happen-at-the-same-time-every-year-297500",
+"when": "2026-12-10T19:06:46+00:00",
+"desc": "To answer this question, we must take a journey through the Solar System and its history.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Friday essay: remembering Ballandella, a child ‘kidnapped away’ by a conquering white hero",
+"link": "https://theconversation.com/friday-essay-remembering-ballandella-a-child-kidnapped-away-by-a-conquering-white-hero-297396",
+"when": "2026-12-10T19:06:32+00:00",
+"desc": "In 1836, a knowledgable Aboriginal woman helped guide Major Thomas Mitchell on a key expedition. In turn, he took away her beloved daugher.",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "Do babies know how to sleep? Or do we need to teach them?",
+"link": "https://theconversation.com/do-babies-know-how-to-sleep-or-do-we-need-to-teach-them-292463",
+"when": "2026-12-10T19:06:21+00:00",
+"desc": "Babies are primed to sleep. So why are so many new parents sleep deprived? And is sleep training the answer?",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "‘Earthquake’ or even ‘revolution’ – 2026 provided upheaval and discontent in Australian politics",
+"link": "https://theconversation.com/earthquake-or-even-revolution-2026-provided-upheaval-and-discontent-in-australian-politics-296507",
+"when": "2026-12-10T19:05:44+00:00",
+"desc": "From leadership spills to election wipe-outs and the rise of One Nation, 2026 saw a seismic shift in the Australian political landscape.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Ex-patient of banned psychiatrist calls out regulator action",
+"link": "https://www.abc.net.au/news/2026-12-11/psychiatrist-henry-caudle-ahpra-health-regulator-concerns/107479832",
+"when": "2026-12-10T19:02:41+00:00",
+"desc": "A former patient of a Victorian psychiatrist disciplined over inappropriate behaviour says the regulator never told her about its investigation, despite using her own patient experience to inform its ",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Mozzies like you more if you drink beer and party hard, study suggests",
+"link": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058",
+"when": "2026-12-10T19:00:00+00:00",
+"desc": "In a quest to find out why some people get bitten more than others, researchers asked people at a Netherlands music festival to roll up their sleeves for science.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Gold Coast mansion sells for $9m in blockbuster midnight deal",
+"link": "https://www.realestate.com.au/news/gold-coast-mansion-sells-for-9m-in-blockbuster-midnight-deal/",
+"when": "2026-12-10T19:00:00+00:00",
+"desc": "A local business family has claimed Mermaid Waters’ newest waterfront showpiece after high-stakes negotiations stretched into the night. The post Gold Coast mansion sells for $9m in blockbuster midnig",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "From Summer Bay to $100m+ portfolio: Inside Pia Miller’s real estate moves",
+"link": "https://www.realestate.com.au/news/from-summer-bay-to-100m-portfolio-inside-pia-millers-real-estate-moves/",
+"when": "2026-12-10T19:00:00+00:00",
+"desc": "She once rented a $950-a-week Sydney unit after playing a cop on Home and Away. Now Pia Miller owns Leonardo DiCaprio’s old Malibu compound. The post From Summer Bay to $100m+ portfolio: Inside Pia Mi",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Parents reflect on quick-fire labour that led to surprise home birth",
+"link": "https://www.abc.net.au/news/2026-12-11/parents-reunite-with-paramedics-after-surprise-home-birth/107479650",
+"when": "2026-12-10T18:54:54+00:00",
+"desc": "Frantic phone calls and a last-minute ambulance arrival marked the unexpected home birth of baby Sophia.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "What's Winter thinking with big gamble over Hobart stadium?",
+"link": "https://www.abc.net.au/news/2026-12-11/tas-labor-dean-winter-gamble-hobart-stadium-analysis/107485030",
+"when": "2026-12-10T18:53:17+00:00",
+"desc": "Just hours after he split from his party's stadium-supporting position, Dean Winter quit Tasmanian Labor's shadow cabinet. But what's the plan? He'll want a vastly better result than his last big thro",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "How China cracked the 'quasi cartel' of the world's most powerful chips",
+"link": "https://www.abc.net.au/news/2026-12-11/how-chinese-buyers-obtain-american-chips/107478614",
+"when": "2026-12-10T18:46:02+00:00",
+"desc": "Two analysts explain how the chip smuggling trade works and why China is willing to go to extreme lengths to get its hands on America’s most advanced technology.",
+"cat": "中澳"
+},
+{
+"src": "ABC 新闻",
+"title": "See how much of your personal information is available online",
+"link": "https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892",
+"when": "2026-12-10T18:30:45+00:00",
+"desc": "Millions of Australians have been caught up in data breaches this week after cyber attacks on several major brands. Here's how much of your personal information is available online.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "These three charts show how hard it is to be an Australian artist",
+"link": "https://www.abc.net.au/news/2026-12-11/state-of-australian-culture-report-2026/107474210",
+"when": "2026-12-10T18:30:00+00:00",
+"desc": "A new report by Creative Australia and Screen Australia dives into stats behind our creative industries. Unsurprisingly, cost of living is having a massive impact.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Friday news quiz: Hacks, boos, LOLs and a spot of revenge",
+"link": "https://www.abc.net.au/news/2026-12-11/december-11-news-quiz/107483988",
+"when": "2026-12-10T18:30:00+00:00",
+"desc": "You'll turn heads with your score in this week's news quiz, or get booed trying.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Heatwave to hit south-east states this weekend",
+"link": "https://www.abc.net.au/news/2026-12-11/nsw-heatwave-to-hit-south-east-states-this-weekend/107485608",
+"when": "2026-12-10T18:09:22+00:00",
+"desc": "An ongoing heatwave across Australia's north and interior is now spreading back towards south-east states.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Priced out: Hobart workers need $91k to buy a home",
+"link": "https://www.realestate.com.au/news/priced-out-hobart-workers-need-91k-to-buy-a-home/",
+"when": "2026-12-10T18:02:00+00:00",
+"desc": "From carpenters to carers, new figures show how far wages have fallen behind the housing market — and the income needed to get a look-in. The post Priced out: Hobart workers need $91k to buy a home ap",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "After years of failure, Indigenous policy desperately needs a reset",
+"link": "https://www.abc.net.au/news/2026-12-11/indigenous-policy-needs-reset-after-years-of-failure/107485730",
+"when": "2026-12-10T18:00:00+00:00",
+"desc": "The damning new report about racism and violence towards Indigenous people shows just how far the government has strayed from its ambitious aims.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "One in three 5yos have decaying baby teeth. Dentists say it has to change",
+"link": "https://www.abc.net.au/news/2026-12-11/dental-health-cavities-preventable-disease-sugar/107461670",
+"when": "2026-12-10T18:00:00+00:00",
+"desc": "Children under six are undergoing serious dental procedures and dentists say sugar is to blame.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Parkland deemed unsafe by Geelong council sold for new housing",
+"link": "https://www.realestate.com.au/news/parkland-deemed-unsafe-by-geelong-council-sold-for-new-housing/",
+"when": "2026-12-10T18:00:00+00:00",
+"desc": "Green space offloaded by Geelong’s council over safety fears has found a new purpose, with a developer buying the land for a medium density housing project. The post Parkland deemed unsafe by Geelong ",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Why gas millionaire torched $20m mansion hours before buyer’s visit",
+"link": "https://www.realestate.com.au/news/why-gas-millionaire-torched-20m-mansion-hours-before-buyers-visit/",
+"when": "2026-12-10T18:00:00+00:00",
+"desc": "A debt-ridden businessman made a fateful Triple-0 slip-up after his lavish hinterland homestead went up in flames - costing millions. The post Why gas millionaire torched $20m mansion hours before buy",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Melbourne celebrity home sellers shelve mansion sales as market stalls",
+"link": "https://www.realestate.com.au/news/melbourne-celebrity-home-sellers-shelve-mansion-sales-as-market-stalls/",
+"when": "2026-12-10T18:00:00+00:00",
+"desc": "A growing list of celebrity homes are being pulled from the real estate market in Melbourne. The post Melbourne celebrity home sellers shelve mansion sales as market stalls appeared first on realestat",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Homeowners face forced property sales as jobless rate forecast to surge",
+"link": "https://www.realestate.com.au/news/homeowners-face-forced-property-sales-as-jobless-rate-forecast-to-surge/",
+"when": "2026-12-10T18:00:00+00:00",
+"desc": "Leading property researchers have warned rising unemployment poses a greater threat to homeowners than high interest rates, with the jobless rate tipped to hit 6.4 per cent by year’s end. The post Hom",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "The parents' guide to healthy kids' snacks",
+"link": "https://www.abc.net.au/news/2026-12-11/the-parents-guide-to-healthy-kids-snacks/107469604",
+"when": "2026-12-10T17:55:00+00:00",
+"desc": "Parents can feel overwhelmed by choice and marketing when it comes to choosing nutritious children's snacks. Two dietitians give their advice.",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Why Aussies are struggling to refinance and escape their bad mortgage deals",
+"link": "https://www.realestate.com.au/news/why-aussies-are-struggling-to-refinance-and-escape-their-bad-mortgage-deals/",
+"when": "2026-12-10T17:00:00+00:00",
+"desc": "Experts warn Australia’s 18-year interest rate high has trapped hundreds of borrowers in bad mortgage deals they thought they’d be able to leave. The post Why Aussies are struggling to refinance and e",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "East Brisbane character home with retro interiors listed after 70 years in one family",
+"link": "https://www.realestate.com.au/news/east-brisbane-character-home-with-retro-interiors-listed-after-70-years-in-one-family/",
+"when": "2026-12-10T17:00:00+00:00",
+"desc": "A time capsule of a Queenslander has hit the property market for the first time in 70 years complete with blue kitchen cabinets, pink benchtops and a green bath. Take a peek inside. The post East Bris",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "‘Loss of privacy’: Millionaires clash over $11.5m reno plans",
+"link": "https://www.realestate.com.au/news/loss-of-privacy-millionaires-clash-over-115m-reno-plans/",
+"when": "2026-12-10T17:00:00+00:00",
+"desc": "Two millionaire neighbours are locked in a bitter planning war after claims a proposed mansion window would look straight into the bathroom next door. The post ‘Loss of privacy’: Millionaires clash ov",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Influencer called out over Australia’s lifestyle call",
+"link": "https://www.realestate.com.au/news/influencer-called-out-over-australias-lifestyle-call/",
+"when": "2026-12-10T17:00:00+00:00",
+"desc": "An influencer’s candid take on life in Australia has triggered a fierce online response, with commenters accusing her of failing to appreciate what the country offers. The post Influencer called out o",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "How caravan living is being turned into a path to affordable housing",
+"link": "https://www.realestate.com.au/news/how-caravan-living-is-being-turned-into-a-path-to-affordable-housing/",
+"when": "2026-12-10T17:00:00+00:00",
+"desc": "The University of Queensland and a New Zealand builder have worked to transform caravan living into a way to save hundreds of thousands on a mortgage. The post How caravan living is being turned into ",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Judge rejects Mangione's double jeopardy claims, allowing state murder trial",
+"link": "https://www.abc.net.au/news/2026-12-11/luigi-mangione-has-double-jeopardy-claim-dismissed/107487254",
+"when": "2026-12-10T15:59:36+00:00",
+"desc": "Luigi Mangione can be still be prosecuted on state murder charges over the killing of UnitedHealthcare chief executive Brian Thompson, a judge has ruled.",
+"cat": "生活"
+},
+{
+"src": "澳联储 RBA",
+"title": "Appointments to the Payments System Board",
+"link": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+"when": "2026-12-10T15:45:00+10:00",
+"desc": "The Reserve Bank of Australia welcomes the announcement by the Treasurer of appointments to the Payments System Board.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Anthropic CEO Dario Amodei named Time's 'Person of the Year'",
+"link": "https://www.abc.net.au/news/2026-12-11/time-person-of-the-year-dario-amodei-anthropic/107487216",
+"when": "2026-12-10T15:44:45+00:00",
+"desc": "The magazine says Dario Amodei is the most influential person of 2026 because he is \"willing humanity into a new reality of his making\".",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Putin says he will bolster military assets on Russia's border with Europe",
+"link": "https://www.abc.net.au/news/2026-12-11/vladimir-putin-holds-end-of-year-press-conference/107486996",
+"when": "2026-12-10T14:04:35+00:00",
+"desc": "Russian President Vladimir Putin says his country will deploy additional military resources in its Kaliningrad exclave, amid rising tensions between the Kremlin and European nations.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "As shots rang out, Banjo wanted to run. Instead he took the Bondi pictures seared into Australia’s memory",
+"link": "https://www.theguardian.com/australia-news/2026/dec/11/banjo-mclachlan-photographer-sydney-bondi-beach-attack-ntwnfb",
+"when": "2026-12-10T14:00:32+00:00",
+"desc": "The Sydney photographer felt propelled to capture evidence of the massacre – but returning to life afterwards was ‘tough’ One year ago, Banjo McLachlan had just finished a photography job on Sydney’s ",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Pay to save: four ways to get the most value for money when you travel",
+"link": "https://www.theguardian.com/lifeandstyle/2026/dec/11/travel-value-for-money-tips-flights-location-food-savings-europe",
+"when": "2026-12-10T14:00:32+00:00",
+"desc": "Never had Alice Bradley needed a holiday more. But did she do it right? A pro surfer, musician, writer, social media creator and travel agent weigh in I had not been on a trip in two years and boy, wa",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "CDs are back and we’re making more films – but not watching them: what’s the state of Australian culture in 2026?",
+"link": "https://www.theguardian.com/culture/2026/dec/11/state-of-australian-culture-creative-arts-2026-report",
+"when": "2026-12-10T14:00:31+00:00",
+"desc": "A major new report by Creative Australia tracks the health of the arts industries. Some of it we already knew – but there are a few surprises Get our weekend culture and lifestyle email Creative Austr",
+"cat": "生活"
+},
+{
+"src": "卫报澳洲",
+"title": "Your personal information has been stolen in a cyber-attack. Can you sue?",
+"link": "https://www.theguardian.com/technology/2026/dec/11/your-personal-information-has-been-stolen-in-a-cyber-attack-can-you-sue",
+"when": "2026-12-10T14:00:31+00:00",
+"desc": "With the personal data of millions of Australians exposed after a spate of hacking, an obvious question is what recourse do you have if you’re affected. We ask the experts As Australia is hit by a wav",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Australian court overturns denial of visa for Palestinian woman seeking medical care after Gaza bombing",
+"link": "https://www.theguardian.com/australia-news/2026/dec/11/palestinian-medecins-sans-frontieres-worker-australian-visa-medical-treatment-ntwnfb",
+"when": "2026-12-10T14:00:30+00:00",
+"desc": "Decision not to give Médecins Sans Frontières worker visa did not adequately consider her strong reason to go home after treatment, court says Get our breaking news email , free app or daily news podc",
+"cat": "移民"
+},
+{
+"src": "卫报澳洲",
+"title": "Protests, bushfires and the Dolly Parton festival: Guardian Australia’s best photos of 2026",
+"link": "https://www.theguardian.com/australia-news/gallery/2026/dec/11/protests-bushfires-and-the-dolly-parton-festival-guardian-australias-best-photos-of-2026",
+"when": "2026-12-10T14:00:30+00:00",
+"desc": "Twelve months of incredible photography, including portraits, landscapes and breaking news, hand-picked by the picture editors of Guardian Australia Continue reading...",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Queensland body corporate powers explained after Brisbane owner ordered to repaint roof",
+"link": "https://www.realestate.com.au/news/queensland-body-corporate-powers-explained-after-brisbane-owner-ordered-to-repaint-roof/",
+"when": "2026-12-10T14:00:00+00:00",
+"desc": "Queensland’s body corporate regulator has explained exactly how far bodies corporate can dictate a complex’s appearance – including curtain colours – after a Brisbane roof-repainting dispute. The post",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "Budget update to contain $13.2 billion in net savings",
+"link": "https://theconversation.com/budget-update-to-contain-13-2-billion-in-net-savings-298508",
+"when": "2026-12-10T11:32:22+00:00",
+"desc": "The government will this morning deliver a handful of $1 billion-plus savings and a multitude of nips and tucks.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Government to cut spending by $13 billion, but almost none of it this year",
+"link": "https://www.abc.net.au/news/2026-12-10/myefo-update-to-confirm-net-savings/107486114",
+"when": "2026-12-10T11:30:36+00:00",
+"desc": "Exact details of the savings are not yet known, but there have been hints at public service cuts, delays to infrastructure and a review of the home battery discount.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "New Zealand's fighting spirit gives Australia preview of tough summer ahead",
+"link": "https://www.abc.net.au/news/2026-12-10/australia-new-zealand-first-test-day-two-analysis/107486682",
+"when": "2026-12-10T10:39:09+00:00",
+"desc": "In staring down a determined New Zealand on day two in Perth, Australia gets a preview of what the rest of a long and gruelling summer could look like.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Grattan on Friday: The Albanese government needs a ‘reset’ in Indigenous policy after years of failure",
+"link": "https://theconversation.com/grattan-on-friday-the-albanese-government-needs-a-reset-in-indigenous-policy-after-years-of-failure-298505",
+"when": "2026-12-10T07:29:19+00:00",
+"desc": "As things stand, the legacy of the Albanese government in Indigenous affairs risks being seen as one of over-ambition that crashed.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Quilton toilet paper heir buys $25m unit at One Circular Quay",
+"link": "https://www.realestate.com.au/news/quilton-toilet-paper-heir-buys-25m-unit-at-one-circular-quay/",
+"when": "2026-12-10T07:06:00+00:00",
+"desc": "The heir to the Quilton toilet paper fortune is among the rich listers to have bought into the just complete prestigious new Tower of Power, documents show. The post Quilton toilet paper heir buys $25",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "'Godfather' of AI issues stark warning after swathe of cyber attacks",
+"link": "https://www.abc.net.au/news/2026-12-10/yoshua-bengio-ai-threat-warning-public-models/107477322",
+"when": "2026-12-10T07:02:33+00:00",
+"desc": "As nations try to come to terms with a rise in cyber attacks, one of the \"Godfathers of AI\" says governments must act, while issuing a warning about the \"bad intentions\" of some AI models.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "View from The Hill: Albanese readies for Trump’s G20, in a trip on the fly",
+"link": "https://theconversation.com/view-from-the-hill-albanese-readies-for-trumps-g20-in-a-trip-on-the-fly-297523",
+"when": "2026-12-10T06:51:46+00:00",
+"desc": "The upcoming G20 itself is shaping up as potentially somewhat chaotic, given its host leaving Albanese a man in a hurry on his trip.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The 'Australia-first' Ferrari lover set to buy ailing steelworks",
+"link": "https://www.abc.net.au/news/2026-12-10/who-is-matt-latimore-whyalla-steelworks-bidder/107483104",
+"when": "2026-12-10T06:44:23+00:00",
+"desc": "Ferrari brand ambassador Matt Latimore made his fortune in exporting coal, but says he has the know-how to save one of Australia's last two structural steelworks.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Santos gas project set to go ahead after Federal Court dismisses appeal",
+"link": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268",
+"when": "2026-12-10T06:33:46+00:00",
+"desc": "A Federal Court judge has dismissed an appeal by the Gomeroi people against a $3.6 billion gas project in northern NSW.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Hackers demand Monash IVF pay ransom by Sunday or patient data will be released",
+"link": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078",
+"when": "2026-12-10T06:13:31+00:00",
+"desc": "A new hacking group claiming to have stolen the personal details of more than 18,000 Monash IVF clients has threatened to publish them on Sunday unless a ransom is paid.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "CommBank report reveals surprise leader in Aussie economy rankings",
+"link": "https://www.realestate.com.au/news/commbank-report-reveals-surprise-leader-in-aussie-economy-rankings/",
+"when": "2026-12-10T06:04:00+00:00",
+"desc": "South Australia has leapfrogged Queensland to claim the title of Australia’s top-performing economy, ending a 23-year wait to reclaim the nation’s economic crown. The post CommBank report reveals surp",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Where Queensland is planning for 75k new homes",
+"link": "https://www.realestate.com.au/news/where-queensland-is-planning-for-75k-new-homes/",
+"when": "2026-12-10T05:43:15+00:00",
+"desc": "From more homes near the city centre to a wider mix beyond it, the plans ... The post Where Queensland is planning for 75k new homes appeared first on realestate.com.au .",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "Extra half million Australians in ‘wellbeing poverty’ in 2026 as life satisfaction slumps",
+"link": "https://www.theguardian.com/australia-news/2026/dec/10/extra-half-million-australians-in-wellbeing-poverty-in-2026-as-life-satisfaction-slumps",
+"when": "2026-12-10T05:42:06+00:00",
+"desc": "Lower income households feeling the pinch as Friday’s Myefo promises cuts to spending, not targeted cost-of-living relief Get our breaking news email , free app or daily news podcast A further 470,000",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Questions raised over future of Kati Thanda-Lake Eyre under water plan",
+"link": "https://www.abc.net.au/news/2026-12-10/kati-thanda-lake-eyre-water-harvesting-concerns/107469370",
+"when": "2026-12-10T05:30:00+00:00",
+"desc": "A draft water management plan released by the Queensland government could have devastating flow-on effects for far north South Australia and the Lake Eyre Basin, according to residents.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "The new NGV Triennial is a spectacular showcase of art’s big names and rising stars",
+"link": "https://theconversation.com/the-new-ngv-triennial-is-a-spectacular-showcase-of-arts-big-names-and-rising-stars-297984",
+"when": "2026-12-10T04:33:04+00:00",
+"desc": "From artists’ experiments with AI to showstopping sculptural works, the 2026 NGV Triennial is a knockout exhibition with a huge ‘wow’ factor.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Midwives attending homebirths win fight over insurance after government backdown",
+"link": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
+"when": "2026-12-10T03:23:32+00:00",
+"desc": "Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths Get our breaking news email , free app or daily news podcast All private mid",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Mine attack victim's harrowing final phone call to family",
+"link": "https://www.abc.net.au/news/2026-12-10/reko-diq-mine-attack-victim-juan-enslin-final-phone-call-family/107480524",
+"when": "2026-12-10T03:08:52+00:00",
+"desc": "The brother of a South African man killed in an attack on a mine site in Pakistan describes the man's final, harrowing phone call with his family before he was killed.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Nvidia chief Jensen Huang cuts yearly pay to $1",
+"link": "https://www.abc.net.au/news/2026-12-10/nvidia-ceo-jensen-huang-salary-cut-to-one-dollar-a-year/107483026",
+"when": "2026-12-10T03:04:21+00:00",
+"desc": "The Nvidia chief executive agreed to cut his pay to $1 a year in order to return as leader of the AI chip company.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "The people who put Noosa on the map have designed communities all across Australia",
+"link": "https://www.realestate.com.au/news/the-people-who-put-noosa-on-the-map-have-designed-communities-all-across-australia/",
+"when": "2026-12-10T02:52:56+00:00",
+"desc": "Noosa has long been both a tourist favourite and a beloved home base for locals. ... The post The people who put Noosa on the map have designed communities all across Australia appeared first on reale",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "Is there a way out of the current global wine crisis?",
+"link": "https://theconversation.com/is-there-a-way-out-of-the-current-global-wine-crisis-297655",
+"when": "2026-12-10T02:43:31+00:00",
+"desc": "Consumers are moving to higher-quality and lower-alcohol wines. Winemakers have been slow to respond.",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Melbourne retiree landlords sell Cheltenham rental as tax rules bite",
+"link": "https://www.realestate.com.au/news/melbourne-retiree-landlords-sell-cheltenham-rental-as-tax-rules-bite/",
+"when": "2026-12-10T02:41:00+00:00",
+"desc": "An Aussie couple has been forced to sell their home over a new government policy, which they claim has forced them out. The post Melbourne retiree landlords sell Cheltenham rental as tax rules bite ap",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "Australians deserve better, more energy efficient houses – not hotter and more expensive ones | Philip Oldfield",
+"link": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/10/australia-housing-energy-rating-changes-cost-of-living-labor",
+"when": "2026-12-10T02:25:45+00:00",
+"desc": "Labor’s plan to wind back housing energy regulations will not only hurt our health and the environment but also our hip pocket Australia has some of the most unaffordable housing in the world but we a",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Murder-accused Simon Carman describes fight with Thai teen",
+"link": "https://www.abc.net.au/news/2026-12-10/simon-peter-carman-testifies-murder-trial-pattaya/107481794",
+"when": "2026-12-10T02:23:59+00:00",
+"desc": "Taking the stand in his own defence on the final day of the two-day trial in Pattaya, Simon Carman gave a graphic account of the violent physical struggle he said led to a teenager's sudden death.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Chris Hemsworth and Elsa Pataky’s $50m Byron Bay mansion amid marriage split rumours",
+"link": "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/",
+"when": "2026-12-10T02:22:00+00:00",
+"desc": "Fresh rumours over Chris Hemsworth and Elsa Pataky’s split is now emerging over a detail many missed. The post Chris Hemsworth and Elsa Pataky’s $50m Byron Bay mansion amid marriage split rumours appe",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+"link": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
+"when": "2026-12-10T02:18:32+00:00",
+"desc": "Understanding exactly how cyber criminals use AI to their advantage is the first step to protecting yourself.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Daring squirrel leap wins funniest wildlife photo of the year",
+"link": "https://www.abc.net.au/news/2026-12-10/winners-comedy-wildlife-photo-awards-2026/107482818",
+"when": "2026-12-10T01:22:10+00:00",
+"desc": "See the images that made amateur and professional wildlife photographers around the world giggle.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Joe Avati scouts four continents for Hawthorn East dream home reno",
+"link": "https://www.realestate.com.au/news/joe-avati-scouts-four-continents-for-hawthorn-east-dream-home-reno/",
+"when": "2026-12-10T01:00:00+00:00",
+"desc": "Comedian Joe Avati is plotting a mega build for Melbourne with a salami cellar and wellness centre, but he’s headed to China for a surprise cost-cutting bid. The post Joe Avati scouts four continents ",
+"cat": "中澳"
+},
+{
+"src": "The Conversation",
+"title": "In The Science of Fire, John Kinsella explores the difficulties of living ethically in a damaged world",
+"link": "https://theconversation.com/in-the-science-of-fire-john-kinsella-explores-the-difficulties-of-living-ethically-in-a-damaged-world-297824",
+"when": "2026-12-10T00:47:53+00:00",
+"desc": "The protagonist of John Kinsella’s new verse novel confronts the moral contradictions of his chosen solitude.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Greater gliders are the ‘canaries in the coal mine’ for Australia’s forests",
+"link": "https://theconversation.com/greater-gliders-are-the-canaries-in-the-coal-mine-for-australias-forests-269608",
+"when": "2026-12-10T00:13:51+00:00",
+"desc": "To protect greater gliders we need to know where they are, and you can help.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Jewel releases $67.65m luxury apartment collection in Surfers Paradise beachfront tower",
+"link": "https://www.realestate.com.au/news/jewel-releases-6765m-luxury-apartment-collection-in-surfers-paradise-beachfront-tower/",
+"when": "2026-12-10T00:00:00+00:00",
+"desc": "Jewel Private Residences has released 16 luxury beachfront apartments to the market for the first time, with the $67.65m Gold Coast collection priced from $1.684m. The post Jewel releases $67.65m luxu",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "Australian property prices tipped to fall before late 2027 rate cuts spark rebound",
+"link": "https://www.realestate.com.au/news/australian-property-prices-tipped-to-fall-before-late-2027-rate-cuts-spark-rebound/",
+"when": "2026-12-10T00:00:00+00:00",
+"desc": "Australian home buyers can expect some relief in 2027 with property experts predicting how the market will perform across next 12 months. The post Australian property prices tipped to fall before late",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "The clamour for cuts to curb Australia’s inflation is deafening. But would they just push the economy over the edge?",
+"link": "https://www.theguardian.com/business/2026/dec/10/will-spending-cuts-help-curb-inflation-and-save-australias-economy-from-collapse",
+"when": "2026-12-09T23:55:36+00:00",
+"desc": "Jim Chalmers is under pressure to trim budgets but economists point out unemployment would be much higher without his policies Get our daily political email , free app or daily news podcast As Austral",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "The Potter’s House church sells Elizabeth Vale property",
+"link": "https://www.realestate.com.au/news/the-potters-house-church-sells-elizabeth-vale-property/",
+"when": "2026-12-09T23:30:00+00:00",
+"desc": "A controversial church has its sight set on a bigger home for its growing community after selling its highly sought-after Adelaide site. The post The Potter’s House church sells Elizabeth Vale propert",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Price cut for Aussie mansion linked to one of history’s biggest Ponzi schemes",
+"link": "https://www.realestate.com.au/news/price-cut-for-aussie-mansion-linked-to-one-of-historys-biggest-ponzi-schemes/",
+"when": "2026-12-09T23:27:00+00:00",
+"desc": "A waterfront estate once seized from the mastermind of an alleged $10bn Ponzi scheme is still looking for a buyer even after a massive price cut. The post Price cut for Aussie mansion linked to one of",
+"cat": "生活"
+},
+{
+"src": "卫报澳洲",
+"title": "One year into Australia’s ‘world-leading’ social media ban, what has changed? It depends who you ask",
+"link": "https://www.theguardian.com/australia-news/2026/dec/10/one-year-into-australias-world-leading-social-media-ban-what-has-changed-it-depends-who-you-ask",
+"when": "2026-12-09T22:43:14+00:00",
+"desc": "Communications minister Anika Wells says ban is having ‘real impact’, but for some teenagers the change has barely registered Get our breaking news email , free app or daily news podcast Addison Grant",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "The toll of adversity in childhood is already apparent by age 8, NZ research shows",
+"link": "https://theconversation.com/the-toll-of-adversity-in-childhood-is-already-apparent-by-age-8-nz-research-shows-297732",
+"when": "2026-12-09T22:39:18+00:00",
+"desc": "From poorer physical health to difficulties at school, a study drawing on data from thousands of NZ children reveals how early the effects of adversity can emerge.",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "Australians are sick and tired of handing over data to companies that can’t be trusted. It’s time for tougher penalties | Justin Warren",
+"link": "https://www.theguardian.com/business/commentisfree/2026/dec/10/australians-are-sick-and-tired-of-handing-over-data-to-companies-that-cant-be-trusted-its-time-for-tougher-penalties",
+"when": "2026-12-09T21:38:12+00:00",
+"desc": "Australian companies continue to hoard more personal data than ever before. We need bigger consequences for corporate failure – now LIVE: Australia cyber-attacks –latest news and updates Reader callou",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Teri Hatcher trades $45k-a-month LA home for London ‘dorm era’",
+"link": "https://www.realestate.com.au/news/teri-hatcher-trades-45kamonth-la-home-for-london-dorm-era/",
+"when": "2026-12-09T21:37:00+00:00",
+"desc": "Desperate Housewives star Teri Hatcher has swapped her LA home for a minimalist flat while temporarily relocating to London. The post Teri Hatcher trades $45k-a-month LA home for London ‘dorm era’ app",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Retired Aussie couple locked out of own home",
+"link": "https://www.realestate.com.au/news/retired-aussie-couple-locked-out-of-own-home/",
+"when": "2026-12-09T20:08:00+00:00",
+"desc": "A retired Aussie couple were left couch-surfing before Christmas, even though their renter had already bought his own home. The post Retired Aussie couple locked out of own home appeared first on real",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Tenant fights for immediate rent reduction",
+"link": "https://www.realestate.com.au/news/tenant-fights-for-immediate-rent-reduction/",
+"when": "2026-12-09T20:06:00+00:00",
+"desc": "A tenant is taking on his landlord in a bid to have his rent immediately and substantially reduced. The post Tenant fights for immediate rent reduction appeared first on realestate.com.au .",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "The Guardian view on children and social media: putting barriers in big tech’s way | Editorial",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/09/the-guardian-view-on-children-and-social-media-putting-barriers-in-big-tech-way",
+"when": "2026-12-09T19:06:19+00:00",
+"desc": "New rules for under-16s will bring frustration as well as relief. But UK ministers are right to reset the norms around doomscrolling It would be foolish to imagine that the upcoming ban on social medi",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Footy legend Darren Lockyer reveals next big property play",
+"link": "https://www.realestate.com.au/news/footy-legend-darren-lockyer-reveals-next-big-property-play/",
+"when": "2026-12-09T19:00:00+00:00",
+"desc": "Rugby league great Darren Lockyer has revealed plans for a luxury apartment development on a Brisbane site he has held for more than a decade — and he has his sights set on New Farm prices. The post F",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Inside Nicole Kidman’s $6.5m Aussie farm",
+"link": "https://www.realestate.com.au/news/inside-nicole-kidmans-65m-aussie-farm/",
+"when": "2026-12-09T18:59:00+00:00",
+"desc": "Nearly a year after dividing her property empire with Keith Urban, Nicole Kidman has shared a rare glimpse inside her private Aussie retreat. The post Inside Nicole Kidman’s $6.5m Aussie farm appeared",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "Switching your bank account is still a pain in Australia. In the UK, it can be done in 7 days",
+"link": "https://theconversation.com/switching-your-bank-account-is-still-a-pain-in-australia-in-the-uk-it-can-be-done-in-7-days-295454",
+"when": "2026-12-09T18:26:55+00:00",
+"desc": "Complexity and the hassle of paperwork stop Australians from switching to another bank – even when it could save them thousands.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Why kids with ADHD are more likely to get injured, and what to do about it",
+"link": "https://theconversation.com/why-kids-with-adhd-are-more-likely-to-get-injured-and-what-to-do-about-it-290242",
+"when": "2026-12-09T18:26:42+00:00",
+"desc": "Kids with attention deficit-hyperactivity disorder, or ADHD, may be clumsier, more driven to take risks, and less able to think through the consequences.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Extremely hot, extremely dry: why emerging ‘hot droughts’ are bad news for Australia’s environment",
+"link": "https://theconversation.com/extremely-hot-extremely-dry-why-emerging-hot-droughts-are-bad-news-for-australias-environment-297647",
+"when": "2026-12-09T18:26:16+00:00",
+"desc": "Hot droughts emerge when extreme heat overlaps with extreme dry conditions. For many plant and animal species, they are near intolerable.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+"link": "https://theconversation.com/coerced-forgetting-how-china-is-erasing-the-memory-of-the-tiananmen-massacre-in-hong-kong-298471",
+"when": "2026-12-09T18:26:01+00:00",
+"desc": "Hong Kong has been subject to an Orwellian purge: a whole-of-society campaign to try to remove Tiananmen memory from the collective consciousness.",
+"cat": "中澳"
+},
+{
+"src": "The Conversation",
+"title": "Why the murder of JonBenét Ramsey still fascinates us, 30 years on",
+"link": "https://theconversation.com/why-the-murder-of-jonbenet-ramsey-still-fascinates-us-30-years-on-298007",
+"when": "2026-12-09T18:25:41+00:00",
+"desc": "A new Netflix series is just the latest in a long line of dramatisations, documentaries, books and investigative specials about the case, which remains unsolved.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Discovery of toxic buildup outside the brain opens new path for treatment of Parkinson’s",
+"link": "https://theconversation.com/discovery-of-toxic-buildup-outside-the-brain-opens-new-path-for-treatment-of-parkinsons-297479",
+"when": "2026-12-09T18:23:31+00:00",
+"desc": "Drugs targeting a toxic protein in the protective layer around the brain of people with Parkinson’s could improve waste clearance and reduce inflammation.",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "Australia’s social media restrictions are changing social norms around kids’ tech use",
+"link": "https://theconversation.com/australias-social-media-restrictions-are-changing-social-norms-around-kids-tech-use-297981",
+"when": "2026-12-09T18:23:16+00:00",
+"desc": "New research explores the impact of Australia’s world-first under 16s social media restrictions on social norms.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Are you disappointed by your ATAR? A psychologist explains what can help",
+"link": "https://theconversation.com/are-you-disappointed-by-your-atar-a-psychologist-explains-what-can-help-298138",
+"when": "2026-12-09T18:23:02+00:00",
+"desc": "As with all big events in life, you will most likely experience a complex mixture of different, and even competing, emotions.",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Bluff House hits the market with a built-in earner",
+"link": "https://www.realestate.com.au/news/bluff-house-hits-the-market-with-a-builtin-earner/",
+"when": "2026-12-09T18:02:00+00:00",
+"desc": "Designed by Tasmania’s lighthouse architects, this 1885 Bellerive icon is seeking its next custodian. The post Bluff House hits the market with a built-in earner appeared first on realestate.com.au .",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Elevated mid-century Newtown home overlooking Queens Park sells",
+"link": "https://www.realestate.com.au/news/elevated-midcentury-newtown-home-overlooking-queens-park-sells/",
+"when": "2026-12-09T18:00:00+00:00",
+"desc": "A rare mid-century modernist home hidden behind huge trees on a double block overlooking Queens Park has found new owners after an extended campaign. The post Elevated mid-century Newtown home overloo",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Aussies ‘caught off guard’ by ‘awkward’ dinner party act",
+"link": "https://www.realestate.com.au/news/aussies-caught-off-guard-by-awkward-dinner-party-act/",
+"when": "2026-12-09T18:00:00+00:00",
+"desc": "Aussies are being blindsided by a very sneaky dinner party tactic from friends and family being blamed on the cost of living crisis. The post Aussies ‘caught off guard’ by ‘awkward’ dinner party act a",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "The unusual Sydney homes defying auction bidder downturn",
+"link": "https://www.realestate.com.au/news/the-unusual-sydney-homes-defying-auction-bidder-downturn/",
+"when": "2026-12-09T18:00:00+00:00",
+"desc": "Burned-out and half-built – some of Sydney’s most unusual homes are quietly outperforming other properties as bidder numbers decline. The post The unusual Sydney homes defying auction bidder downturn ",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Geelong West $60m apartment project seeks extra storey to add 31 homes in affordability play",
+"link": "https://www.realestate.com.au/news/geelong-west-60m-apartment-project-seeks-extra-storey-to-add-31-homes-in-affordability-play/",
+"when": "2026-12-09T18:00:00+00:00",
+"desc": "A developer is seeking to add another storey to an approved inner city development, increasing the project to 88 apartments and target affordable markets. The post Geelong West $60m apartment project ",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Retirement system flaw exposed as older renters face huge super gap amid rent crisis",
+"link": "https://www.realestate.com.au/news/retirement-system-flaw-exposed-as-older-renters-face-huge-super-gap-amid-rent-crisis/",
+"when": "2026-12-09T18:00:00+00:00",
+"desc": "Young Aussies will be hit hardest by a critical flaw in Australia’s retirement system as homeownership slips further out of reach and rents soar, a new report reveals. The post Retirement system flaw ",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Homeowners face ruin as monthly neighbourhood fees skyrocket",
+"link": "https://www.realestate.com.au/news/homeowners-face-ruin-as-monthly-neighbourhood-fees-skyrocket/",
+"when": "2026-12-09T17:00:00+00:00",
+"desc": "Homeowners in a community face losing their properties after monthly fees skyrocketed from $190 to $1900, with warnings of further increases to come. The post Homeowners face ruin as monthly neighbour",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Nicolas Cage’s $16m mansion boarded up after storms and massive sinkhole",
+"link": "https://www.realestate.com.au/news/nicolas-cages-16m-mansion-boarded-up-after-storms-and-massive-sinkhole/",
+"when": "2026-12-09T17:00:00+00:00",
+"desc": "Hollywood star Nicolas Cage says he is living out of hotels after fresh storm damage hit his multimillion-dollar beachfront home. The post Nicolas Cage’s $16m mansion boarded up after storms and massi",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "‘Lock and leave’: Wealthy buyers swap mega mansions for Hedges Ave apartments",
+"link": "https://www.realestate.com.au/news/lock-and-leave-wealthy-buyers-swap-mega-mansions-for-hedges-ave-apartments/",
+"when": "2026-12-09T17:00:00+00:00",
+"desc": "Boutique apartment developments have begun replacing traditional mega-mansions on one of Queensland’s most exclusive strips as wealthy locals choose ‘lock and leave’ luxury. The post ‘Lock and leave’:",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "‘Ridiculous’: Brit exposes odd Aussie lawn rule",
+"link": "https://www.realestate.com.au/news/ridiculous-brit-exposes-odd-aussie-lawn-rule/",
+"when": "2026-12-09T17:00:00+00:00",
+"desc": "A British expat’s viral question about grassy nature strips has sparked fierce online debate, exposing a quirky rule most Aussies have never questioned. The post ‘Ridiculous’: Brit exposes odd Aussie ",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "‘Incredibly risky’: Warning 1 per cent deposit mortgages could drive price surges",
+"link": "https://www.realestate.com.au/news/incredibly-risky-warning-1-per-cent-deposit-mortgages-could-drive-price-surges/",
+"when": "2026-12-09T17:00:00+00:00",
+"desc": "First-home buyers could enter the market with just $8000 upfront, but a tiny price drop would leave them tens of thousands underwater. The post ‘Incredibly risky’: Warning 1 per cent deposit mortgages",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Most future first-home buyers hope home price falls continue into 2027",
+"link": "https://www.realestate.com.au/news/most-future-firsthome-buyers-hope-home-price-falls-continue-into-2027/",
+"when": "2026-12-09T17:00:00+00:00",
+"desc": "The majority of first-home hunters and renters are thrilled to watch as Australia’s property market sinks – and hope the biggest falls are still to come. The post Most future first-home buyers hope ho",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "One year since I hid from gunmen in a yoga studio in Bondi, I’m still searching for hiding places | Nadine J Cohen",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/10/one-year-since-i-hid-from-gunmen-in-a-yoga-studio-in-bondi-im-still-searching-for-hiding-places-ntwnfb",
+"when": "2026-12-09T14:00:43+00:00",
+"desc": "Our carefree culture has shifted – or perhaps extreme violence is more common than we care to admit “How are you?” asked a Mexican trainer at my gym, a few months after the Bondi massacre. He knew I’d",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "Big omissions and wilful ignorance: the inquiry into First Nations racism will do little to fix the problem",
+"link": "https://theconversation.com/big-omissions-and-wilful-ignorance-the-inquiry-into-first-nations-racism-will-do-little-to-fix-the-problem-298240",
+"when": "2026-12-09T09:10:24+00:00",
+"desc": "A parliamentary committee has made 34 recommendations to help combat racism and hate towards First Nations people, but it overlooks crucial problems.",
+"cat": "澳洲"
+}
+]
+}
