@@ -2,6 +2,9 @@
    新增界面文字时在这里补一条；没收录的会保留中文。房源描述等用户内容不翻。 */
 window.HOWZU_EN = {
 // ---- 导航、通用 ----
+"更多": "More", "🏢 楼盘百科": "🏢 Buildings", "💰 租金房价": "💰 Rents & prices", "✈️ 人在国内怎么租": "✈️ Renting from overseas",
+"在墨尔本租房，从好租开始": "Renting in Melbourne starts at Howzu", "真实在租房源、人在国内远程租房、学区查询、租房新规，一站看清。": "Real listings, renting from overseas, school zones and the latest rental rules, all in one place.",
+"好租 Howzu · 墨尔本租房、查学区、投资测算": "Howzu · Melbourne rentals, school zones & investing",
 "好租 Howzu": "Howzu", "好": "H", "墨尔本 · 学区 · 租房 · 投资": "Melbourne · Schools · Rentals · Investing",
 "🏫 查学区": "🏫 School zones", "🏠 在租房源": "🏠 Rentals", "🏠 看在租房源": "🏠 Browse rentals", "🏠 看房源": "🏠 Rentals", "🏡 在售房源": "🏡 For sale",
 "📈 投资测算": "📈 Investing", "💱 换汇比价": "💱 FX rates", "✈️ 留学生租房": "✈️ Overseas students", "好租干货": "Howzu guides", "今日要闻": "Today's news", "📰 今日要闻": "📰 News", "全部 40 条 ›": "All 40 ›", "全部文章 ›": "All articles ›", "📚 房产干货": "📚 Guides", "🔑 房东托管": "🔑 Landlords", "👤 登录": "👤 Log in", "员工登录": "Staff login",

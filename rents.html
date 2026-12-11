@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://howzu.com.au/rents.html">
 <meta property="og:locale" content="zh_CN">
 <link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0f6b4f">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/site.css?v=20261212">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"墨尔本租金、房价查询","inLanguage":"zh-CN","url":"https://howzu.com.au/rents.html","publisher":{"@type":"Organization","name":"好租 Howzu"}}</script>
 <style>
 *{box-sizing:border-box}
@@ -57,7 +57,8 @@ th{font-size:13px;color:#6b726f;font-weight:600}
 <body>
 <nav class="nav"><div class="in">
   <a class="logo" href="index.html"><i>好</i>好租 Howzu<small>墨尔本 · 学区 · 租房 · 投资</small></a>
-  <div class="links"><a href="news/">📰 今日要闻</a><a href="rentals.html">🏠 在租房源</a><a href="rents.html" class="on">💰 租金房价</a><a href="invest.html">📈 投资测算</a><a href="guide/fx.html">💱 换汇比价</a><a href="guide/property.html">📚 房产干货</a><a href="index.html">🏫 查学区</a></div>
+  <div class="links"><a href="rentals.html">🏠 在租房源</a><a href="guide/study-abroad.html">✈️ 留学生租房</a><a href="index.html">🏫 查学区</a><a href="news/" class="dm">📰 今日要闻</a></div>
+  <details class="more"><summary>更多</summary><div class="menu"><a href="news/" class="mo">📰 今日要闻</a><a href="sale/">🏡 在售房源</a><a href="building/">🏢 楼盘百科</a><a href="rents.html" class="on">💰 租金房价</a><a href="invest.html">📈 投资测算</a><a href="guide/fx.html">💱 换汇比价</a><a href="guide/property.html">📚 房产干货</a></div></details>
   <a class="post" href="post.html">＋ 免费发房源</a>
 </div></nav>
 <header class="hero"><div class="in"><h1>墨尔本租金、房价查询</h1><p>输入区名，看各房型周租中位数、一年/五年涨幅、成交中位价和粗算租金回报。全部来自维州政府公开数据，免费。</p></div></header>
@@ -167,5 +168,6 @@ $("#q").addEventListener("keydown",e=>{if(e.key==="Enter"){const b=$("#sug butto
 </script>
 <script src="/js/config.js?v=20261107"></script><script src="/js/owner-lead.js?v=20261113"></script><script src="/js/landlord-card.js?v=20261116" defer></script><script src="/js/track.js?v=20261114" defer></script>
 <script src="/js/contact-fab.js?v=20261117" defer></script>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("details.more[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.more[open]").forEach(function(d){d.removeAttribute("open")})})</script>
 </body>
 </html>

@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="css/site.css?v=20261112">
+<link rel="stylesheet" href="css/site.css?v=20261212">
 <style>
 [hidden]{display:none!important}
 :root{--bg:#f6f4ef;--card:#fff;--ink:#1d2321;--muted:#6b726f;--line:#e4e1d8;--accent:#0f6b4f;--accent2:#e8f3ee;--warn:#9a5b00;--warnbg:#fff6e5;--bad:#a12b2b}
@@ -126,7 +126,8 @@ textarea{resize:vertical;min-height:110px}
 <body>
 <nav class="nav"><div class="in">
   <a class="logo" href="index.html"><i>好</i>好租 Howzu<small>墨尔本 · 学区 · 租房 · 投资</small></a>
-  <div class="links"><a href="news/">📰 今日要闻</a><a href="rentals.html">🏠 在租房源</a><a href="invest.html">📈 投资测算</a><a href="guide/fx.html">💱 换汇比价</a><a href="guide/property.html">📚 房产干货</a><a href="index.html">🏫 查学区</a></div>
+  <div class="links"><a href="rentals.html">🏠 在租房源</a><a href="guide/study-abroad.html">✈️ 留学生租房</a><a href="index.html">🏫 查学区</a><a href="news/" class="dm">📰 今日要闻</a></div>
+  <details class="more"><summary>更多</summary><div class="menu"><a href="news/" class="mo">📰 今日要闻</a><a href="sale/">🏡 在售房源</a><a href="building/">🏢 楼盘百科</a><a href="rents.html">💰 租金房价</a><a href="invest.html">📈 投资测算</a><a href="guide/fx.html">💱 换汇比价</a><a href="guide/property.html">📚 房产干货</a></div></details>
   <a class="post" href="rentals.html">🏠 看房源</a>
   <a class="login" href="work.html" aria-label="员工登录">👤 登录</a>
 </div></nav>
@@ -652,5 +653,6 @@ async function go2() {
 };
 </script>
 <script src="/js/config.js?v=20261107"></script><script src="/js/track.js?v=20261114" defer></script>
+<script>document.addEventListener("click",function(e){document.querySelectorAll("details.more[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});document.addEventListener("keydown",function(e){if(e.key==="Escape")document.querySelectorAll("details.more[open]").forEach(function(d){d.removeAttribute("open")})})</script>
 </body>
 </html>
