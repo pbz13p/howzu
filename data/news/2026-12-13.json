@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "维州选举：自由党再赢两席，拿下 Sunbury",
+   "s": "维州大选计票继续，自由党又确认赢得两个选区，其中包括墨尔本西北的 Sunbury。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/liberals-win-sunbury-victoria-election/107493222"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "一国党赢得 Eureka 选区，在维州议会拿到第二个席位",
+   "s": "最新计票显示，一国党（One Nation）在 Eureka 选区获胜，这是该党在维州议会的第二个席位。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/victorian-election-one-nation-wins-second-seat/107492744"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "持枪者盼维州新政府缩短枪支执照等待时间",
+   "s": "维州持枪人士希望新上台的自由党政府能缩短目前办理枪支执照的漫长等待期。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/gun-owners-hope-liberals-bring-down-licensing-wait-times/107479958"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Grampians 山火后长鼻袋鼠当地灭绝，岩袋鼠获救",
+   "s": "维州 Grampians（Gariwerd）山火过后，当地的长鼻袋鼠（potoroo）被认为已在该地区消失，但岩袋鼠种群保住了。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/gariwerd-potoroos-extinct-after-fires-but-rock-wallabies-saved/107333634"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "“单车男孩”起诉前州长 Dan Andrews 诽谤案撤诉",
+   "s": "这起针对维州前州长 Dan Andrews 的诽谤诉讼已被撤回。",
+   "src": "AAP",
+   "link": "https://aapnews.aap.com.au/news/bike-boy-defamation-suit-against-dan-andrews-dropped"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "建筑工会腐败调查：前工会负责人否认“中饱私囊”",
+   "s": "在维州相关腐败调查中，一名前工会负责人否认了自己“往口袋里捞钱”的指控。",
+   "src": "AAP",
+   "link": "https://aapnews.aap.com.au/news/gatto-s-presence-looms-large-over-corruption-inquiry"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "墨尔本一对夫妇花 800 元翻新花园，被两只金毛毁了",
+   "s": "一对墨尔本夫妇刚花约 800 澳元改造花园，结果被家里的金毛犬破坏。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/melbourne-couples-golden-retrievers-destroy-800-garden-makeover/"
+  },
+  {
+   "cat": "地产",
+   "t": "墨尔本拍卖量大跌 45%，市场下行让卖家却步",
+   "s": "受房市降温影响，墨尔本的拍卖数量较之前大幅减少约 45%，不少卖家选择观望。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/melbourne-auctions-plunge-45pc-as-downturn-shakes-sellers/"
+  },
+  {
+   "cat": "地产",
+   "t": "2026 年维州最受关注的房子揭晓",
+   "s": "realestate.com.au 公布今年维州浏览量最高的一批房源。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/pinch-me-property-victorias-most-popular-homes-in-2026-revealed/"
+  },
+  {
+   "cat": "地产",
+   "t": "2026 年全澳网友最爱看的昆州房子",
+   "s": "realestate.com.au 盘点今年昆士兰浏览量最高的房源。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/revealed-the-queensland-homes-australia-couldnt-stop-looking-at-in-2026/"
+  },
+  {
+   "cat": "地产",
+   "t": "悉尼今年最多人看的房子：名人豪宅和 1.2 亿海景房上榜",
+   "s": "悉尼年度浏览量榜单中，名人物业和标价高达 1.2 亿澳元的海滨豪宅排在前列。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/celebrity-estates-and-120m-waterfronts-top-list-of-sydneys-mostviewed-homes/"
+  },
+  {
+   "cat": "地产",
+   "t": "南澳最抢手的郊区：realestate 数据揭晓",
+   "s": "根据 realestate.com.au 的数据，盘点南澳买家需求最旺的郊区。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/realestatecomau-data-reveals-sas-most-indemand-suburbs/"
+  },
+  {
+   "cat": "地产",
+   "t": "悉尼 Bellevue Hill 破旧豪宅高出底价 260 万成交",
+   "s": "这栋年久失修的老豪宅在拍卖中比底价多卖了约 260 万澳元。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/crumbling-bellevue-hill-mansion-sells-26m-over-reserve/"
+  },
+  {
+   "cat": "地产",
+   "t": "养宠物的人买房：先看狗狗喜不喜欢",
+   "s": "调查发现，不少宠物主人在挑房时会把狗的需要放在重要位置。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/property-search-gone-to-the-dogs-pet-owners-hinge-home-buying-on-pups-preferences/"
+  },
+  {
+   "cat": "地产",
+   "t": "南澳最适合养宠物的郊区排名",
+   "s": "realestate.com.au 列出南澳对养宠买家最友好的郊区。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/sas-most-petfriendly-suburbs-for-home-buyers-revealed/"
+  },
+  {
+   "cat": "地产",
+   "t": "新州最适合养宠物的地区排名",
+   "s": "realestate.com.au 公布新州对宠物最友好的购房地区。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/nsws-top-petfriendly-areas-revealed/"
+  },
+  {
+   "cat": "移民",
+   "t": "雇主须知：12 月澳洲签证变化汇总",
+   "s": "律所 MinterEllison 汇总 9 月公布的移民改革：新的审理优先顺序、访客签证“不得续留”条件，以及打工度假二签、三签本年度名额分别为 4.5 万和 2.5 万。",
+   "src": "MinterEllison",
+   "link": "https://www.minterellison.com/insights/2026/12/australian-visa-changes-update-for-employers-december-2026"
+  },
+  {
+   "cat": "移民",
+   "t": "西澳大学在印度金奈开设分校，瞄准区域中心",
+   "s": "西澳大学（UWA）在印度金奈设立校区，计划把它发展成地区教育中心。",
+   "src": "Business Standard",
+   "link": "https://business-standard.com/education/news/university-of-western-australia-opens-chennai-campus-eyes-regional-hub-126121101141_1.html"
+  },
+  {
+   "cat": "移民",
+   "t": "马来西亚网红借“维权”视频煽动反罗兴亚难民情绪",
+   "s": "ABC 报道，马来西亚一些自称“维护正义”的内容创作者加入了网上针对罗兴亚难民的攻击潮。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/anti-rohingya-vigilante-content-creators-malaysia/107436492"
+  },
+  {
+   "cat": "生活",
+   "t": "全澳各地发布热浪预警，高温还在加剧",
+   "s": "气象部门在澳洲各州领地都发出热浪警告，包括维州，注意防暑。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲遭 AI 黑客攻击已到“临界点”",
+   "s": "ABC 报道，借助 AI 的网络攻击在澳洲大面积出现，专家认为情况已到转折点。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210"
+  },
+  {
+   "cat": "生活",
+   "t": "联邦银行（CBA）：App 和网银故障已解决",
+   "s": "联邦银行称，此前影响手机 App 和网上银行的问题已经修复。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/commonwealth-bank-online-banking-issues/107493094"
+  },
+  {
+   "cat": "生活",
+   "t": "Woolworths 遭黑客攻击，农户急着降价卖新鲜农产品",
+   "s": "受 Woolworths 网络攻击影响，部分农户的货卖不出去，只能折价另找买家。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/business/2026/dec/12/woolworths-cyber-attack-impact-farmers-scramble-to-sell-discounted-fresh-produce"
+  },
+  {
+   "cat": "生活",
+   "t": "昆州司法部门遭网络入侵，受害人和证人资料被访问",
+   "s": "昆士兰一宗网络安全事件中，受害人和证人的机密信息被人查看。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+  },
+  {
+   "cat": "生活",
+   "t": "塔州政府遭网络攻击，称个人数据未泄露",
+   "s": "塔斯马尼亚州政府表示，这次网络攻击没有导致个人数据外泄。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲能否借鉴韩国处理企业数据泄露的做法",
+   "s": "ABC 比较各国的数据安全规定，探讨韩国的做法对澳洲有什么参考价值。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/data-security-around-the-world-cyber-attacks/107480056"
+  },
+  {
+   "cat": "生活",
+   "t": "男孩被撞后肇事者逃逸致死，家属要求堵住法律漏洞",
+   "s": "一名男孩遭撞后被丢下身亡，家属呼吁修改肇事逃逸相关法律中的漏洞。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/hit-and-run-car-accident-alcohol-drugs-law/107475990"
+  },
+  {
+   "cat": "生活",
+   "t": "青少年社交媒体禁令满一年：开局平淡，支持者渐多",
+   "s": "澳洲 16 岁以下社交媒体禁令实施一周年，效果被认为不算突出，但支持的人在增加。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956"
+  },
+  {
+   "cat": "生活",
+   "t": "评论：工党年中预算没能挽回选民，又一次偏向企业",
+   "s": "卫报评论文章认为，这次年中预算更照顾企业利益，而不是普通选民。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/13/labor-myefo-betrayed-voters-again-midyear-budget-update-2026-jim-chalmers"
+  },
+  {
+   "cat": "生活",
+   "t": "评论：年中预算政治味浓，修复预算的措施不足",
+   "s": "卫报评论认为，年中预算在改善财政方面做得不多，并建议从天然气税入手。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/12/mid-year-budget-myefo-jim-chalmers-albanese-labor-budget-cost-of-living-inflation-savings-tax"
+  },
+  {
+   "cat": "生活",
+   "t": "评论：AI 竞赛把澳洲推向危险地带，应该放慢",
+   "s": "卫报评论文章呼吁澳洲在人工智能发展上放慢脚步。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/13/australia-ai-race-dangerous-slow-down"
+  },
+  {
+   "cat": "生活",
+   "t": "邦迪恐袭一周年：本该团结，政坛却分裂了一年",
+   "s": "卫报回顾邦迪恐袭后一年的澳洲政治，认为各方分歧反而加深。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/13/bondi-anniversary-terror-attack-changed-australian-politics-ntwnfb"
+  },
+  {
+   "cat": "生活",
+   "t": "邦迪遇难者 Matilda 的哥哥：这一年“极其艰难”",
+   "s": "邦迪恐袭遇难者的哥哥讲述过去一年家人的经历。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/bondi-victim-matilda-bee-brother-vadym-dellidis-speaks/107487908"
+  },
+  {
+   "cat": "生活",
+   "t": "邦迪恐袭如何改变了冲浪救生的未来",
+   "s": "当天参与救助伤者的冲浪救生员回顾经历，以及救生工作之后的变化。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582"
+  },
+  {
+   "cat": "生活",
+   "t": "西悉尼机场有航班降落时消防站人手不足",
+   "s": "民航安全局（CASA）正在调查西悉尼新机场消防站在航班降落期间人员不够的情况。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-13/casa-probes-western-sydney-airport-fire-station-understaffing/107491064"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞送礼新思路：四个环保又有心意的点子",
+   "s": "卫报推荐几种二手、环保又有意义的圣诞礼物选择。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/12/four-ideas-for-sustainable-and-meaningful-christmas-gifts"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲歌手 Gotye 起诉 Doechii，索赔 1500 万",
+   "s": "Gotye 指 Doechii 的歌曲采样了他的名曲，提起约 1500 万澳元的诉讼。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/gotye-sues-doechii-somebody-that-i-used-to-know-sample-anxiety/107492388"
+  },
+  {
+   "cat": "生活",
+   "t": "鳄鱼袭击幸存者呼吁有控制地扑杀，称数量“爆炸”",
+   "s": "一名遭鳄鱼袭击的幸存者认为西澳北部鳄鱼太多，呼吁有限度地扑杀。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-12/crocodile-attack-survivor-speaks-out-northern-western-australia/107446734"
+  }
+ ]
+}
