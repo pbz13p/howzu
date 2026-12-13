@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 799,
+ "views30": 797,
  "enquiries30": 3,
  "conversionPct": 0.4,
  "mobilePct": 82,
  "viewChannels": [
   [
    "直接",
-   737
+   731
   ],
   [
    "Facebook",
@@ -16,14 +16,14 @@
   ],
   [
    "Google",
-   15
+   17
   ]
  ],
- "entries30": 794,
+ "entries30": 788,
  "entryChannels": [
   [
    "直接",
-   737
+   731
   ],
   [
    "Facebook",
@@ -31,19 +31,19 @@
   ],
   [
    "Google",
-   15
+   17
   ],
   [
    "微信",
    14
   ],
   [
-   "howmai.com.au",
-   5
-  ],
-  [
    "其它搜索",
    4
+  ],
+  [
+   "howmai.com.au",
+   3
   ]
  ],
  "enquiryChannels": [
@@ -68,15 +68,15 @@
  "liveOwn": 4,
  "livePublic": 0,
  "studyAbroad": {
-  "views": 12,
-  "inspectOpen": 2,
+  "views": 13,
+  "inspectOpen": 3,
   "inspectBook": 0,
   "enquiries": 0,
   "inspectRows": 0,
   "channels": [
    [
     "直接",
-    11
+    12
    ],
    [
     "Google",
