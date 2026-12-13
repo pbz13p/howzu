@@ -26,5 +26,5 @@
 
 ## Gotchas
 
-- 页面脚本从 esm.sh 加载 Supabase 库；连不上时整个表单不工作，而且页面不提示。运行环境连不上时本流程记为“没验证”。
+- 12/13 起不再用 esm.sh 上的 Supabase 库，照片和房源直接走 Supabase REST（/storage/v1/object/…、/rest/v1/listings），云端沙盒也能跑通本流程。以前 esm.sh 连不上时整张表单静默失效。
 - 草稿存在浏览器本地；每次用新的浏览器环境，避免旧草稿干扰。

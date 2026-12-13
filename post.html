@@ -271,10 +271,22 @@ textarea{resize:vertical;min-height:110px}
 <script src="js/post-parse.js?v=20261115"></script>
 <script src="js/rent-vs.js?v=20261128"></script>
 <script type="module">
-import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import "./js/config.js";
 const C = window.HOWZU || {};
-const sb = C.SUPABASE_URL && C.SUPABASE_ANON_KEY ? createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY) : null;
+// 12/13：不再从 esm.sh 加载 Supabase 库，直接调 Supabase 的 REST 接口（和 js/lead.js 一样）。
+// 原来 esm.sh 连不上（国内网络、公司网络）时整张表单静默失效，用户点了没反应也没提示。
+const sb = C.SUPABASE_URL && C.SUPABASE_ANON_KEY ? {
+  h: { apikey: C.SUPABASE_ANON_KEY, Authorization: "Bearer " + C.SUPABASE_ANON_KEY },
+  async upload(path, blob) {
+    const r = await fetch(`${C.SUPABASE_URL}/storage/v1/object/${C.BUCKET}/${path}`, { method: "POST", headers: { ...this.h, "Content-Type": "image/jpeg", "cache-control": "max-age=3600", "x-upsert": "false" }, body: blob });
+    if (!r.ok) throw new Error("照片上传没成功（" + r.status + "）");
+    return `${C.SUPABASE_URL}/storage/v1/object/public/${C.BUCKET}/${path}`;
+  },
+  async insert(row) {
+    const r = await fetch(`${C.SUPABASE_URL}/rest/v1/listings`, { method: "POST", headers: { ...this.h, "Content-Type": "application/json", Prefer: "return=minimal" }, body: JSON.stringify(row) });
+    if (!r.ok) throw new Error("提交没成功（" + r.status + "）");
+  }
+} : null;
 if (!sb) document.getElementById("closed").hidden = false;
 const $ = s => document.querySelector(s);
 const S = { photos: [], beds: 2, baths: 1, cars: 0, unit: "w", lat: null, lng: null, suburb: "" };
@@ -622,9 +634,7 @@ async function go2() {
     for (let i = 0; i < S.photos.length; i++) {
       go.textContent = `上传照片 ${i + 1}/${S.photos.length}`;
       const path = `${folder}/${i + 1}.jpg`;
-      const { error } = await sb.storage.from(C.BUCKET).upload(path, S.photos[i].blob, { contentType: "image/jpeg" });
-      if (error) throw error;
-      urls.push(sb.storage.from(C.BUCKET).getPublicUrl(path).data.publicUrl);
+      urls.push(await sb.upload(path, S.photos[i].blob));
     }
     go.textContent = "提交中…";
     const when = chips("when")[0];
@@ -641,8 +651,7 @@ async function go2() {
       contact_name: $("#cname").value.trim() || null, contact_wechat: $("#wechat").value.trim() || null, contact_phone: $("#phone").value.trim() || null,
       photos: urls
     };
-    const { error } = await sb.from("listings").insert(row);
-    if (error) throw error;
+    await sb.insert(row);
     try { localStorage.removeItem(KEY); localStorage.setItem(CKEY, JSON.stringify({ cname: row.contact_name || "", wechat: row.contact_wechat || "", phone: row.contact_phone || "" })); } catch (_) {}
     $("#main").innerHTML = `<div class="card done">🎉<b>提交成功！</b>我们审核后会尽快上线（一般 24 小时内）。<br><br><a href="rentals.html">去看看在租房源 ›</a><br><br><a href="post.html">再发一套 ›</a><br><small style="color:#888">再发时称呼、微信、手机会自动填好</small></div>`;
     document.querySelector(".bar").remove();
