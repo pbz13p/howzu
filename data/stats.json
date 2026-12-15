@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 780,
+ "views30": 770,
  "enquiries30": 2,
  "conversionPct": 0.3,
- "mobilePct": 83,
+ "mobilePct": 84,
  "viewChannels": [
   [
    "直接",
-   717
+   706
   ],
   [
    "Facebook",
@@ -19,11 +19,11 @@
    17
   ]
  ],
- "entries30": 771,
+ "entries30": 760,
  "entryChannels": [
   [
    "直接",
-   717
+   706
   ],
   [
    "Facebook",
@@ -51,7 +51,7 @@
  "forms30": {
   "求租需求": 0,
   "房东托管咨询": 0,
-  "买房咨询": 2,
+  "买房咨询": 0,
   "回电请求": 0,
   "代看房": 0,
   "找房订阅": 1
@@ -77,7 +77,7 @@
   ]
  },
  "building": {
-  "views": 48,
+  "views": 50,
   "enquiries": 0,
   "subs": 0
  },
