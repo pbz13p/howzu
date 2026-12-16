@@ -46,7 +46,7 @@ function summarize({ pv = [], leads = [], own = [], pub = [], now = Date.now() }
     enquiryChannels: top(Q, r => evCh(r.ev)),
     forms30: byKind, // 表单留资（回电、求租、托管、代看房、订阅……）条数
     liveListings: ownLive.length + pubLive.length, liveOwn: ownLive.length, livePublic: pubLive.length,
-    studyAbroad: { views: V.filter(isSA).length, inspectOpen: E.filter(r => /^inspect:open/.test(r.ev)).length, inspectBook: E.filter(r => /^inspect:book/.test(r.ev)).length,
+    studyAbroad: { views: V.filter(isSA).length, inspectOpen: E.filter(r => /^inspect:open/.test(r.ev)).length, inspectStart: E.filter(r => /^inspect:start/.test(r.ev)).length, inspectBook: E.filter(r => /^inspect:book/.test(r.ev)).length,
       enquiries: Q.filter(isSA).length, inspectRows: byKind["代看房"], channels: top(V.filter(isSA), r => refCh(r.ref)) },
     building: { views: V.filter(isB).length, enquiries: Q.filter(isB).length, subs: E.filter(r => isB(r) && /^alert:sub/.test(r.ev)).length },
     alerts: { subscribers: leads.filter(x => x.kind === "找房订阅" && x.status === "pending").length, views: V.filter(r => /utm_source=alert/.test(r.path || "") || /@alert$/.test(r.ev || "")).length, enquiries: Q.filter(r => /@alert$/.test(r.ev)).length },
@@ -63,7 +63,7 @@ function metricsBlock(s) {
     `- 浏览渠道前三：${fmtCh(s.viewChannels)}；询盘渠道前三：${fmtCh(s.enquiryChannels)}`,
     `- 进站 ${s.entries30} 次（去掉站内跳转；12/4 前的站内跳转仍算在“直接”里，月底才准），进站渠道：${fmtCh(s.entryChannels || [])}`,
     `- 表单留资：${Object.entries(s.forms30).map(([k, n]) => `${k} ${n}`).join("、")}`,
-    `- 开学季专区：访问 ${s.studyAbroad.views} · 询盘 ${s.studyAbroad.enquiries} · 代看房入口点击 ${s.studyAbroad.inspectOpen} → 提交 ${s.studyAbroad.inspectBook}（代看房预约 ${s.studyAbroad.inspectRows} 条）· 渠道 ${fmtCh(s.studyAbroad.channels)}`,
+    `- 开学季专区：访问 ${s.studyAbroad.views} · 询盘 ${s.studyAbroad.enquiries} · 看房入口点击 ${s.studyAbroad.inspectOpen} → 开始填 ${s.studyAbroad.inspectStart}（12/16 起记）→ 提交 ${s.studyAbroad.inspectBook}（代看房预约 ${s.studyAbroad.inspectRows} 条）· 渠道 ${fmtCh(s.studyAbroad.channels)}`,
     `- 楼盘百科：浏览 ${s.building.views} · 询盘 ${s.building.enquiries} · 楼盘订阅 ${s.building.subs}；找房订阅 ${s.alerts.subscribers} 人，订阅邮件带来浏览 ${s.alerts.views}、询盘 ${s.alerts.enquiries}`,
     `- 求租需求（近 60 天）${s.demand60.total} 条，预算中位数 ${s.demand60.budgetMedianAll ? "$" + s.demand60.budgetMedianAll + "/周" : "—"}${s.demand60.cells.length ? "；热门：" + s.demand60.cells.slice(0, 5).map(c => `${c.area} ${c.room} ${c.n} 条`).join("、") : ""}`,
     "<!-- auto-stats:end -->",

@@ -43,6 +43,7 @@ node tools/verify/howzu-verify.js list             # 列出流程名
 | rents.html、js/landlord-card.js、js/owner-lead.js | `landlord owner` |
 | post.html、js/post-form.js、js/post-parse.js | `post` |
 | js/contact-fab.js | `callback` |
+| js/inspect-book.js、guide/study-abroad.html | `overseas` |
 | js/i18n*.js | `english` |
 | CSS、任何页面布局 | `pages` |
 | 不确定 | 全部 |

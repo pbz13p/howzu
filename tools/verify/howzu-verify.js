@@ -311,6 +311,29 @@ J.english = async (t) => {
   await ctx.close();
 };
 
+// 人在国外约看房：自管房源必须免费（RTA s.51(2)），不能出现“报价”“代看房”收费单
+J.overseas = async (t) => {
+  const id = await t.firstLive();
+  const { ctx, page, ev } = await t.phone();
+  await page.goto(`${BASE}/rent/${id}.html`, { waitUntil: "networkidle" });
+  await page.getByRole("link", { name: /人在国外？免费约看房/ }).click(); t.clicks++;
+  await page.getByRole("heading", { name: "人在国外？免费约看这套房" }).waitFor({ timeout: 8000 });
+  const sec = page.locator("#book"), text = await sec.innerText();
+  t.check(!/报价|待定|不代表房东/.test(text), "自管房源不出现报价、不说“不代表房东”", text.slice(0, 120));
+  // 只留联系方式就能提交；顺便记下漏斗事件
+  await page.evaluate(() => { window.__ev = []; const o = HowzuTrack.ev; HowzuTrack.ev = n => { window.__ev.push(n); o(n); }; });
+  await sec.getByRole("textbox", { name: /微信号或邮箱/ }).fill(TEST_CONTACT);
+  await t.shot(page, "免费约看表单");
+  await sec.getByRole("button", { name: "免费约看房" }).click(); t.clicks++;
+  await sec.getByText("收到了").waitFor({ timeout: 8000 });
+  const w = ev.writes.find(x => x.body && x.body.kind);
+  t.check(w && w.body.kind === "求租需求" && w.body.description.includes(id), "存成求租需求并带房源编号", w ? w.body.kind : "没有提交");
+  const evs = await page.evaluate(() => window.__ev.join(","));
+  t.check(evs.includes("inspect:start-own") && evs.includes("inspect:book-own") && evs.includes("lead-send:" + id), "记了开始填、提交、询盘三个事件", evs);
+  t.check(ev.errors.length === 0, "没有页面报错", ev.errors.join(" | "));
+  await ctx.close();
+};
+
 // 页面体检：主要页面在 390 和 360 宽都没有报错、没有横向溢出
 J.pages = async (t) => {
   const id = await t.firstLive();
@@ -332,7 +355,7 @@ J.pages = async (t) => {
 
 const NAMES = {
   listings: "房源一致性（三处周租一样）", book: "预约看房", landlord: "房东卡片 → 免费上架",
-  owner: "房东托管留资", tenant: "租客留需求", callback: "联系我们 · 回电", post: "免费发房源", english: "英文界面", pages: "页面体检（390/360 宽）",
+  owner: "房东托管留资", tenant: "租客留需求", callback: "联系我们 · 回电", post: "免费发房源", english: "英文界面", overseas: "人在国外 · 免费约看", pages: "页面体检（390/360 宽）",
 };
 
 // ---------- 运行 ----------
