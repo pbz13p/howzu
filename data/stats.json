@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 648,
- "enquiries30": 2,
- "conversionPct": 0.3,
- "mobilePct": 82,
+ "views30": 581,
+ "enquiries30": 0,
+ "conversionPct": 0,
+ "mobilePct": 80,
  "viewChannels": [
   [
    "直接",
-   581
+   509
   ],
   [
    "Facebook",
@@ -19,11 +19,11 @@
    18
   ]
  ],
- "entries30": 638,
+ "entries30": 565,
  "entryChannels": [
   [
    "直接",
-   581
+   509
   ],
   [
    "Facebook",
@@ -35,19 +35,14 @@
   ],
   [
    "微信",
-   16
+   15
   ],
   [
    "其它搜索",
    4
   ]
  ],
- "enquiryChannels": [
-  [
-   "直接",
-   2
-  ]
- ],
+ "enquiryChannels": [],
  "forms30": {
   "求租需求": 0,
   "房东托管咨询": 0,
@@ -60,7 +55,7 @@
  "liveOwn": 4,
  "livePublic": 0,
  "studyAbroad": {
-  "views": 14,
+  "views": 15,
   "inspectOpen": 3,
   "inspectStart": 0,
   "inspectBook": 0,
@@ -69,10 +64,14 @@
   "channels": [
    [
     "直接",
-    12
+    11
    ],
    [
     "Google",
+    2
+   ],
+   [
+    "站内跳转",
     2
    ]
   ]
