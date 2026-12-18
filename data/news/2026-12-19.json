@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "Gabrielle Williams 出任维州工党新领袖",
+   "s": "前副州长 Gabrielle Williams 接任党领袖，负责带领工党在州选大败后重建。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州工党新领袖提醒联邦政府：要吸取州选惨败的教训",
+   "s": "Gabrielle Williams 为工党的历史性失利道歉，并说选民对全国性政策的担忧也影响了结果。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/19/gabrielle-williams-new-victorian-labor-leader-warns-federal-gov-after-state-election-wipe-out"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州新当选议员被指诱骗青少年，本人否认",
+   "s": "Bayswater 选区的一名执政联盟议员发声明否认有不当行为，州长要求他在事情查清前休假。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "语言学校赶着申请 VCE 资格，家长担心",
+   "s": "维州语言学校的总机构被取消认证，各校须赶在截止前自行申请 VCE 注册，家长表达了担忧。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/victorian-language-schools-race-to-apply-for-vce-registration/107509964"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Narre Warren 孕妇车祸身亡案：19 岁青年被控街头飙车",
+   "s": "12 月 4 日的车祸造成一名怀孕 37 周的女子和胎儿死亡，这名青年是第二个被起诉的人。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/narre-warren-further-charges-fatal-crash-pregnant-woman/107518688"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州地方医院没给摔伤婴儿做 CT，后来查出脑出血",
+   "s": "五个月大的婴儿从茶几上摔下，没做 CT 就回了家，之后因大量出血接受紧急脑部手术。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/baby-sent-home-with-brain-bleed-regional-vic-hospital/107510670"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州五年来超过 50 个市议会停办养老服务",
+   "s": "Melton 市议会停办养老服务的决定受到批评，有人称之为“懦弱”。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/melton-aged-care-services-stopped-federal-reform/107512776"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "救护车工会批评 Shepparton 医院退出急救人员培训",
+   "s": "Goulburn Valley Health 退出一个急救人员培训项目，工会对此表示不满。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/goulburn-valley-shepparton-ambulance-union-paramedic-practioners/107517150"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "被控协助 Dezi Freeman 的男子再次被拒保释",
+   "s": "这名 66 岁男子被控为 Freeman 提供住处，这是他第二次申请保释失败。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/man-accused-of-helping-dezi-freeman-denied-bail-second-time/107517308"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州争议多年的鲍鱼养殖场用地将出售",
+   "s": "养殖公司决定卖掉原计划建鲍鱼场的土地，这个项目引发了长达八年的争议。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/yumbah-aquaculture-dutton-way-abalone-farm-land-sale/107515966"
+  },
+  {
+   "cat": "地产",
+   "t": "NAB 提前降息预测，并下调固定房贷利率",
+   "s": "NAB 一个月内第二次下调固定利率，并预计官方利率会比原先估计的更早开始下降。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/nab-brings-forward-rba-cash-rate-cut-forecast-slashes-fixed-loans/"
+  },
+  {
+   "cat": "地产",
+   "t": "Collins St 一栋公寓楼卖出 1.74 亿元，海外买家看重名校",
+   "s": "墨尔本市中心这栋楼吸引了不少亚洲买家，能就近上好学校是主要原因之一。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/collins-st-tower-sales-reach-174m-as-overseas-buyers-target-elite-schools/"
+  },
+  {
+   "cat": "地产",
+   "t": "报告：维州乡镇地区买房越来越难",
+   "s": "新报告发现，维州乡镇地区的房价涨得比工资快。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/buying-a-home-is-getting-harder-in-regional-victoria/107515616"
+  },
+  {
+   "cat": "地产",
+   "t": "全澳 69% 的区独立屋价格下跌",
+   "s": "报道把下跌与联邦政府收紧投资者政策联系起来。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/australian-house-prices-fall-across-69-per-cent-of-suburbs-after-federal-investor-crackdown/"
+  },
+  {
+   "cat": "地产",
+   "t": "房价下跌，480 个区的“父母资助”被抵消",
+   "s": "父母给孩子买房的资助一般约 33,278 元，在这些区，房价跌幅已经把这笔钱抵掉。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/plunging-home-values-wipe-out-bank-of-mum-and-dad-across-480-suburbs/"
+  },
+  {
+   "cat": "地产",
+   "t": "新州报告：租客共有 6.9 亿元押金归了房东",
+   "s": "报告称，低收入区租客损失押金的比例接近富裕区的四倍。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/landlords-pocket-690m-of-nsw-renters-bonds/"
+  },
+  {
+   "cat": "地产",
+   "t": "Geelong 今年最贵的 20 套房共卖出近 1 亿元",
+   "s": "当地整体市场偏冷，但海边和市区的高端房仍刷新成交纪录。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/geelong-region-records-100m-in-prestige-sales-amid-late-buyer-surge/"
+  },
+  {
+   "cat": "地产",
+   "t": "2026 年澳洲房市回顾",
+   "s": "realestate.com.au 盘点这一年出人意料的经济和房市变化。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/insights/2026-housing-market-wrapped/"
+  },
+  {
+   "cat": "地产",
+   "t": "2027 年值得关注的区：正在建哪些新房",
+   "s": "从车站周边到快速扩张的新区，看看哪些地方会有新房入市。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/hot-100-2027-whats-being-built-in-the-suburbs-to-watch/"
+  },
+  {
+   "cat": "地产",
+   "t": "昆州 2026 年最贵成交盘点",
+   "s": "昆州楼市整体转弱，海滨豪宅和顶层公寓仍卖出高价。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/queenslands-biggest-home-sales-of-2026-inside-the-deals-defying-the-downturn/"
+  },
+  {
+   "cat": "地产",
+   "t": "邻里停车纠纷升级：她说不能再把车停在自家门口",
+   "s": "一名女子讲述，常见的停车矛盾怎样变成了整条街的争执。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/entitled-neighbours-wild-parking-demand/"
+  },
+  {
+   "cat": "移民",
+   "t": "签证新规加上实习难找，达尔文留学生可能毕不了业",
+   "s": "多数没读完的留学生签证到期后，要先离境才能申请延期；查尔斯达尔文大学一些师范、医护学生还没排到必修实习。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-17/visa-changes-lack-of-placements-risk-international-students/107478636"
+  },
+  {
+   "cat": "移民",
+   "t": "维州技术移民办公室假期人手减少，回复会变慢",
+   "s": "12 月 21 日至明年 1 月 8 日期间提交的咨询，可能要等更久才有回复。",
+   "src": "Y-Axis",
+   "link": "https://www.y-axis.com/australia-immigration-updates/"
+  },
+  {
+   "cat": "移民",
+   "t": "2026 年留学趋势：印度学生重新考虑美英加",
+   "s": "多国收紧签证，印度学生在重新比较留学目的地。",
+   "src": "Business Standard",
+   "link": "https://www.business-standard.com/immigration/study-abroad-trends-2026-indians-reassess-us-uk-canada-amid-visa-curbs-126121600960_1.html"
+  },
+  {
+   "cat": "中澳",
+   "t": "三名澳洲游客在湖北宜昌帮助受伤女子，获网友称赞",
+   "s": "一名女子雨天被外卖骑手撞倒，三名澳洲游客停下来照顾她，并帮忙疏导交通。",
+   "src": "南华早报",
+   "link": "https://www.scmp.com/news/people-culture/trending-china/article/3377865/australian-tourists-praised-comforting-injured-chinese-woman-directing-traffic-after-crash"
+  },
+  {
+   "cat": "中澳",
+   "t": "澳洲六所大学学生写信给习近平，收到回信",
+   "s": "这些学生 9 月在南京参加了中澳大学生赛艇和龙舟友谊赛，中国官方媒体人民网刊文介绍这段交流。",
+   "src": "人民网",
+   "link": "https://en.people.cn/n3/2026/1218/c90000-20530800.html"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞节前，澳洲南部将迎来又一轮强热浪",
+   "s": "气象预报显示，南部各州在圣诞节前几天会再次出现高温。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"
+  },
+  {
+   "cat": "生活",
+   "t": "AMP 银行遭网络攻击，近 5000 人资料外泄",
+   "s": "AMP 银行确认受到攻击，成为最近又一家被黑客盯上的澳洲企业。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+  },
+  {
+   "cat": "生活",
+   "t": "减肥药 Wegovy 扩大补贴范围的申请被拒",
+   "s": "用这类药控制肥胖的澳洲人仍要自费，药厂对结果表示失望。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected"
+  },
+  {
+   "cat": "生活",
+   "t": "Bondi 袭击案皇家委员会：情报再好也难以阻止",
+   "s": "委员会共提出 74 项建议，总理原则上全部支持，详细回应明年公布。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/royal-commission-on-antisemitism-finds-bondi-attack-not-preventable-with-better-intelligence-298499"
+  },
+  {
+   "cat": "生活",
+   "t": "前安全官员质疑“没有情报失误”的结论",
+   "s": "几名前国家安全和警方负责人不同意皇家委员会对 Bondi 袭击案的这一判断。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772"
+  },
+  {
+   "cat": "生活",
+   "t": "微软警告：AI 可能很快破解现有加密技术",
+   "s": "微软呼吁尽快升级加密系统，认为再等一年以上就太危险了。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424"
+  },
+  {
+   "cat": "生活",
+   "t": "四岁孩子被蛇咬，一条 10 元绷带帮了大忙",
+   "s": "新州一位妈妈呼吁每家都备一条蛇咬专用绷带。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/mums-pleas-for-snake-bandages-after-4yo-bitten/107516880"
+  },
+  {
+   "cat": "生活",
+   "t": "昆州周末多阵雨和雷暴",
+   "s": "气象局建议重新考虑去海边的计划，热带低压会怎样发展还不确定。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞聚会，更多人选低酒精葡萄酒",
+   "s": "节日期间，无酒精和低酒精葡萄酒越来越受欢迎。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/sales-of-no-or-low-alcohol-wine-increase-christmas/107510606"
+  },
+  {
+   "cat": "生活",
+   "t": "慢性疲劳综合征有了新数据",
+   "s": "患者多年来常被质疑，倡导者希望这项新研究能带来转变。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/myalgic-encephalomyelitis-chronic-fatigue-syndrome-mecfs-burden/107506766"
+  },
+  {
+   "cat": "生活",
+   "t": "Alan Jones 案审理结束，明年 3 月 31 日宣判",
+   "s": "这位前电台主持人被控猥亵，庭审共 82 天，等待判决期间可以自由出行。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲宇航员上太空的计划落空",
+   "s": "政府没能和欧洲航天局谈拢资金，Katherine Bennell-Pegg 这次去不成太空。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318"
+  },
+  {
+   "cat": "生活",
+   "t": "卫报评出 2026 年 25 本最佳澳洲图书",
+   "s": "书单包括小说、非虚构、短篇和诗歌，可以当圣诞礼物参考。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/books/ng-interactive/2026/dec/19/the-25-best-australian-books-of-2026"
+  },
+  {
+   "cat": "生活",
+   "t": "为什么有些人一到机场就变得没礼貌",
+   "s": "专家解释，机场这种特殊环境会影响人的行为。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/why-people-behave-badly-at-airports/106909324"
+  }
+ ]
+}
