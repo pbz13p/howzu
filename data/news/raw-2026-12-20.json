@@ -1,19 +1,83 @@
 {
-"fetched": "2026-12-19T20:30:22.329612+00:00",
+"fetched": "2026-12-19T21:59:07.936799+00:00",
 "log": [
 "ABC 新闻: 25",
-"ABC 新闻: 21",
+"ABC 新闻: 24",
 "SBS 新闻: 0",
 "SBS 中文: 失败 HTTPError",
 "卫报澳洲: 11",
 "The Conversation: 0",
-"澳联储 RBA: 失败 HTTPError",
+"澳联储 RBA: 0",
 "Domain 新闻: 失败 HTTPError",
 "realestate 新闻: 17",
 "维州州长新闻稿: 失败 HTTPError",
 "移民局新闻: 失败 HTTPError"
 ],
 "items": [
+{
+"src": "ABC 新闻",
+"title": "Man dead and woman critical after explosion in makeshift spray-paint booth",
+"link": "https://www.abc.net.au/news/2026-12-20/qld-fatal-house-fire-southport/107520978",
+"when": "2026-12-19T21:48:53+00:00",
+"desc": "Emergency services were called to a house fire in Southport on Saturday morning, believed to have been triggered by an explosion in a garage.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Residents preserve town's historic buildings by simply moving in",
+"link": "https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976",
+"when": "2026-12-19T21:30:39+00:00",
+"desc": "They chose to live in the building instead of turning it into a museum.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'End of an era' as suburban David Jones stores begin to empty",
+"link": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
+"when": "2026-12-19T21:13:55+00:00",
+"desc": "While South Australians are still reeling from the announcement that David Jones will close its flagship Rundle Mall store, Adelaide's other two suburban stores have begun clearing out.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
+"link": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
+"when": "2026-12-19T21:06:19+00:00",
+"desc": "The three-week closure of Brisbane's Story Bridge has been labelled \"short-sighted\" by a local business owner, while others have raised concerns about having to pay tolls.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Parenting, poverty, boredom behind kids roaming the streets at night",
+"link": "https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456",
+"when": "2026-12-19T21:04:49+00:00",
+"desc": "When night falls and baking summer temperatures drop to a bearable level in the Indigenous community of Amoonguna, south of Alice Springs, groups of children wander the streets.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Paramedic told to 'dump' patient at Launceston hospital",
+"link": "https://www.abc.net.au/news/2026-12-20/ambulance-response-times-tasmania-get-worse-paramedic-story/107507362",
+"when": "2026-12-19T20:59:35+00:00",
+"desc": "A paramedic has detailed the \"traumatic experience\" of being told to \"dump\" a patient in the Launceston General Hospital's emergency department and \"run\" without a full handover.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
+"link": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
+"when": "2026-12-19T20:54:14+00:00",
+"desc": "With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Diver leaves wine bottles to age offshore in DIY project",
+"link": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
+"when": "2026-12-19T20:42:04+00:00",
+"desc": "A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.",
+"cat": "澳洲"
+},
 {
 "src": "ABC 新闻",
 "title": "Prosecco recalled after it was wrongly labelled alcohol-free",
@@ -32,7 +96,7 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Antisemitic terror attack fears persist after royal commission findings",
+"title": "Antisemitism royal commission 'vindicates' fears over online hate",
 "link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
 "when": "2026-12-19T19:33:35+00:00",
 "desc": "As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.",
@@ -112,22 +176,6 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Couple raised millions in funding for their cosy solarpunk game",
-"link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
-"when": "2026-12-19T18:30:00+00:00",
-"desc": "New Australian game Loftia was built on naive ambitions and a vibrant social media community.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Staying true to 'what you need' key when spending Christmas alone, experts say",
-"link": "https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756",
-"when": "2026-12-19T18:30:00+00:00",
-"desc": "The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
 "title": "I'm back! Are you ready to play, HARD?",
 "link": "https://www.abc.net.au/news/2026-12-20/hard-quiz-tom-gleeson-weekly-trivia/107341652",
 "when": "2026-12-19T18:30:00+00:00",
@@ -136,10 +184,18 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
-"link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
-"when": "2026-12-19T18:00:00+00:00",
-"desc": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
+"title": "Husband and wife quit their jobs to build the game they wanted to play",
+"link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+"when": "2026-12-19T18:30:00+00:00",
+"desc": "New Australian game Loftia was built on naive ambitions and a vibrant social media community.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "What to do if you are spending Christmas alone",
+"link": "https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756",
+"when": "2026-12-19T18:30:00+00:00",
+"desc": "The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.",
 "cat": "澳洲"
 },
 {
@@ -152,10 +208,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "The developer built apartments, but the people have made a village",
-"link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+"title": "Lab-grown meat finds promise and problems with scaling in Asia",
+"link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
 "when": "2026-12-19T18:00:00+00:00",
-"desc": "While social isolation is on the rise, neighbours in this apartment complex have created a village.",
+"desc": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
 "cat": "澳洲"
 },
 {
@@ -168,10 +224,18 @@
 },
 {
 "src": "ABC 新闻",
+"title": "The developer built apartments, but the people have made a village",
+"link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "While social isolation is on the rise, neighbours in this apartment complex have created a village.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
 "title": "These neighbours admit their 'village' might be too much for some",
 "link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
 "when": "2026-12-19T18:00:00+00:00",
-"desc": "While social isolation is on the rise, neighbours in this apartment complex have created a village, allowing for a \"different way of experiencing the world.\"",
+"desc": "While social isolation is on the rise, neighbours in this apartment complex have created a village, allowing for a \"different way of experiencing the world\".",
 "cat": "地产"
 },
 {
@@ -304,58 +368,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end",
-"link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834",
-"when": "2026-12-19T08:50:09+00:00",
-"desc": "Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
 "title": "Head's annual Adelaide ton and Inglis's resilience rescue Australia",
 "link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868",
 "when": "2026-12-19T08:40:46+00:00",
 "desc": "Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Space sector disappointed by failure to launch Australian astronaut",
-"link": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
-"when": "2026-12-19T07:25:07+00:00",
-"desc": "The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.",
-"cat": "生活"
-},
-{
-"src": "ABC 新闻",
-"title": "Police extradite alleged Top End gun trafficker",
-"link": "https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978",
-"when": "2026-12-19T06:37:52+00:00",
-"desc": "The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Police issue Christmas road safety message after fatal crashes",
-"link": "https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970",
-"when": "2026-12-19T06:10:55+00:00",
-"desc": "Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "After 700 years, UK House of Lords faces the axe",
-"link": "https://www.abc.net.au/news/2026-12-19/pm-andy-burnham-axes-uk-house-of-lords/107520072",
-"when": "2026-12-19T04:37:52+00:00",
-"desc": "If British PM Andy Burnham has his way, the House of Lords, considered either a pillar of parliamentary democracy or a relic of a feudal past, will be replaced by an elected senate by the end of the d",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "End of an era as David Jones stores begin to close",
-"link": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
-"when": "2026-12-19T02:41:37+00:00",
-"desc": "David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.",
 "cat": "澳洲"
 },
 {
