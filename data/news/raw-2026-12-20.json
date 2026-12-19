@@ -1,0 +1,474 @@
+{
+"fetched": "2026-12-19T20:30:22.329612+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 21",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 11",
+"The Conversation: 0",
+"澳联储 RBA: 失败 HTTPError",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 17",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "Prosecco recalled after it was wrongly labelled alcohol-free",
+"link": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930",
+"when": "2026-12-19T20:16:17+00:00",
+"desc": "The bottles of Brown Brothers prosecco were labelled as not containing alcohol when they had an alcohol content of 11.5 per cent.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Murder victim gets graveside justice 163 years after cover-up",
+"link": "https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582",
+"when": "2026-12-19T19:35:24+00:00",
+"desc": "A \"terrible injustice\" in the 19th century is finally exposed in a cemetery in central Victoria.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Antisemitic terror attack fears persist after royal commission findings",
+"link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
+"when": "2026-12-19T19:33:35+00:00",
+"desc": "As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Houthis threaten Red Sea ports after Saudi strikes",
+"link": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
+"when": "2026-12-19T19:28:03+00:00",
+"desc": "Seven people are dead after Saudi-led strikes on Yemen's capital, as Houthi forces launch attacks on the Saudi power grid.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "William Tyrrell mystery reaches a defining moment after 12 years",
+"link": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
+"when": "2026-12-19T19:21:16+00:00",
+"desc": "After more than a decade, this week could finally provide some answers to one of the country's most baffling mysteries.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Liz Bullen works seven days a week to help others but food charities need support",
+"link": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396",
+"when": "2026-12-19T19:12:28+00:00",
+"desc": "Liz Bullen works tirelessly to support people in need with Ben's Place, as food charities face rising demand with fewer donations.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
+"link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+"when": "2026-12-19T19:00:45+00:00",
+"desc": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , f",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "‘Make sure the kids know I love them’: how Melissa’s final moments put deaths in custody in the spotlight",
+"link": "https://www.theguardian.com/australia-news/2026/dec/20/deaths-in-custody-in-the-spotlight-ntwnfb",
+"when": "2026-12-19T19:00:44+00:00",
+"desc": "Families of two Indigenous people who died by suicide are calling for better mental health supports, as deaths in prison reach record highs • Warning: this article contains references to Indigenous Au",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Romania blames Russia for Black Sea drone strikes on ships",
+"link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+"when": "2026-12-19T18:51:13+00:00",
+"desc": "Romania's president accuses Russia of launching drone attacks on three commercial ships in the Black Sea.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "As New York mourns a chef, an 'invisible' community rises up",
+"link": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782",
+"when": "2026-12-19T18:45:30+00:00",
+"desc": "Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Chef's New York killing ignites anger in a community long ignored",
+"link": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782",
+"when": "2026-12-19T18:45:30+00:00",
+"desc": "Jacky Liang has become a symbol of the violence many Asian Americans have endured in silence for generations, and a flashpoint for the anger of a community long ignored.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Matthew Dellavedova's 100-win season earns him a place among the greats",
+"link": "https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102",
+"when": "2026-12-19T18:43:00+00:00",
+"desc": "Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Couple raised millions in funding for their cosy solarpunk game",
+"link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+"when": "2026-12-19T18:30:00+00:00",
+"desc": "New Australian game Loftia was built on naive ambitions and a vibrant social media community.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Staying true to 'what you need' key when spending Christmas alone, experts say",
+"link": "https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756",
+"when": "2026-12-19T18:30:00+00:00",
+"desc": "The holiday period is often considered a time to spend with family and friends, but if you're spending the holidays solo, here's how you can make the most of it.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "I'm back! Are you ready to play, HARD?",
+"link": "https://www.abc.net.au/news/2026-12-20/hard-quiz-tom-gleeson-weekly-trivia/107341652",
+"when": "2026-12-19T18:30:00+00:00",
+"desc": "Did you miss me? Kidding, I don't care either way. Time to put your trivia knowledge to the test.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
+"link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "Companies in several countries, including Australia, are betting on lab-grown meat. But critics say there are challenges and investment has plummeted over the past few years.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australia spent over $500m on Naoero detention programs in 12 months",
+"link": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "New documents shed light on the costs associated with Australia's opaque offshore detention program with Naoero.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The developer built apartments, but the people have made a village",
+"link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "While social isolation is on the rise, neighbours in this apartment complex have created a village.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
+"link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and C",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "These neighbours admit their 'village' might be too much for some",
+"link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "While social isolation is on the rise, neighbours in this apartment complex have created a village, allowing for a \"different way of experiencing the world.\"",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Clifftop Portsea strip crowned Melbourne’s most expensive street",
+"link": "https://www.realestate.com.au/news/clifftop-portsea-strip-crowned-melbournes-most-expensive-street/",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "A clifftop strip has been revealed as the city most expensive address, fetching an eye-watering median price almost six times the rest of its suburb. The post Clifftop Portsea strip crowned Melbourne’",
+"cat": "墨尔本"
+},
+{
+"src": "realestate 新闻",
+"title": "Builder’s renovation revitalises Geelong West bungalow",
+"link": "https://www.realestate.com.au/news/builders-renovation-revitalises-geelong-west-bungalow/",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "A million-dollar family home has emerged from major renovation of a rundown residence once obscured by overgrown gardens. The post Builder’s renovation revitalises Geelong West bungalow appeared first",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Queensland’s richest and cheapest streets revealed",
+"link": "https://www.realestate.com.au/news/queenslands-richest-and-cheapest-streets-revealed/",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "New data maps the state’s cheapest and most expensive streets — and the eye-popping $11.79m gap between them. The post Queensland’s richest and cheapest streets revealed appeared first on realestate.c",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Ultimate Top End Christmas present: Viral riverfront property awaits new owners",
+"link": "https://www.realestate.com.au/news/ultimate-top-end-christmas-present-viral-riverfront-property-awaits-new-owners/",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "A rural property where you could snag a million-dollar barra from your backyard is still up for grabs after attracting 21,000 views online. The post Ultimate Top End Christmas present: Viral riverfron",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Sydney’s cheapest and most expensive streets revealed as Bellevue Hill claims top spot",
+"link": "https://www.realestate.com.au/news/sydneys-cheapest-and-most-expensive-streets-revealed-as-bellevue-hill-claims-top-spot/",
+"when": "2026-12-19T18:00:00+00:00",
+"desc": "Exclusive data reveals the top 10 most expensive streets in Sydney that are lined with luxe mansions worth unimaginable prices. The post Sydney’s cheapest and most expensive streets revealed as Bellev",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "Aussie upsizing costs: The suburbs where buyers pay most",
+"link": "https://www.realestate.com.au/news/aussie-upsizing-costs-the-suburbs-where-buyers-pay-most/",
+"when": "2026-12-19T17:00:00+00:00",
+"desc": "New data has revealed the Australian suburbs where the addition of one extra feature can send a home’s price through the roof. The post Aussie upsizing costs: The suburbs where buyers pay most appeare",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "Aussie builders reveal 2027 home trends, Olympic and Japanese influence",
+"link": "https://www.realestate.com.au/news/aussie-builders-reveal-2027-home-trends-olympic-and-japanese-influence/",
+"when": "2026-12-19T17:00:00+00:00",
+"desc": "Australia’s booming construction sector is expected to face its first decline in history in coming months and not everyone will survive. The post Aussie builders reveal 2027 home trends, Olympic and J",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Ukrainian authorities charge man over car bombing that killed four people",
+"link": "https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618",
+"when": "2026-12-19T15:31:49+00:00",
+"desc": "Ukrainian authorities have charged a 66-year-old man suspected of planting a car bomb that killed four people, including a decorated Ukrainian commander.",
+"cat": "生活"
+},
+{
+"src": "卫报澳洲",
+"title": "‘You’re getting your life back’: success stories from alcohol addiction scheme being trialled by NHS",
+"link": "https://www.theguardian.com/society/2026/dec/19/case-studies-australia-alcohol-addiction-scheme-trial-nhs",
+"when": "2026-12-19T15:00:40+00:00",
+"desc": "Two Australians tell how being monitored at home rather than in rehab helped them recover • NHS to trial ‘game-changing’ treatment for alcohol dependence The UK’s NHS is going to trial a new way of tr",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+"link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+"when": "2026-12-19T15:00:40+00:00",
+"desc": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinker",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+"link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+"when": "2026-12-19T14:00:38+00:00",
+"desc": "As Australia works to cut migration, young British travellers face personal and career turmoil amid delays on working holiday visas Hundreds of British working holidaymakers and young professionals ha",
+"cat": "移民"
+},
+{
+"src": "realestate 新闻",
+"title": "Adelaide’s most expensive and cheapest streets revealed",
+"link": "https://www.realestate.com.au/news/adelaides-most-expensive-and-cheapest-streets-revealed/",
+"when": "2026-12-19T13:30:00+00:00",
+"desc": "Adelaide’s cheapest street sells for less than $400,000 – while its most expensive fetches nearly $5m – and the locations will surprise you. The post Adelaide’s most expensive and cheapest streets rev",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Royals could visit Australia for Prince William's environmental prize",
+"link": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
+"when": "2026-12-19T13:01:16+00:00",
+"desc": "The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+"link": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+"when": "2026-12-19T12:00:38+00:00",
+"desc": "Governments around the world are advising citizens to put together an emergency kit. Here’s what you need to know Governments around the world have been advising their citizens to put together a kit t",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Cambridge chancellor denies misconduct allegations over kiss with student",
+"link": "https://www.abc.net.au/news/2026-12-19/cambridge-chancellor-contests-allegations/107520492",
+"when": "2026-12-19T11:55:17+00:00",
+"desc": "Cambridge chancellor Chris Smith has stepped back from some official duties following allegations of serious misconduct, which he denies.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "China cancels Dune screenings after Dalai Lama cited as costume inspiration",
+"link": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502",
+"when": "2026-12-19T11:37:12+00:00",
+"desc": "The sci-fi blockbuster's costume designer told a fashion magazine that a monk-like robe worn by actor Timothée Chalamet's character was inspired by the Dalai Lama.",
+"cat": "中澳"
+},
+{
+"src": "ABC 新闻",
+"title": "Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end",
+"link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834",
+"when": "2026-12-19T08:50:09+00:00",
+"desc": "Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Head's annual Adelaide ton and Inglis's resilience rescue Australia",
+"link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868",
+"when": "2026-12-19T08:40:46+00:00",
+"desc": "Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Space sector disappointed by failure to launch Australian astronaut",
+"link": "https://www.abc.net.au/news/2026-12-19/space-sector-disappointed-failure-to-launch-australian-astronaut/107481688",
+"when": "2026-12-19T07:25:07+00:00",
+"desc": "The federal government and European Space Agency were unable to agree on costs, with the proposal understood to carry a $100 million price tag.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Police extradite alleged Top End gun trafficker",
+"link": "https://www.abc.net.au/news/2026-12-19/police-extradite-43-year-old-man-perth-darwin-firearms-offences/107519978",
+"when": "2026-12-19T06:37:52+00:00",
+"desc": "The 43-year-old man arrived on a flight from Perth to Darwin on Saturday afternoon, where he was frogmarched off the plane.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Police issue Christmas road safety message after fatal crashes",
+"link": "https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970",
+"when": "2026-12-19T06:10:55+00:00",
+"desc": "Authorities are urging drivers to take care on the state's roads during the festive season after two fatalities on Friday.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "After 700 years, UK House of Lords faces the axe",
+"link": "https://www.abc.net.au/news/2026-12-19/pm-andy-burnham-axes-uk-house-of-lords/107520072",
+"when": "2026-12-19T04:37:52+00:00",
+"desc": "If British PM Andy Burnham has his way, the House of Lords, considered either a pillar of parliamentary democracy or a relic of a feudal past, will be replaced by an elected senate by the end of the d",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "End of an era as David Jones stores begin to close",
+"link": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
+"when": "2026-12-19T02:41:37+00:00",
+"desc": "David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Prestige property: Inside Tasmania’s $3m-plus club",
+"link": "https://www.realestate.com.au/news/prestige-property-inside-tasmanias-3mplus-club/",
+"when": "2026-12-18T18:03:00+00:00",
+"desc": "From a riverside retreat in Sandy Bay to a historic South Hobart estate, these are the homes that defined the top-tier property market. Top sales revealed. The post Prestige property: Inside Tasmania’",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Geelong region records $100m in prestige sales amid late buyer surge",
+"link": "https://www.realestate.com.au/news/geelong-region-records-100m-in-prestige-sales-amid-late-buyer-surge/",
+"when": "2026-12-18T18:00:00+00:00",
+"desc": "Close to $100m has been splashed on Geelong’s 20 most expensive homes of 2026, with record-breaking coastal and suburban sales defying the region’s sluggish market conditions. The post Geelong region ",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Landlords pocket $690m of NSW renters’ bonds",
+"link": "https://www.realestate.com.au/news/landlords-pocket-690m-of-nsw-renters-bonds/",
+"when": "2026-12-18T18:00:00+00:00",
+"desc": "A damning new report has exposed a staggering $690m bond money drain on NSW renters, with low-income suburbs suffering at nearly four times the rate of wealthy ones. The post Landlords pocket $690m of",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Plunging home values wipe out bank of mum and dad across 480 suburbs",
+"link": "https://www.realestate.com.au/news/plunging-home-values-wipe-out-bank-of-mum-and-dad-across-480-suburbs/",
+"when": "2026-12-18T18:00:00+00:00",
+"desc": "Falling home values have wiped out the typical parental gift of $33,278 in 480 Aussie suburbs, putting the bank of mum and dad at serious risk. The post Plunging home values wipe out bank of mum and d",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Queensland’s biggest home sales of 2026: Inside the deals defying the downturn",
+"link": "https://www.realestate.com.au/news/queenslands-biggest-home-sales-of-2026-inside-the-deals-defying-the-downturn/",
+"when": "2026-12-18T18:00:00+00:00",
+"desc": "Queensland’s richest property buyers have splashed record sums on beachfront mansions and luxury penthouses, even as the state’s once-booming market suffers a dramatic reversal of fortune. The post Qu",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Australia’s top 20 home sales of 2026",
+"link": "https://www.realestate.com.au/news/weve-had-some-major-unsettling-top-20-aussie-home-sales-of-2026/",
+"when": "2026-12-18T17:00:00+00:00",
+"desc": "There are still two homes priced above $100m on the shelf, as the end of 2026 nears. The post Australia’s top 20 home sales of 2026 appeared first on realestate.com.au .",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "Australian house prices fall across 69 per cent of suburbs after federal investor crackdown",
+"link": "https://www.realestate.com.au/news/australian-house-prices-fall-across-69-per-cent-of-suburbs-after-federal-investor-crackdown/",
+"when": "2026-12-18T17:00:00+00:00",
+"desc": "An Albanese government crackdown has delivered steep losses across Australia and we are all paying the price. The post Australian house prices fall across 69 per cent of suburbs after federal investor",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "Rural acreage dominates Darwin’s most viewed property listings of 2026",
+"link": "https://www.realestate.com.au/news/rural-acreage-dominates-darwins-most-viewed-property-listings-of-2026/",
+"when": "2026-12-18T17:00:00+00:00",
+"desc": "Darwin’s most popular properties have been ranked with exclusive data revealing the real estate listings that attracted the highest number of clicks in 2026. The post Rural acreage dominates Darwin’s ",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "New Victorian Labor leader warns federal government to heed lessons from state election wipe-out",
+"link": "https://www.theguardian.com/australia-news/2026/dec/19/gabrielle-williams-new-victorian-labor-leader-warns-federal-gov-after-state-election-wipe-out",
+"when": "2026-12-18T14:00:12+00:00",
+"desc": "Exclusive: Gabrielle Williams apologises for party’s historic loss but says voters’ ‘deep concerns related to areas of national policy’ contributed to result Victorian election results: map and seat c",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "Could One Nation help the Coalition return to power? – podcast",
+"link": "https://www.theguardian.com/australia-news/audio/2026/dec/19/could-one-nation-help-the-coalition-return-to-power-back-to-back-barries-podcast",
+"when": "2026-12-18T14:00:10+00:00",
+"desc": "Tony Barry and Barrie Cassidy end an eventful year with a monster Redbridge poll which indicates things are looking up for the Coalition. The Barries also discuss the released findings by the royal co",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Antisemitism is abhorrent and unacceptable in any society. But safety can only be built by all of us | Lydia Khalil",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/19/antisemitism-is-abhorrent-and-unacceptable-in-any-society-but-safety-can-only-be-built-by-all-of-us-ntwnfb",
+"when": "2026-12-18T14:00:10+00:00",
+"desc": "The Bondi royal commission’s report highlights that national security can function well and still be unable to detect a plot hatched around a dinner table The final report of the royal commission on a",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "The antisemitism royal commission has a moral clarity we badly need – except on one point | Tom McIlroy",
+"link": "https://www.theguardian.com/australia-news/2026/dec/19/the-antisemitism-royal-commission-has-a-moral-clarity-we-badly-need-except-on-one-point-ntwnfb",
+"when": "2026-12-18T14:00:09+00:00",
+"desc": "We still do not have a good understanding of how two Islamic extremists were able to commit such violence targeted at people celebrating the Jewish festival of Hanukah Get our breaking news email , fr",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "‘Bank of mum and dad’ at risk: Hardest-hit SA suburbs revealed",
+"link": "https://www.realestate.com.au/news/bank-of-mum-and-dad-at-risk-hardesthit-sa-suburbs-revealed/",
+"when": "2026-12-18T13:30:00+00:00",
+"desc": "New analysis has found falling property values are quietly eroding parents’ ability to help their children buy homes – with consequences for the broader market recovery. The post ‘Bank of mum and dad’",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "Labor's new leader in Victoria outlines vision to get ALP back in touch with its base – video",
+"link": "https://www.theguardian.com/global/video/2026/dec/18/labors-new-leader-in-victoria-outlines-vision-to-get-alp-back-in-touch-with-its-base-video",
+"when": "2026-12-18T12:00:09+00:00",
+"desc": "After one of the greatest electoral defeats in Labor's history, the new Victorian party leader Gabrielle Williams talks exclusively to Guardian Australia's state correspondent Benita Kolovos. Williams",
+"cat": "墨尔本"
+}
+]
+}
