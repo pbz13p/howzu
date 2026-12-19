@@ -13,9 +13,19 @@
   document.head.appendChild(Object.assign(document.createElement("style"), { textContent: css }));
   const fab = Object.assign(document.createElement("button"), { className: "hzf", type: "button", textContent: "💬 联系我们" });
   document.body.appendChild(fab);
-  // 页面底部已有固定按钮条（房源页的电话 / 预约看房）时，往上挪，避免挡住
-  const lift = () => { let h = 0; document.querySelectorAll("body *").forEach(e => { if (e === fab || e.closest(".hzp")) return; const s = getComputedStyle(e); if (s.position === "fixed" && s.display !== "none" && parseFloat(s.bottom) <= 1 && e.offsetHeight < 200 && e.offsetWidth > innerWidth * .6) h = Math.max(h, e.offsetHeight); }); fab.style.bottom = (18 + h) + "px"; };
-  setTimeout(lift, 800); addEventListener("resize", lift);
+  // 页面底部有固定按钮条（房源的电话 / 预约看房）时往上挪，避免挡住；按钮条没了再放回去。
+  // 列表里点开房源，详情和按钮条是后来才出现的，所以要一直盯着页面变化，不能只在打开网页时量一次。
+  const lift = () => {
+    let h = 0;
+    for (let e of document.elementsFromPoint(innerWidth / 3, innerHeight - 4)) {
+      if (e === fab || e.closest(".hzp")) continue;
+      for (; e && e !== document.body; e = e.parentElement) if (getComputedStyle(e).position === "fixed") { if (e.offsetHeight < 200 && e.offsetWidth > innerWidth * .6) h = Math.max(h, e.offsetHeight); break; }
+    }
+    const v = (18 + h) + "px"; if (fab.style.bottom !== v) fab.style.bottom = v;
+  };
+  let lt = 0; const soon = () => { if (!lt) lt = setTimeout(() => { lt = 0; lift(); }, 120); };
+  setTimeout(lift, 800); addEventListener("resize", soon);
+  new MutationObserver(soon).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "hidden", "style", "open"] });
   let panel;
   fab.onclick = () => {
     if (panel) { panel.remove(); panel = null; return; }

@@ -35,7 +35,7 @@ ok("信任信息：个人发布不冒充直管，给防骗提醒", tU.kind === "
 ok("信任信息：没有成交时不写 0 套", LP.trust({}, 0).note === "");
 const SP = o => Object.fromEntries(LP.specs(o));
 const s1 = SP(x);
-ok("房屋信息：固定 13 项、顺序固定", LP.specs(x).map(r => r[0]).join() === "类型,卧室,卫生间,车位,家具,可入住,租期,押金,宠物,包水电网,楼层,看房,设施");
+ok("房屋信息：固定 14 项、顺序固定", LP.specs(x).map(r => r[0]).join() === "类型,卧室,卫生间,车位,家具,可入住,租期,押金,宠物,包水电网,楼层,看房,空调,设施");
 ok("房屋信息：没数据写待确认，不编", s1["押金"] === "待确认" && s1["宠物"] === "待确认" && s1["家具"] === "待确认" && s1["包水电网"] === "待确认");
 ok("房屋信息：车位 0 写'无'，房型从标题认出公寓", s1["车位"] === "无" && s1["卧室"] === "2 间" && s1["类型"] === "公寓");
 const s2 = SP({ title: "Box Hill 48 层 一房", beds: 0, furnished: false, highlights: ["类型 联排别墅", "押金 4 周", "租期 12 个月", "包水费", "包网", "可养宠物", "看房 视频看房"], desc: "有电梯和健身房，no smoking" });
@@ -50,9 +50,12 @@ ok("亮点：楼层标签不当绿色亮点显示", LP.keyFacts({ highlights: ["
 ok("亮点：“不可养宠物”不当亮点显示（房屋信息表里有）", LP.keyFacts({ highlights: ["不可养宠物", "近电车"] }).rest.join() === "近电车");
 ok("房屋信息：写了 no pets 就是不可以", SP({ desc: "No pets please" })["宠物"] === "不可以");
 ok("关键信息栏：'类型'标签不再当亮点重复显示", !LP.keyFacts({ highlights: ["类型 公寓", "近火车站"] }).rest.includes("类型 公寓"));
+ok("空调：写了制冷才算有；只有暖气不算；写无空调就是没有；没写待确认", SP({ highlights: ["空调"] })["空调"] === "有" && SP({ desc: "split system in living" })["空调"] === "有" && SP({ desc: "central heating" })["空调"] === "待确认" && SP({ desc: "central heating" })["设施"] === "待确认" && SP({ desc: "客厅无空调" })["空调"] === "没有" && SP({ desc: "客厅无空调" })["设施"] === "待确认");
+{ const c = LP.compare([{ title: "甲", verified: "2026-11-20" }, { title: "乙", highlights: ["空调"] }]);
+  ok("对比：有的房源多“核实日期”一行也不报错、不错位", c.find(r => r.k === "核实日期").v.join() === "2026-11-20,待确认" && c.find(r => r.k === "空调").v.join() === "待确认,有"); }
 const CP = LP.compare([x, { suburb: "Carlton", beds: 1, rentWeekly: null, title: "公寓" }, x, x]);
 ok("对比：最多 3 套，第一行租金（面议照写）", CP[0].k === "周租" && CP[0].v.length === 3 && CP[0].v[1] === "面议" && CP[0].v[0] === "$650");
-ok("对比：区域 + 13 项房屋信息，不同的行标出来", CP.length === 15 && CP.find(r => r.k === "卧室").diff === true && CP.find(r => r.k === "类型").diff === false);
+ok("对比：区域 + 14 项房屋信息，不同的行标出来", CP.length === 16 && CP.find(r => r.k === "卧室").diff === true && CP.find(r => r.k === "类型").diff === false);
 ok("开放看房：时间标签不当亮点显示，看房栏写'定时开放'", (() => { const k = LP.keyFacts({ status: "live", highlights: ["看房 定好时间", "开放看房 2026-11-15 11:00", "近电车"] }); return k.cells[3][1] === "定时开放" && k.rest.length === 1 && k.rest[0] === "近电车"; })());
 console.log(fail ? `listing-page：${fail} 项失败` : "listing-page：全部通过");
 // 每篇文章：进了栏目页（文章或租房指南）、带官方来源和免责声明、有分享卡片

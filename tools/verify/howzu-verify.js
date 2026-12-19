@@ -162,6 +162,25 @@ J.book = async (t) => {
   await ctx.close();
 };
 
+// 列表点开房源：底部“预约看房”不能被右下角“联系我们”浮钮挡住；关掉详情后浮钮回到原位
+J.fab = async (t) => {
+  const id = await t.firstLive();
+  const { ctx, page, ev } = await t.phone();
+  const box = async l => l.boundingBox(), hit = (a, b) => a && b && a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
+  await page.goto(BASE + "/rentals.html", { waitUntil: "load" });
+  const fab = page.locator(".hzf"); await fab.waitFor({ timeout: 8000 }); await page.waitForTimeout(1200); // 等浮钮第一次定位完，才是真实用户的情况
+  const y0 = (await box(fab)).y;
+  await page.locator(`#list [data-open="${id}"]`).first().click(); t.clicks++;
+  const book = page.locator(".dt .acts [data-book]").last(); await book.waitFor({ timeout: 8000 }); await page.waitForTimeout(600);
+  await t.shot(page, "列表点开房源");
+  t.check(!hit(await box(fab), await box(book)), "“预约看房”没被“联系我们”挡住", JSON.stringify([await box(fab), await box(book)]));
+  for (const n of ["sms", "call"]) { const b = page.locator(`.dt .acts [data-act="${n}"]`).first(); if (await b.count()) t.check(!hit(await box(fab), await box(b)), `${n === "sms" ? "短信" : "电话"}按钮没被挡住`); }
+  await page.locator(".dt [data-close]").click(); await page.waitForTimeout(700);
+  t.check(Math.abs((await box(fab)).y - y0) < 2, "关掉详情后浮钮回到原位", `${y0} → ${(await box(fab)).y}`);
+  t.check(ev.errors.length === 0, "没有页面报错", ev.errors.join(" | "));
+  await ctx.close();
+};
+
 // 房东卡片：查租金页 → 选区和房型 → 看到中位数和数据日期 → 免费上架，发房源页已预填
 J.landlord = async (t) => {
   const { ctx, page, ev } = await t.phone();
@@ -311,6 +330,38 @@ J.english = async (t) => {
   await ctx.close();
 };
 
+// 有空调筛选：点一下，只列写明有空调的；没写的另起一段；点开详情有“空调”一栏，“待确认”能一键问清
+J.aircon = async (t) => {
+  const L = JSON.parse((await get(BASE + "/data/listings.json")).body).listings.filter(x => x.status === "live");
+  const { airText, TBC } = require("../../js/listing-page.js");
+  const air = x => airText([x.title, ...(x.highlights || []), x.desc].filter(Boolean).join(" "));
+  const { ctx, page, ev } = await t.phone();
+  await page.goto(BASE + "/rentals.html", { waitUntil: "load" });
+  await page.locator("#list .card").first().waitFor({ timeout: 10000 });
+  const chip = page.locator('#filters [data-k="ac"]');
+  await chip.click(); t.clicks++;
+  await t.shot(page, "筛选有空调");
+  const unk = L.filter(x => air(x) === TBC), none = L.filter(x => air(x) === "没有");
+  const list = await page.locator("#list").innerText(), hrefs = await page.locator("#list").innerHTML();
+  t.check(await chip.evaluate(b => b.classList.contains("on")), "“有空调”按钮点亮");
+  if (unk.length) t.check(/还没写明「有空调」/.test(list), `没写空调的 ${unk.length} 套另起一段，不混进“有空调”`, list.slice(0, 120));
+  t.check(none.every(x => !hrefs.includes(x.id)), "写明没有空调的不显示");
+  if (L.length) {
+    const x = unk[0] || L[0];
+    await page.goto(`${BASE}/rentals.html?id=${x.id}`, { waitUntil: "load" });
+    const row = page.locator(".dt .sp dl div").filter({ has: page.locator("dt", { hasText: /^空调$/ }) });
+    await row.waitFor({ timeout: 8000 });
+    const got = (await row.locator("dd").innerText()).trim();
+    t.check(got === air(x), `${x.id} 详情“空调”一栏 = ${air(x)}`, got);
+    if (got === TBC) t.check(/空调/.test(await page.locator("[data-tbc]").first().getAttribute("data-tbc")), "“一键问清”的短信里带空调");
+    await row.scrollIntoViewIfNeeded();
+    await t.shot(page, "详情-空调一栏");
+  }
+  t.check(await overflow(page) <= 0, "没有横向滚动");
+  t.check(ev.errors.length === 0, "没有页面报错", ev.errors.join(" | "));
+  await ctx.close();
+};
+
 // 人在国外约看房：自管房源必须免费（RTA s.51(2)），不能出现“报价”“代看房”收费单
 J.overseas = async (t) => {
   const id = await t.firstLive();
@@ -354,8 +405,8 @@ J.pages = async (t) => {
 };
 
 const NAMES = {
-  listings: "房源一致性（三处周租一样）", book: "预约看房", landlord: "房东卡片 → 免费上架",
-  owner: "房东托管留资", tenant: "租客留需求", callback: "联系我们 · 回电", post: "免费发房源", english: "英文界面", overseas: "人在国外 · 免费约看", pages: "页面体检（390/360 宽）",
+  listings: "房源一致性（三处周租一样）", book: "预约看房", fab: "列表点开 · 按钮没被挡", landlord: "房东卡片 → 免费上架",
+  owner: "房东托管留资", tenant: "租客留需求", callback: "联系我们 · 回电", post: "免费发房源", english: "英文界面", overseas: "人在国外 · 免费约看", aircon: "有空调筛选", pages: "页面体检（390/360 宽）",
 };
 
 // ---------- 运行 ----------

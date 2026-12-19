@@ -19,7 +19,7 @@
     ["Bentleigh", /bentleigh/i], ["Parkville", /parkville/i], ["Brunswick", /brunswick/i], ["Kew", /\bkew\b/i],
   ];
   const AMEN = [["泳池", /泳池|游泳池|pool/i], ["健身房", /健身房|gym/i], ["电梯", /电梯|lift|elevator/i], ["阳台", /阳台|balcony/i],
-    ["空调", /空调|冷暖|aircon|air\s*con|split\s*system/i], ["洗衣机", /洗衣机|washing\s*machine|washer/i], ["烘干机", /烘干|dryer/i],
+    ["空调", /空调|冷暖|冷气|制冷|air[- ]?con|split[- ]?system|reverse[- ]?cycle|(?:ducted|evaporative|refrigerated) cooling/i], ["洗衣机", /洗衣机|washing\s*machine|washer/i], ["烘干机", /烘干|dryer/i],
     ["洗碗机", /洗碗机|dishwasher/i], ["门禁/礼宾", /门禁|礼宾|concierge|保安/i]];
   const HI = [["近火车站", /火车站|train\s*station|近站/i], ["免费电车区", /免费电车|free\s*tram/i], ["近大学", /墨大|墨尔本大学|蒙纳士|莫纳什|monash|rmit|皇家理工|迪肯|deakin|大学/i],
     ["景观好", /景观|海景|城景|view/i], ["近华人超市", /华人超市|亚洲超市|中超|asian\s*grocer/i], ["安静", /安静|quiet/i]];
@@ -98,7 +98,8 @@
     else { if (/包水|水费全包|含水费/.test(t)) bills.push("包水费"); if (/包电|含电费/.test(t)) bills.push("包电费"); if (/包网|含网|网费全包|免费\s*wifi|wifi\s*included/i.test(t)) bills.push("包网"); }
     if (!bills.length && /不包|bills?\s*(?:not\s*included|excluded|另付|自理)|水电网自理|水电自理/i.test(t)) bills.push("不包水电网");
     if (bills.length) x.highlights.push(...bills); else x.missing.push("包不包水电网");
-    for (const [name, re] of AMEN) if (re.test(t)) x.highlights.push(name);
+    const noAir = /(?:无|没有?|不带|不含|未装|没装)\s*(?:安装)?\s*(?:空调|冷气)|\b(?:no|without) (?:an? )?air[- ]?con/i.test(t);
+    for (const [name, re] of AMEN) if (re.test(t) && !(name === "空调" && noAir)) x.highlights.push(name);
     for (const [name, re] of HI) if (re.test(t)) x.highlights.push(name);
     x.suburb = (SUBURBS.find(([, re]) => re.test(t)) || [])[0] || null; if (!x.suburb) x.missing.push("区域");
     x.address = address(t); if (!x.address) x.missing.push("地址");

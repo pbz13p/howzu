@@ -40,9 +40,10 @@ node tools/verify/howzu-verify.js list             # 列出流程名
 |---|---|
 | data/listings.json、rent/*.html、build-listing-pages.js | `listings` |
 | rentals.html、js/enquire.js | `book tenant listings` |
+| js/filter.js、房屋信息表 | `aircon` |
 | rents.html、js/landlord-card.js、js/owner-lead.js | `landlord owner` |
 | post.html、js/post-form.js、js/post-parse.js | `post` |
-| js/contact-fab.js | `callback` |
+| js/contact-fab.js | `callback fab` |
 | js/inspect-book.js、guide/study-abroad.html | `overseas` |
 | js/i18n*.js | `english` |
 | CSS、任何页面布局 | `pages` |

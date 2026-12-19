@@ -81,7 +81,11 @@
   // 统一的"房屋信息"表：每套房同样的字段、同样的顺序。没有数据就写"待确认"，不猜。
   // 来源优先级：结构化字段 → 发房源时选的标签（highlights）→ 标题/介绍里的明确说法
   const TBC = "待确认";
-  const AMEN = [["电梯", /电梯|lift|elevator/i], ["健身房", /健身房|gym/i], ["泳池", /泳池|pool/i], ["阳台", /阳台|balcony/i], ["洗衣机", /洗衣机|washing machine|washer/i], ["烘干机", /烘干机|dryer/i], ["空调", /空调|冷暖|air ?con|heating/i], ["洗碗机", /洗碗机|dishwasher/i], ["门禁/礼宾", /门禁|礼宾|concierge|intercom/i]];
+  // 空调：只认明确写了能制冷的；只写暖气（heating）不算；写了“无空调”就是没有；都没写 → 待确认，不猜
+  const AC = /空调|冷暖|冷气|制冷|air[- ]?con|split[- ]?system|reverse[- ]?cycle|(?:ducted|evaporative|refrigerated) cooling/i;
+  const NO_AC = /(?:无|没有?|不带|不含|未装|没装)\s*(?:安装)?\s*(?:空调|冷气)|空调\s*[:：]\s*(?:无|没有|不带)|\b(?:no|without) (?:an? )?air[- ]?con/i;
+  const airText = s => NO_AC.test(s) ? "没有" : AC.test(s) ? "有" : TBC;
+  const AMEN = [["电梯", /电梯|lift|elevator/i], ["健身房", /健身房|gym/i], ["泳池", /泳池|pool/i], ["阳台", /阳台|balcony/i], ["洗衣机", /洗衣机|washing machine|washer/i], ["烘干机", /烘干机|dryer/i], ["空调", AC], ["洗碗机", /洗碗机|dishwasher/i], ["门禁/礼宾", /门禁|礼宾|concierge|intercom/i]];
   function specs(x) {
     const hs = (x.highlights || []).map(String), all = [x.title, ...hs, x.desc].filter(Boolean).join(" ");
     const tag = p => { const h = hs.find(v => v.startsWith(p)); return h ? h.slice(p.length).trim() : ""; };
@@ -93,13 +97,13 @@
     const pets = x.pets === true ? "可以" : x.pets === false ? "不可以" : no(/不可养宠|不能养宠|禁止宠物|no pets/i) ? "不可以" : no(/可养宠|宠物友好|允许宠物|可带宠物|pets? (ok|allowed|friendly)/i) ? "可以" : TBC;
     const bills = ["水", "电", "网"].filter(k => hs.includes("包" + k + "费") || hs.includes("包" + k) || new RegExp("(^|[^不])包[水电网、和]*" + k).test(all));
     const floor = (all.match(/(\d{1,3})\s*(?:层|楼(?!下))/) || [])[1];
-    const amen = AMEN.filter(([, re]) => re.test(all)).map(([k]) => k);
+    const air = airText(all), amen = AMEN.filter(([k, re]) => k === "空调" ? air === "有" : re.test(all)).map(([k]) => k);
     const avail = isLet(x) ? "已租出" : x.available ? availText(x.available) : TBC;
     return [
       ["类型", type], ["卧室", num(x.beds, "间", "开间 Studio")], ["卫生间", num(x.baths, "个", TBC)], ["车位", num(x.cars, "个", "无")],
       ["家具", furn], ["可入住", avail], ["租期", tag("租期 ") || TBC], ["押金", bondWithAmt(x.bondWeeks ? x.bondWeeks + " 周" : tag("押金 "), x.rentWeekly) || TBC],
       ["宠物", pets], ["包水电网", Array.isArray(x.bills) ? (x.bills.length ? "包" + x.bills.join("、") + "费" : "不包，租客自付") : bills.length ? "包" + bills.join("、") + "费" : hs.includes("不包水电网") ? "不包，租客自付" : TBC], ["楼层", tag("楼层 ") || (floor ? `${floor} 层` : /高层|high[- ]?rise/i.test(all) ? "高层" : TBC)], ["看房", tag("看房 ") === "定好时间" ? "定时开放" : tag("看房 ") || "预约看房"],
-      ["设施", amen.length ? amen.join("、") : TBC],
+      ["空调", air], ["设施", amen.length ? amen.join("、") : TBC],
       ...(x.verified ? [["核实日期", x.verified]] : []),
     ];
   }
@@ -108,7 +112,9 @@
   function compare(list) {
     const L = (list || []).slice(0, 3), S = L.map(specs);
     const rows = [["周租", L.map(x => Number(x.rentWeekly) > 0 ? `$${x.rentWeekly}` : "面议")], ["区域", L.map(x => x.suburb || TBC)]];
-    if (S[0]) S[0].forEach(([k], i) => rows.push([k, S.map(r => r[i][1])]));
+    // 按字段名取值，不按第几行：有的房源多一行“核实日期”，按行号取会错位或报错
+    const keys = []; S.forEach(r => r.forEach(([k]) => { if (!keys.includes(k)) keys.push(k); }));
+    keys.forEach(k => rows.push([k, S.map(r => (r.find(c => c[0] === k) || [k, TBC])[1])]));
     return rows.map(([k, v]) => ({ k, v, diff: new Set(v).size > 1 }));
   }
   const rel = p => /^https?:/.test(p) ? p : "../" + String(p).replace(/^\//, "");
@@ -214,8 +220,8 @@ h1{font-size:19px;font-weight:600;margin:0 0 4px}.addr{color:#6b726f;font-size:1
 .bar a.g{background:#e8f3ee;color:#0f6b4f}.bar a.p{flex:1.6}
 @media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}.hero{aspect-ratio:16/9}}
 </style>
-<script src="/js/i18n-en.js?v=20261216" defer></script><script src="/js/i18n.js?v=20261117b" defer></script>
-<script src="/js/config.js?v=20261107" defer></script><script src="/js/alert-sub.js?v=20261122" defer></script><script src="/js/contact-fab.js?v=20261117" defer></script>
+<script src="/js/i18n-en.js?v=20261219" defer></script><script src="/js/i18n.js?v=20261117b" defer></script>
+<script src="/js/config.js?v=20261107" defer></script><script src="/js/alert-sub.js?v=20261122" defer></script><script src="/js/contact-fab.js?v=20261219" defer></script>
 </head>
 <body>
 <header class="top"><a class="logo" href="../rentals.html">好租 Howzu</a><a class="all" href="../rentals.html">全部房源 ›</a></header>
@@ -228,7 +234,7 @@ h1{font-size:19px;font-weight:600;margin:0 0 4px}.addr{color:#6b726f;font-size:1
 ${tags.length ? `<div class="facts">${tags.map(esc).join("<span></span>")}</div>` : ""}
 ${isLet(x) ? "" : `<div class="kf">${kf.cells.map(([k, v]) => `<div><small>${esc(k)}</small><b${v === "咨询" ? ' class="m"' : ""}>${esc(v)}</b></div>`).join("")}</div>`}
 ${chips.length ? `<div class="chips">${chips.map(c => `<span>${esc(c)}</span>`).join("")}</div>` : ""}
-${isLet(x) ? "" : `<div class="sp"><div class="sp-h">房屋信息</div><dl>${specs(x).map(([k, v]) => `<div${k === "设施" ? ' class="w"' : ""}><dt>${esc(k)}</dt><dd${v === TBC ? ' class="m"' : ""}>${esc(v)}</dd></div>`).join("")}</dl></div>`}
+${isLet(x) ? "" : `<div class="sp"><div class="sp-h">房屋信息</div><dl>${specs(x).map(([k, v]) => `<div${k === "设施" || k === "空调" ? ' class="w"' : ""}><dt>${esc(k)}</dt><dd${v === TBC ? ' class="m"' : ""}>${esc(v)}</dd></div>`).join("")}</dl></div>`}
 ${isLet(x) ? "" : (T => `<div class="tr"><div class="tr-h">✓ ${esc(T.title)}</div><div class="tr-g">${T.items.map(([b, s]) => `<div><b>${esc(b)}</b><small>${esc(s)}</small></div>`).join("")}</div>${T.note ? `<div class="tr-n">${esc(T.note)}</div>` : ""}${T.guide ? `<a class="tr-l" href="${esc(T.guide)}">押金怎么交、怎么退？看中文指南 ›</a>` : ""}</div>`)(trust(x, letCount))}${isLet(x) ? "" : `<a class="tr-l" href="/guide/study-abroad.html?house=${encodeURIComponent(x.id)}#book">${x.agency || x.user ? "✈️ 人在国外？预约代看房 ›" : "✈️ 人在国外？免费约看房 ›"}</a>`}${AREA_G[x.suburb] ? `<a class="tr-l" href="/guide/${AREA_G[x.suburb]}.html">住在 ${esc(x.suburb)}：免费电车区、到大学距离、对口学区 ›</a>` : ""}
 ${x.desc ? `<div class="desc"${x.descEn ? ` data-en="${esc(x.descEn)}"` : ""}>${esc(x.desc)}</div>` : ""}
 ${P.length > 1 ? `<div class="grid">${P.slice(1, 7).map((p, i) => `<a href="${esc(full)}" aria-label="查看第 ${i + 2} 张照片"><img src="${esc(rel(sized(p, "s")))}" width="480" height="360" alt="" loading="lazy"></a>`).join("")}</div>` : ""}
@@ -305,7 +311,7 @@ ${!isLet(x) && !tel && wx ? `<nav class="bar"><div><a href="${esc(full)}">微信
     if (S["设施"] !== TBC) CARD_AMEN.filter(a => S["设施"].split("、").includes(a)).slice(0, 2).forEach(a => out.push(a));
     return out;
   }
-  const api = { pageTitle, pageDesc, enLine, sized, availText, availNow, leadUrl, bondWithAmt, cardFacts, keyFacts, specs, compare, TBC, trust, render, related, sitemap, ogTitle, ogDesc, ogImage, pageUrl, hideUnit, safeId };
+  const api = { pageTitle, pageDesc, enLine, sized, availText, availNow, leadUrl, bondWithAmt, cardFacts, keyFacts, airText, specs, compare, TBC, trust, render, related, sitemap, ogTitle, ogDesc, ogImage, pageUrl, hideUnit, safeId };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.ListingPage = api;
 })(this);

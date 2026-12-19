@@ -27,6 +27,11 @@ ok(F.RENT[0][0] === "" && F.SORT[0][0] === "", "下拉第一项是'不限'/'推�
   ok(F.unknown(U, "furn") && !F.unknown(N, "furn") && !F.unknown({ desc: "不带家具" }, "furn") && !F.unknown(U, "gym"), "没写家具情况才算待确认；写了'不带'不算；泳池不算待确认");
   ok(F.maybe(U, { feat: ["furn"] }) && !F.maybe(N, { feat: ["furn"] }) && !F.maybe(Y, { feat: ["furn"] }), "待确认的另列；明确不带的、已符合的都不列");
   ok(!F.maybe(U, { feat: ["furn"], beds: "1" }) && !F.maybe(U, { feat: [] }) && !F.maybe(U, { feat: ["furn", "gym"] }), "其他条件不符、没勾设施、泳池没写的都不列"); }
+{ const LP = require("../js/listing-page.js"), T = ["空调", "冷暖空调", "Split system", "reverse-cycle", "central heating", "地暖", "无空调", "没有空调", "没装空调", "空调：无", "no aircon", "air conditioning", "两房公寓", "evaporative cooling"];
+  const got = T.map(d => { const x = { desc: d }; return F.FEAT.ac.test(x) ? "有" : F.unknown(x, "ac") ? "待确认" : "没有"; });
+  ok(got.join() === "有,有,有,有,待确认,待确认,没有,没有,没有,没有,没有,有,待确认,有", "有空调：明确写了制冷才算，暖气不算，没写待确认");
+  ok(got.every((g, i) => g === LP.airText(T[i])), "有空调：筛选和详情页“空调”一栏结论一致");
+  ok(F.maybe({ id: "u", desc: "两房" }, { feat: ["ac"] }) && !F.maybe({ id: "n", desc: "无空调" }, { feat: ["ac"] }), "筛有空调：没写的另列，写了没有的不列"); }
 { const L = [{ id: "a" }, { id: "b" }, { id: "c" }], m = { a: 40, b: null, c: 15 };
   ok(F.sort(L, "near", x => m[x.id]).map(x => x.id).join() === "c,a,b", "离我的学校最近：按通勤分钟排，算不出的排后面");
   ok(F.sort(L, "near").map(x => x.id).join() === "a,b,c", "没设学校时选“最近”保持原顺序"); }

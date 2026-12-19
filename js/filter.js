@@ -3,8 +3,12 @@
 (function (root) {
   const txt = x => [x.title, ...(x.highlights || []), x.desc].filter(Boolean).join(" ");
   const has = (x, yes, no) => { const t = txt(x); return yes.test(t) && !(no && no.test(t)); };
+  // 空调：只认明确写了能制冷的；只写暖气（heating）不算。和 js/listing-page.js 的 airText 用同一套规则（test-filter.js 会核对两边一致）
+  const AC = /空调|冷暖|冷气|制冷|air[- ]?con|split[- ]?system|reverse[- ]?cycle|(?:ducted|evaporative|refrigerated) cooling/i;
+  const NO_AC = /(?:无|没有?|不带|不含|未装|没装)\s*(?:安装)?\s*(?:空调|冷气)|空调\s*[:：]\s*(?:无|没有|不带)|\b(?:no|without) (?:an? )?air[- ]?con/i;
   const FEAT = {
     furn: { label: "带家具", test: x => x.furnished === true || x.furnished === "带家具" || x.furnished === "部分家具" || (x.furnished == null && has(x, /带家具|家具齐全|拎包入住|fully furnished|\bfurnished/i, /不带家具|无家具|unfurnished/i)) },
+    ac: { label: "有空调", test: x => has(x, AC, NO_AC) },
     car: { label: "有车位", test: x => x.cars > 0 || (x.cars == null && has(x, /车位|car ?park|parking/i, /无车位|没有车位|不含车位|no parking/i)) },
     pet: { label: "可养宠物", test: x => x.pets === true || x.pets === "可以" || (x.pets == null && has(x, /可养宠|宠物友好|允许宠物|可带宠物|pets? (ok|allowed|friendly)/i, /不可养宠|不能养宠|禁止宠物|no pets/i)) },
     gym: { label: "泳池/健身房", test: x => has(x, /泳池|健身房|pool|gym/i) }
@@ -12,6 +16,7 @@
   // 没写明（既没说有、也没说没有）→ 待确认；泳池/健身房没写就当没有
   const UNK = {
     furn: x => x.furnished == null && !/带家具|家具|furnished/i.test(txt(x)),
+    ac: x => !AC.test(txt(x)) && !NO_AC.test(txt(x)),
     car: x => x.cars == null && !/车位|car ?park|parking/i.test(txt(x)),
     pet: x => x.pets == null && !/宠物|pets?\b/i.test(txt(x))
   };

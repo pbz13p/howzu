@@ -56,7 +56,7 @@ ok("开放看房：最多 3 个", F.withSlots([], ["2026-11-15T09:00", "2026-11-
   ok("楼层：点选存成一个结构化标签，改选会替换", h.join() === "楼层 20 层以上,近火车站" && F.splitTags(h).real.join() === "近火车站"); }
 ok("设施：旧草稿里的“有电梯/泳池/健身房”自动转成新设施选项", F.oldAmen({ highlights: ["有电梯", "泳池/健身房", "近大学"] }).join() === "电梯,泳池,健身房" && F.oldAmen({ amen: ["空调"] }).join() === "空调" && F.oldAmen(null).length === 0);
 { const AC = require("../js/admin-check.js"), LPx = require("../js/listing-page.js");
-  const row = { id: "a1", title: "Carlton 两房", contact_name: "王先生", beds: 2, baths: 1, cars: 0, furnished: "带家具", available: "马上入住", status: "pending", highlights: ["租期 12 个月", "押金 4 周", "不可养宠物", "楼层 4–9 层", "包网", "电梯"], description: "" };
+  const row = { id: "a1", title: "Carlton 两房", contact_name: "王先生", beds: 2, baths: 1, cars: 0, furnished: "带家具", available: "马上入住", status: "pending", highlights: ["租期 12 个月", "押金 4 周", "不可养宠物", "楼层 4–9 层", "包网", "电梯", "空调"], description: "" };
   const m = AC.missingSpecs(row, LPx);
   ok("后台：房屋信息待确认项用详情页同一套规则算", m.join() === "类型" && AC.missingSpecs({ ...row, highlights: [] }, LPx).includes("租期"));
   const t = AC.askOwner(row, ["家具", "租期"]);
