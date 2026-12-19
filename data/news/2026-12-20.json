@@ -1,0 +1,285 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "维州多地垃圾工人周一罢工，圣诞前收垃圾受影响",
+   "s": "数百名 Cleanaway 工人预计周一早上停工，维州不少地方的垃圾桶可能没人按时来收。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/cleanaway-rubbish-strike-to-hit-bin-collections/107372064"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州州长回应新议员被指控一事，指控人也公开发声",
+   "s": "Bayswater 自由党新议员 David Kitchen 被指多年前诱骗青少年，警方正在调查，他目前休假。他否认指控，州长为自己的处理方式辩护。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/david-kitchen-liberal-mp-vic-allegations-premier-response/107519704"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Western Highway 车祸起火，两人死亡",
+   "s": "周六早上，维州西部 Stawell 附近的 Deep Lead 发生撞车，两人丧生。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Bendigo 一名妇产科医生被停职调查",
+   "s": "这位在当地行医多年的医生被暂停执业，监管机构正在调查。维州中部一家医院请有顾虑的病人主动联系。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/bendigo-obstetrician-suspended-amid-investigation/107506592"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "163 年前被掩盖的谋杀案，死者终于在墓前得到正名",
+   "s": "这起 19 世纪的案子当年被掩盖，如今真相在维州中部一座墓园里公开。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Vue de monde 创始人谈离开墨尔本后的日子",
+   "s": "名厨 Shannon Bennett 搬到 Byron Bay 重新开始，他谈到外界批评、“精英”标签和 10 元一杯的咖啡。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "夫妻修复 Mirboo North 老啤酒厂，想办成社区聚会点",
+   "s": "Andy 和 Kelly McCarthy 正在翻修这家维州乡镇酒厂，希望保住当地的游客景点和就业。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-18/grand-ridge-brewery-mirboo-north-restoration-community-hub/107474250"
+  },
+  {
+   "cat": "地产",
+   "t": "墨尔本最贵的街在 Portsea 海边悬崖上",
+   "s": "新榜单显示，这条街的房价中位数接近所在区其他地方的六倍。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/clifftop-portsea-strip-crowned-melbournes-most-expensive-street/"
+  },
+  {
+   "cat": "地产",
+   "t": "多一间房要多花多少钱？这些区加价最多",
+   "s": "新数据比较了澳洲各区，有些地方只是多一项配置，房价就会高出一大截。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/aussie-upsizing-costs-the-suburbs-where-buyers-pay-most/"
+  },
+  {
+   "cat": "地产",
+   "t": "建筑商谈 2027 年住宅趋势，行业可能迎来下滑",
+   "s": "报道说，澳洲建筑业未来几个月预计走下坡，部分公司可能撑不下去。文中也提到奥运和日式风格对住宅设计的影响。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/aussie-builders-reveal-2027-home-trends-olympic-and-japanese-influence/"
+  },
+  {
+   "cat": "地产",
+   "t": "公寓楼里的邻居，处成了一个“村子”",
+   "s": "越来越多人感到孤独，这栋公寓的住户却走得很近。他们也承认，这种相处方式不一定适合每个人。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778"
+  },
+  {
+   "cat": "地产",
+   "t": "达尔文 2026 年最多人看的房源，多是乡间大地块",
+   "s": "独家数据按点击量排出今年达尔文最受关注的挂牌房源。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/rural-acreage-dominates-darwins-most-viewed-property-listings-of-2026/"
+  },
+  {
+   "cat": "地产",
+   "t": "北领地河边乡间房产走红，仍在等买家",
+   "s": "这处房产网上浏览量达 2.1 万次，卖点是在自家后院就有机会钓到“百万元尖吻鲈”。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/ultimate-top-end-christmas-present-viral-riverfront-property-awaits-new-owners/"
+  },
+  {
+   "cat": "地产",
+   "t": "Geelong West 旧屋大翻新，变成百万元住宅",
+   "s": "一套曾被荒草遮住的破旧平房，经建筑商大规模改造后成了家庭住宅。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/builders-renovation-revitalises-geelong-west-bungalow/"
+  },
+  {
+   "cat": "地产",
+   "t": "悉尼最贵和最便宜的街道出炉，Bellevue Hill 居首",
+   "s": "独家数据列出悉尼房价最高的 10 条街，也列出了最便宜的街道。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/sydneys-cheapest-and-most-expensive-streets-revealed-as-bellevue-hill-claims-top-spot/"
+  },
+  {
+   "cat": "地产",
+   "t": "昆州最贵和最便宜的街，相差 1179 万元",
+   "s": "新数据列出昆州房价两头的街道，差距非常大。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/queenslands-richest-and-cheapest-streets-revealed/"
+  },
+  {
+   "cat": "地产",
+   "t": "阿德莱德最便宜的街不到 40 万元，最贵的近 500 万",
+   "s": "榜单显示两头差距超过十倍，有些街道的位置可能出人意料。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/adelaides-most-expensive-and-cheapest-streets-revealed/"
+  },
+  {
+   "cat": "地产",
+   "t": "房价下跌，南澳父母资助子女买房的能力减弱",
+   "s": "新分析指出，父母房产缩水后能帮孩子的钱变少，也可能拖慢房市恢复。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/bank-of-mum-and-dad-at-risk-hardesthit-sa-suburbs-revealed/"
+  },
+  {
+   "cat": "地产",
+   "t": "塔州 300 万元以上豪宅成交盘点",
+   "s": "从 Sandy Bay 的河边住宅到 South Hobart 的老庄园，看看塔州高端市场卖了什么。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/prestige-property-inside-tasmanias-3mplus-club/"
+  },
+  {
+   "cat": "移民",
+   "t": "打工度假签证审理变慢，数百名英国年轻人受影响",
+   "s": "有人在澳洲已经找好工作，却迟迟等不到签证，职业和生活计划都被打乱。澳洲政府目前正在压低移民人数。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration"
+  },
+  {
+   "cat": "移民",
+   "t": "澳洲一年花 5 亿多元在瑙鲁（Naoero）安置被拘留者",
+   "s": "新公开的文件披露了离岸拘留项目 12 个月的开支，这个项目一直被批不够透明。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892"
+  },
+  {
+   "cat": "移民",
+   "t": "澳洲人口增速降到 1.41%，除疫情外为 15 年最低",
+   "s": "海外净移民连续第三年下降。SBS 这期播客请 AMP 经济学家谈对就业、经济和利率的影响。",
+   "src": "SBS",
+   "link": "https://www.sbs.com.au/news/podcast-episode/australias-population-growth-hits-a-15-year-low-outside-the-pandemic/52u4ra374"
+  },
+  {
+   "cat": "移民",
+   "t": "打工度假续签要先拿到邀请，明年 3 月 1 日起实行",
+   "s": "想申请第二或第三个打工度假签证，要先经过筛选拿到邀请。第二年签证要求的指定工作从 88 天加到 120 天。",
+   "src": "Il Globo",
+   "link": "https://ilglobo.com/en/news/the-federal-governments-immigration-crackdown-reshapes-the-rules-for-new-arrivals-a-future-hanging-on-a-visa-156602"
+  },
+  {
+   "cat": "中澳",
+   "t": "《沙丘》新片在中国取消放映",
+   "s": "此前，影片服装设计师对时尚杂志说，男主角的一件僧袍式服装，灵感来自达赖喇嘛。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/china-cancels-dune-screenings-dalai-lama-inspired-costume/107520502"
+  },
+  {
+   "cat": "中澳",
+   "t": "澳中一周简报：两国海关合作打击烟草走私",
+   "s": "悉尼科技大学澳中关系研究院梳理 12 月 10 日至 17 日的动态，包括澳洲边防与中国内地、香港海关的联合行动。",
+   "src": "悉尼科技大学",
+   "link": "https://www.uts.edu.au/news/2026/12/australia-china-weekly-brief-december-2026-issues"
+  },
+  {
+   "cat": "生活",
+   "t": "Brown Brothers 召回起泡酒：标着无酒精，其实有 11.5 度",
+   "s": "部分 Prosecco 贴错了标签。家里买了这款“无酒精”酒的，喝之前先查一下。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930"
+  },
+  {
+   "cat": "生活",
+   "t": "Kmart 通知顾客：个人资料被外泄",
+   "s": "问题出在第三方服务商 Yotpo，Kmart 确认有顾客资料被人访问。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640"
+  },
+  {
+   "cat": "生活",
+   "t": "David Jones 多家门店开始关门",
+   "s": "圣诞前，Garden City 和 Woden 等店陆续结业，不少顾客赶去抢购剩余商品。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932"
+  },
+  {
+   "cat": "生活",
+   "t": "网络攻击能让超市断货，澳洲要不要重新考虑应急准备",
+   "s": "有专家认为，英国、新西兰等国的全国宣传做法值得参考。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"
+  },
+  {
+   "cat": "生活",
+   "t": "家庭应急包该放什么",
+   "s": "多国政府建议民众备好应急包，应对网络攻击和自然灾害。这篇说明怎么准备。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters"
+  },
+  {
+   "cat": "生活",
+   "t": "Woolworths 遭网络攻击，运不进店的生鲜送给慈善机构",
+   "s": "这些食品本来会浪费掉，现在转给了食品救济机构，对方表示感谢。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758"
+  },
+  {
+   "cat": "生活",
+   "t": "求助的人变多、捐赠变少，食品慈善机构需要支持",
+   "s": "Liz Bullen 一周七天都在 Ben’s Place 帮助有困难的人，同类机构普遍吃紧。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396"
+  },
+  {
+   "cat": "生活",
+   "t": "一个人过圣诞怎么过",
+   "s": "专家建议，先想清楚自己真正需要什么，再安排假期。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756"
+  },
+  {
+   "cat": "生活",
+   "t": "William Tyrrell 失踪案 12 年后，本周可能有结论",
+   "s": "这是澳洲最受关注的悬案之一，死因调查结果预计本周公布。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968"
+  },
+  {
+   "cat": "生活",
+   "t": "反犹主义皇家委员会报告公布后，犹太社区仍担心安全",
+   "s": "政府和各机构正在落实报告建议，一位知名犹太裔人士说，安全仍是社区最担心的事之一。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820"
+  },
+  {
+   "cat": "生活",
+   "t": "厨师 Jacky Liang 在纽约遇害，亚裔社区发声",
+   "s": "他的死引发愤怒，许多亚裔美国人说，针对他们的暴力长期被忽视。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782"
+  },
+  {
+   "cat": "生活",
+   "t": "塔州古松记录两千年夏季气温，近年升温前所未有",
+   "s": "科学家用 Huon 松和 King Billy 松的年轮，重建了当地两千年的夏季气温。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise"
+  },
+  {
+   "cat": "生活",
+   "t": "实验室培育的鸭肉可能上餐桌，有没有人吃还不好说",
+   "s": "澳洲等国的公司看好培育肉，但批评者指出仍有难题，近几年投资也大幅减少。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304"
+  },
+  {
+   "cat": "生活",
+   "t": "威廉王子明年可能访澳",
+   "s": "他创办的环保奖 Earthshot Prize 明年在悉尼颁奖，一些澳洲名人帮忙宣布了这个消息。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576"
+  },
+  {
+   "cat": "生活",
+   "t": "悉尼地铁隧道网迎来 100 周年",
+   "s": "当年靠马车和人力修成，开通时很低调，如今是市民每天都在用的交通线。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686"
+  }
+ ]
+}
