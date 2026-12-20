@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-20T20:30:29.552013+00:00",
+"fetched": "2026-12-20T22:14:57.294118+00:00",
 "log": [
 "ABC 新闻: 25",
 "ABC 新闻: 25",
@@ -14,6 +14,102 @@
 "移民局新闻: 失败 HTTPError"
 ],
 "items": [
+{
+"src": "ABC 新闻",
+"title": "Remote drug seizures spike as police crack down on suppliers",
+"link": "https://www.abc.net.au/news/2026-12-21/illicit-drug-seizures-spike-broome-wa-north/107506976",
+"when": "2026-12-20T22:03:33+00:00",
+"desc": "After seizing methylamphetamine and cocaine worth almost half a million dollars from a Broome property, police are putting those supplying the illicit drugs under increasing scrutiny.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Flights cancelled as QantasLink pilots strike ahead of Christmas",
+"link": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+"when": "2026-12-20T21:59:51+00:00",
+"desc": "More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Live: Rally against promised axing of Treaty as Victorian parliament returns",
+"link": "https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738",
+"when": "2026-12-20T21:51:55+00:00",
+"desc": "Thousands of Victorians are expected to rally in protest of the Wilson government's decision to repeal Australia's first Treaty.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Geelong's south is epicentre of disability housing oversupply",
+"link": "https://www.abc.net.au/news/2026-12-21/armstrong-creek-epicentre-of-disability-housing-oversupply/107510322",
+"when": "2026-12-20T21:31:52+00:00",
+"desc": "Specialist disability accommodation built by private investors is sitting vacant across the country, with supply outweighing demand in many greenfield areas. None more so than a growth corridor on the",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Man critically injured in axe attack north of Sunshine Coast",
+"link": "https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618",
+"when": "2026-12-20T21:13:04+00:00",
+"desc": "A 38-year-old man was flown to a Brisbane hospital with life-threatening injuries to his head, shoulder and arm.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Government takes $500 from man's bank account to pay someone else's fine",
+"link": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
+"when": "2026-12-20T21:11:22+00:00",
+"desc": "The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Skier gives up maiden podium after 'vile, hurtful and devastating' comments",
+"link": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722",
+"when": "2026-12-20T21:10:26+00:00",
+"desc": "French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made re",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Prince William retrieves Christmas tree in festive family photos",
+"link": "https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520",
+"when": "2026-12-20T21:01:20+00:00",
+"desc": "The Prince can be seen dragging a Christmas tree down an autumnal forest path alongside his wife, Princess Catherine, and their three children.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Upgraded Monaro Street reopens in Queanbeyan after delays",
+"link": "https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212",
+"when": "2026-12-20T21:00:46+00:00",
+"desc": "Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "9yo helps teenager open up about poking croc in the eye to survive attack",
+"link": "https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948",
+"when": "2026-12-20T20:41:20+00:00",
+"desc": "A nine-year-old Darwin girl has been recognised with a humanitarian award for helping a crocodile attack survivor, aged 13, open up about the trauma of his ordeal.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The NT EPA worried about carcinogens. Then it gave Santos extra polluting days",
+"link": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
+"when": "2026-12-20T20:34:05+00:00",
+"desc": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimatel",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "New poison bait being explored to cull native birds ravaging crops",
+"link": "https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618",
+"when": "2026-12-20T20:33:23+00:00",
+"desc": "Growing flocks of pest birds are costing SA's farmers and the economy millions of dollars a year, so authorities want access to a bait to target their numbers.",
+"cat": "澳洲"
+},
 {
 "src": "ABC 新闻",
 "title": "Australian athletics great Pam Kilborn-Ryan dies aged 87",
@@ -59,7 +155,7 @@
 "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
 "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
 "when": "2026-12-20T19:53:55+00:00",
-"desc": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne Tuesday Get our breaking news email , free app or daily news podcast Large parts of Australia ",
+"desc": "NSW, Victoria, WA, SA and Tasmania set to swelter this week, with a weather forecast of 41C for Melbourne on Tuesday Get our breaking news email , free app or daily news podcast Large parts of Austral",
 "cat": "墨尔本"
 },
 {
@@ -72,7 +168,7 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Research centre linked to Kathleen Folbigg exoneration in evidence bungle",
+"title": "Research centre linked to Kathleen Folbigg exoneration caught in evidence bungle",
 "link": "https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150",
 "when": "2026-12-20T19:32:45+00:00",
 "desc": "The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.",
@@ -184,7 +280,7 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Coroner to deliver findings after mammoth William Tyrrell inquest",
+"title": "Coroner to deliver findings after marathon William Tyrrell inquest",
 "link": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
 "when": "2026-12-20T19:01:42+00:00",
 "desc": "William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.",
@@ -200,26 +296,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability",
+"title": "Fake invoices, sexual harassment, drug deals on 'Uber' app for disability",
 "link": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
 "when": "2026-12-20T18:43:38+00:00",
 "desc": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability support",
-"link": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
-"when": "2026-12-20T18:43:38+00:00",
-"desc": "Mable is an app used to help people find support workers, but there are concerns about its financial rules and safety supports ahead of a possible stock market listing.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Qld's Christmas Day forecast is for rain with chance of cyclone",
-"link": "https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400",
-"when": "2026-12-20T18:40:52+00:00",
-"desc": "A tropical low could develop into a cyclone this week, as Queensland prepares for a wet Christmas.",
 "cat": "澳洲"
 },
 {
@@ -228,30 +308,6 @@
 "link": "https://www.theguardian.com/thefilter-us/2026/nov/11/best-international-gifts",
 "when": "2026-12-20T18:32:20+00:00",
 "desc": "From Guyanese rum to soft Australian bedsheets, you don’t have to buy a plane ticket to enjoy Guardian staff’s international favorites – perfect for holidays The 145 best holiday gifts Our editors and",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "How to reach 100 points of recovery this festive season",
-"link": "https://www.abc.net.au/news/2026-12-21/how-to-optimise-your-summer-break/107362818",
-"when": "2026-12-20T18:30:00+00:00",
-"desc": "If you're feeling burnt out as an end-of-year break approaches, optimising the time off can help you return to work refreshed.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "The best video games released in 2026",
-"link": "https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086",
-"when": "2026-12-20T18:30:00+00:00",
-"desc": "From indie hits to absolute genre-defining blockbusters, our group of video game experts share their favourite titles for 2026.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Grab your Santa hat, it's time for the history quiz",
-"link": "https://www.abc.net.au/news/2026-12-21/this-week-in-history-quiz-december-21/107514524",
-"when": "2026-12-20T18:30:00+00:00",
-"desc": "We'll test you on Carols By Candlelight, the first-ever electric tree lights, and a few non-Christmas facts too.",
 "cat": "澳洲"
 },
 {
@@ -272,7 +328,7 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Britain's PM wants to axe a resplendently bonkers institution. What could go wrong?",
+"title": "The many enjoyable comedic elements of Burnham's plan to axe House of Lords",
 "link": "https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-senate/107521228",
 "when": "2026-12-20T18:00:00+00:00",
 "desc": "There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place … a senate.",
@@ -284,14 +340,6 @@
 "link": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976",
 "when": "2026-12-20T18:00:00+00:00",
 "desc": "As the realities of climate change sink in for some Australians through higher home insurance premiums, experts say Westpac NZ's announcement is a sign of other ways climate risk is impacting the prop",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "The many enjoyable comedic elements of Burnham's plan to axe House of Lords",
-"link": "https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-senate/107521228",
-"when": "2026-12-20T18:00:00+00:00",
-"desc": "There are many enjoyable comedic elements to Burnham's plan to abolish the House of Lords and install in its place ... a senate.",
 "cat": "澳洲"
 },
 {
@@ -399,14 +447,6 @@
 "cat": "澳洲"
 },
 {
-"src": "ABC 新闻",
-"title": "Perry bats her way to greatest Australian run-scorer with unbeaten century",
-"link": "https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130",
-"when": "2026-12-20T14:03:01+00:00",
-"desc": "Ellyse Perry has batted her way into the record books twice in Australia's ODI win over Sri Lanka.",
-"cat": "澳洲"
-},
-{
 "src": "卫报澳洲",
 "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
 "link": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
@@ -431,52 +471,12 @@
 "cat": "墨尔本"
 },
 {
-"src": "ABC 新闻",
-"title": "Gunfire kills two, wounds several at largest Hezbollah rally in Beirut",
-"link": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090",
-"when": "2026-12-20T12:52:08+00:00",
-"desc": "The largest anti-government rally in Lebanon's capital has ended in bloodshed after unidentified gunfire killed two and wounded several others.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Defence bill fails to pass US Senate, despite last-minute Republican push",
-"link": "https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076",
-"when": "2026-12-20T12:24:17+00:00",
-"desc": "An estimated $US1 trillion ($1.55 trillion) defence bill, which authorises the procurement of an array of military hardware, has failed to pass the US Senate.",
-"cat": "澳洲"
-},
-{
 "src": "The Conversation",
 "title": "A thank you to our readers",
 "link": "https://theconversation.com/a-thank-you-to-our-readers-299367",
 "when": "2026-12-20T12:00:13+00:00",
 "desc": "2026 has been a great year at The Conversation.",
 "cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Hundreds arrested as France cracks down on cost-of-living protests",
-"link": "https://www.abc.net.au/news/2026-12-20/france-police-arrests-cost-of-living-anti-government-protests/107522040",
-"when": "2026-12-20T10:43:35+00:00",
-"desc": "French police arrest hundreds of protesters and use tear gas to contain crowds demonstrating against the high cost of living.",
-"cat": "生活"
-},
-{
-"src": "ABC 新闻",
-"title": "Quick hits: Unknown faces in the field as Aussies drop like flies",
-"link": "https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162",
-"when": "2026-12-20T08:32:00+00:00",
-"desc": "Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "No confirmation of which services hit by Home Affairs cyber attack",
-"link": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-"when": "2026-12-20T04:59:12+00:00",
-"desc": "The department says alternative arrangements have been put in place to allow people to continue accessing affected services.",
-"cat": "移民"
 },
 {
 "src": "ABC 新闻",
