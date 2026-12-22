@@ -1,0 +1,490 @@
+{
+"fetched": "2026-12-22T20:30:28.536656+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 25",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 9",
+"The Conversation: 16",
+"澳联储 RBA: 0",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 失败 HTTPError",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "Historic 112-room governors' residence set for royal refurbishment",
+"link": "https://www.abc.net.au/news/2026-12-23/king-refurbishment-governors-retreat-hillview-estate/107507272",
+"when": "2026-12-22T20:01:05+00:00",
+"desc": "Once the summer home for 16 NSW governors, Hillview Estate at Sutton Forest is set for a royal makeover courtesy of The King's Foundation Australia.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+"link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+"when": "2026-12-22T19:59:35+00:00",
+"desc": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected Get our breaking news email , free app or daily news podcast Cooler conditions are",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Threat downgraded for fires near Ballarat",
+"link": "https://www.abc.net.au/news/2026-12-23/victoria-bushfire-dereel-emergency/107530092",
+"when": "2026-12-22T19:49:08+00:00",
+"desc": "People were urged to evacuate an area south of Ballarat yesterday, but the fires have been downgraded to Watch and Act level as rain arrives.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Sam Kerr returns 'home' with new Chelsea deal six months after leaving",
+"link": "https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436",
+"when": "2026-12-22T19:43:05+00:00",
+"desc": "Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming \"home\".",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Mother donates kidney to stranger to help secure one for her son",
+"link": "https://www.abc.net.au/news/2026-12-23/kidney-exchange-program-live-donations-from-strangers/107517896",
+"when": "2026-12-22T19:37:13+00:00",
+"desc": "In a mass kidney swap on the same day earlier this year, four live donors gave kidneys to four strangers, including a three-year-old boy, who had spent about a third of his life on dialysis.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Pensioners say they 'don't stand a chance' to get ahead of mortgage",
+"link": "https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170",
+"when": "2026-12-22T19:31:26+00:00",
+"desc": "A pensioner couple who bought a home through the SA government's HomeStart program are calling for changes to the scheme, which they say has locked them into paying above-market interest rates.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Fastest BBL century hit as Renegades beat Sixers in high-scoring SCG clash",
+"link": "https://www.abc.net.au/news/2026-12-23/jake-fraser-mcgurk-hits-fastest-bbl-century/107530418",
+"when": "2026-12-22T19:29:22+00:00",
+"desc": "Jake Fraser-McGurk has blasted his way into the BBL record books by scoring the fastest century in the competition's history as the Melbourne Renegades claimed a 25-run win over the Sydney Sixers.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Independent grocers welcome Christmas rush amid Woolworths cyber attack",
+"link": "https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100",
+"when": "2026-12-22T19:23:59+00:00",
+"desc": "With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Decline in youth crime in NSW prompts rebuke of media coverage, politicians",
+"link": "https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386",
+"when": "2026-12-22T19:23:42+00:00",
+"desc": "A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "South Korea emerges as key link in Australia's illicit tobacco chain",
+"link": "https://www.abc.net.au/news/2026-12-23/south-korea-used-as-illegal-tobacco-transit-point-into-australia/107524414",
+"when": "2026-12-22T19:20:50+00:00",
+"desc": "Tobacco smugglers are increasingly using South Korea has a stopover point for the illegal trade of tobacco into Australia.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "One dead another missing in drowning incident in Victoria",
+"link": "https://www.abc.net.au/news/2026-12-23/victoria-gunnamatta-beach-drowning/107530370",
+"when": "2026-12-22T18:57:19+00:00",
+"desc": "Police will continue searching for a second person who remains missing at Gunnamatta Beach after the body of one person was found last night.",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
+"link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
+"when": "2026-12-22T18:52:53+00:00",
+"desc": "As New Zealand gets hotter, cities will need more urban biodiversity to reduce heat exposure and protect people’s health.",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "NZ report card 2026: how the country fared in 30 key global and domestic rankings",
+"link": "https://theconversation.com/nz-report-card-2026-how-the-country-fared-in-30-key-global-and-domestic-rankings-297045",
+"when": "2026-12-22T18:47:01+00:00",
+"desc": "New Zealand compares well on global measures of freedom, happiness and transparency. But in important areas it is slipping or already near the bottom of the class.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Sam Neill and Taika Waititi cut their teeth in theatre. Without volunteer archivists, we’d never know",
+"link": "https://theconversation.com/sam-neill-and-taika-waititi-cut-their-teeth-in-theatre-without-volunteer-archivists-wed-never-know-298346",
+"when": "2026-12-22T18:45:18+00:00",
+"desc": "The work of theatre archivists is vital to our cultural heritage – but it’s mostly unpaid, unrecognised and unsupported.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "NDIS agency spends record $70m on external lawyers to fight participants",
+"link": "https://www.abc.net.au/news/2026-12-23/ndis-external-legal-fees-hit-record-high/107517808",
+"when": "2026-12-22T18:42:28+00:00",
+"desc": "The agency running the NDIS paid legal firms more than $70 million last financial year to fight participants in the appeals tribunal.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Antisemitism envoy backs review into ABC, SBS after royal commission",
+"link": "https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504",
+"when": "2026-12-22T18:37:20+00:00",
+"desc": "The Special Envoy to Combat Antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as \"important and authoritative\".",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Guide to the classics: James Joyce’s The Dead summons all the anxiety-inducing possibilities of the holiday season",
+"link": "https://theconversation.com/guide-to-the-classics-james-joyces-the-dead-summons-all-the-anxiety-inducing-possibilities-of-the-holiday-season-296147",
+"when": "2026-12-22T18:32:41+00:00",
+"desc": "Joyce wrote The Dead while living in Rome. But any nostalgic yearnings he might have felt are countered by what he called ‘a style of scrupulous meanness’.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Censorship, funding woes and AI: why artists are right to be depressed at the end of 2026",
+"link": "https://theconversation.com/censorship-funding-woes-and-ai-why-artists-are-right-to-be-depressed-at-the-end-of-2026-297391",
+"when": "2026-12-22T18:32:28+00:00",
+"desc": "Surveying the Australian arts landscape at the end of 2026 paints a depressing picture.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "While the world watches Ukraine and Iran, these three border conflicts could erupt in 2027",
+"link": "https://theconversation.com/while-the-world-watches-ukraine-and-iran-these-three-border-conflicts-could-erupt-in-2027-298469",
+"when": "2026-12-22T18:32:10+00:00",
+"desc": "As the norms of international law lose their grip, direct military violence between states may become more common.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "AI is already part of your health care, often without you knowing",
+"link": "https://theconversation.com/ai-is-already-part-of-your-health-care-often-without-you-knowing-292600",
+"when": "2026-12-22T18:31:50+00:00",
+"desc": "When it comes to our health, AI can do more than explain strange symptoms. It’s already embedded in our health systems.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "All aboard for this week's travel quiz",
+"link": "https://www.abc.net.au/news/2026-12-23/travel-quiz-december-23/107501978",
+"when": "2026-12-22T18:30:00+00:00",
+"desc": "Which country has the largest population of wild tigers? And what do the flags of Uruguay, Greece and Nicaragua have in common?",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Taxi Santa spreads joy in tough times despite sweltering heat",
+"link": "https://www.abc.net.au/news/2026-12-23/taxi-driver-santa-mount-gambier-christmas/107495690",
+"when": "2026-12-22T18:30:00+00:00",
+"desc": "A grandfather is wearing full-body festive outfits for entire 12-hour taxi driving shifts to make people's day \"a little bit better\".",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Chanel Contos on starting a national movement about consent",
+"link": "https://www.abc.net.au/news/2026-12-23/chanel-contos-creating-campaign-that-changed-consent-education/107480732",
+"when": "2026-12-22T18:30:00+00:00",
+"desc": "The idea behind Chanel Contos's national movement came about a year before she launched it on social media. It took moving overseas to have the courage to see it through.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "NDIS provider slammed over failure to pay workers properly",
+"link": "https://www.abc.net.au/news/2026-12-23/tas-elite-disability-pay-issue-fair-work/107529270",
+"when": "2026-12-22T18:14:28+00:00",
+"desc": "Workers at a disability care provider in Tasmania faced late payments and payments in instalments before being told they would be paid again on Christmas Day, prompting a Fair Work commissioner to sla",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australians risk disease and death due to cooling costs in extreme heat",
+"link": "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Let's stop the hyperbole about falling property prices",
+"link": "https://www.abc.net.au/news/2026-12-23/falling-property-prices-hyperbole-housing-correction/107523518",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "Property prices are declining from record highs. Why is that a disaster?",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "As rogue AI agents plan a wedding, world leaders plan for further disruption",
+"link": "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Children are quitting sport earlier as families feel cost pinch",
+"link": "https://www.abc.net.au/news/2026-12-23/australian-quitting-sports-earlier-as-cost-of-living-pinches/107513102",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "Australian children are dropping out of community sport before they even reach their teenage years, with experts and community leaders citing cost of living, the ripple impacts of COVID and technology",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "How a scammer turned undercover informant",
+"link": "https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "\"Daniel Walker\" convinced Australians to invest in a scam, then became a witness in an Australian court case.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Every federal MP to receive duress alarm and home security",
+"link": "https://www.abc.net.au/news/2026-12-23/security-overhaul-for-mps-after-helen-haines-attack/107529042",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "Every federal MP and senator will be equipped with a personal duress alarm under a suite of new measures to address threats against politicians.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'Kill the customers': How a scammer turned undercover informant",
+"link": "https://www.abc.net.au/news/2026-12-23/scam-kill-the-customers-australia-philippines/107457366",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "\"Daniel Walker\" convinced Australians to invest in a scam, then became a witness in an Australian court case.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "As rogue AI agents plan a wedding, world leaders plan for more disruption",
+"link": "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736",
+"when": "2026-12-22T18:00:00+00:00",
+"desc": "As 2026 draws to a close, the world's attention is focused on the acceleration of AI and the risks it poses. Given the pace of development in recent weeks, it seems anything is possible in 2027.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Man found guilty of threatening former prince Andrew Mountbatten-Windsor",
+"link": "https://www.abc.net.au/news/2026-12-23/andrew-mountbatten-windsor-attacker-convicted/107530308",
+"when": "2026-12-22T17:03:17+00:00",
+"desc": "Alex Jenkinson said he had driven nearly two hours to the former prince's Marsh Farm home with his Doberman dog to \"ascertain something\".",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Fears for jailed Hong Kong tycoon Jimmy Lai after reported hospitalisation",
+"link": "https://www.abc.net.au/news/2026-12-23/jimmy-lai-reportedly-hospitalised/107530304",
+"when": "2026-12-22T16:17:01+00:00",
+"desc": "Rights groups have expressed \"grave concern\" over Lai's \"rapidly worsening\" condition and \"serious fears for his life\".",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Maradona's doctor and medical team jailed over footballing great's death",
+"link": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
+"when": "2026-12-22T15:48:26+00:00",
+"desc": "Six members of Maradona's medical team are found guilty of charges stemming from the footballing great's death in 2020 while recovering from surgery.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+"link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+"when": "2026-12-22T15:19:34+00:00",
+"desc": "Operation under way to relocate more than 170 hikers and staff from fire-threatened park, while Launceston sresidents told to take shelter Get our breaking news email , free app or daily news podcast ",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Sixth man jailed over sexual abuse of British woman Joanne Young",
+"link": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402",
+"when": "2026-12-22T14:05:47+00:00",
+"desc": "A sixth man has been jailed over the sexual abuse of a British woman who was repeatedly drugged and advertised for sex online by her then husband.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Where the longest queues are for EV chargers and how to avoid them on your Australian summer road trip",
+"link": "https://www.theguardian.com/environment/2026/dec/23/where-the-longest-queues-are-for-ev-chargers-and-how-to-avoid-them-on-your-australian-summer-road-trip",
+"when": "2026-12-22T14:00:08+00:00",
+"desc": "The boom in EV vehicle sales has not been matched by investment in roadside chargers, and this summer will test Australia’s network Get our breaking news email , free app or daily news podcast Austral",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "The Populist: Money nation | Episode 3 – podcast",
+"link": "https://www.theguardian.com/australia-news/audio/2026/dec/23/the-populist-money-nation-episode-3-full-story-podcast",
+"when": "2026-12-22T14:00:08+00:00",
+"desc": "One Nation receives millions in public funding, but former members have accused the party of leaving candidates out of pocket, ‘funny money deals’ and letting donations get ‘lost in the system’. When ",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "It may be the end of days at David Jones – but my new life with an $80 mannequin starts now",
+"link": "https://www.theguardian.com/business/2026/dec/23/david-jones-closing-down-sale-parramatta-djs-store",
+"when": "2026-12-22T14:00:05+00:00",
+"desc": "I go to the closing down sale at Parramatta with $100 to spend and leave with swimming trunks for my dad, ceramic plates for myself and a very pale new friend Get our breaking news email , free app or",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Serbia blast death toll climbs to 20, as Russia continues to deny involvement",
+"link": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198",
+"when": "2026-12-22T13:32:24+00:00",
+"desc": "US intelligence believes Russia was involved in the explosions that caused extensive damage near the capital Belgrade.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
+"link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+"when": "2026-12-22T13:01:04+00:00",
+"desc": "Australian politicians face ‘monumentally increased’ abuse and death threats since independent MP for Indi lost both her legs Get our daily political email , free app or daily news podcast Every polit",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Structures lost as bushfire bears down on Launceston",
+"link": "https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172",
+"when": "2026-12-22T12:31:40+00:00",
+"desc": "Some residents living less than 5 kilometres from Launceston's CBD were told a bushfire threat was imminent and it was too late to leave overnight.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Greenwich not giving up after tribunal quashes Latham vilification decision",
+"link": "https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000",
+"when": "2026-12-22T12:24:55+00:00",
+"desc": "The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Search for missing light plane west of Brisbane to resume",
+"link": "https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056",
+"when": "2026-12-22T05:57:08+00:00",
+"desc": "A search and rescue operation for a small private plane that failed to reach its destination in the Darling Downs, west of Brisbane, will continue this morning.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Americans can freeze credit files indefinitely to ward off hackers. Why can’t Australians?",
+"link": "https://theconversation.com/americans-can-freeze-credit-files-indefinitely-to-ward-off-hackers-why-cant-australians-299190",
+"when": "2026-12-22T05:28:52+00:00",
+"desc": "There’s been a 70% surge in reported cyber incidents in the past six months, new official figures show.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Storms blow across SA as firefighters work on Riverland blazes",
+"link": "https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038",
+"when": "2026-12-22T05:04:43+00:00",
+"desc": "A cool change has brought reprieve to South Australia on Tuesday evening, with fires still burning in the Riverland after a day where much of the state was at extreme fire danger risk.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "One Nation tells members of $16m war chest ahead of next federal election",
+"link": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+"when": "2026-12-22T04:54:35+00:00",
+"desc": "Exclusive: Unaudited accounts shared with members at federal party’s AGM suggest revenues grew from $4m to $21.9m Get our breaking news email , free app or daily news podcast One Nation has claimed to",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Why Israel's new PM is heading to the White House",
+"link": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
+"when": "2026-12-22T03:56:37+00:00",
+"desc": "Gadi Eisenkot will hold his first face-to-face meeting with US President Donald Trump. What can we expect, and could this be the beginning of a new US-Israeli relationship?",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "As a woman in politics I faced impossible standards and misogyny – but I want my daughter to know it was worth it | Georgie Purcell",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/22/georgie-purcell-women-in-politics-misogyny-online-abuse-ntwnfb",
+"when": "2026-12-21T22:00:46+00:00",
+"desc": "After four years in the Victorian parliament I know there are people who found themselves represented in the work I did In many ways, politics prepared me for the functioning of motherhood. I was alre",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "Kiwis in space: is it time New Zealand had its own astronauts?",
+"link": "https://theconversation.com/kiwis-in-space-is-it-time-new-zealand-had-its-own-astronauts-297388",
+"when": "2026-12-21T19:12:04+00:00",
+"desc": "Sending a New Zealander into space would be a significant milestone for the nation. But any mission would have to deliver lasting scientific and economic benefits.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "The little known story of how germ warfare against rabbits in Australia backfired in Europe",
+"link": "https://theconversation.com/the-little-known-story-of-how-germ-warfare-against-rabbits-in-australia-backfired-in-europe-295980",
+"when": "2026-12-21T19:11:53+00:00",
+"desc": "Myxomatosis decimated Austalia’s wild rabbits. But it led to many unintended consequences for nature and for people.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Six apps for the school holidays that encourage family bonding",
+"link": "https://theconversation.com/six-apps-for-the-school-holidays-that-encourage-family-bonding-297153",
+"when": "2026-12-21T19:11:41+00:00",
+"desc": "When choosing apps for kids, pick those that inspire creativity, imagination and discussions.",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "Australia has had a strong year in Pacific diplomacy, but there are more tests ahead",
+"link": "https://theconversation.com/australia-has-had-a-strong-year-in-pacific-diplomacy-but-there-are-more-tests-ahead-298249",
+"when": "2026-12-21T19:11:29+00:00",
+"desc": "Australians should never call the Pacific our ‘backyard’. But it is our neighbourhood, and its future is inseparable from our own.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Do white clothes actually keep us cooler in summer? Not always",
+"link": "https://theconversation.com/do-white-clothes-actually-keep-us-cooler-in-summer-not-always-280804",
+"when": "2026-12-21T19:10:42+00:00",
+"desc": "The fibre, weave, thickness, fit and ability of the fabric to deal with sweat can be just as important as the colour of your clothes.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Disasters are happening more frequently. Here’s what you can do to plan ahead",
+"link": "https://theconversation.com/disasters-are-happening-more-frequently-heres-what-you-can-do-to-plan-ahead-296921",
+"when": "2026-12-21T19:10:18+00:00",
+"desc": "Disasters can throw lives upside down. Being prepared ahead of time can reduce the stresses and risks.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "How to get financial support to escape family or domestic violence",
+"link": "https://theconversation.com/how-to-get-financial-support-to-escape-family-or-domestic-violence-298130",
+"when": "2026-12-21T19:10:02+00:00",
+"desc": "Here are five practical tips suggested by others with real-life experience – including how to access an emergency payment of up to A$5,000.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "How are diseases like measles making a comeback?",
+"link": "https://theconversation.com/how-are-diseases-like-measles-making-a-comeback-296693",
+"when": "2026-12-21T19:09:11+00:00",
+"desc": "When diseases fade from everyday life, people can underestimate the threat they pose. But the challenge of declining vaccine coverage runs deeper.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "With more NDIS cuts looming, Australians living with disabilities question the human toll of cost savings",
+"link": "https://www.theguardian.com/australia-news/2026/dec/22/with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-human-toll-of-cost-savings",
+"when": "2026-12-21T14:00:37+00:00",
+"desc": "Bec Warby has fought multiple systemic autoimmune diseases and muscle seizures. Now she’s fighting for her NDIS funding Get our daily political email , free app or daily news podcast Bec Warby describ",
+"cat": "澳洲"
+}
+]
+}
