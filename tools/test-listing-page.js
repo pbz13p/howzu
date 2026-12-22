@@ -129,4 +129,11 @@ ok("房屋信息：押金附大约金额", LP.bondWithAmt("4 周", 650) === "4 �
   ok("描述带英文一句", /name="description" content="[^"]*2 Bed Apartment for Rent in Melbourne CBD, \$650\/week\./.test(h));
   ok("首图用中图并标高优先级；小图给列表", h.includes('src="../photos/m/a.jpg"') && h.includes('fetchpriority="high"') && LP.sized("photos/b.png", "s") === "photos/s/b.jpg" && LP.sized("https://x/y.jpg", "s") === "https://x/y.jpg");
   ok("sitemap 收在售页", LP.sitemap([x], [], ["https://howzu.com.au/sale/a.html"]).includes("/sale/a.html")); }
+{ const fs = require("fs"), path = require("path"), root = path.join(__dirname, "..");
+  ok("房源页写明“广告价就是租金，不接受加价抢房”并链到维州规定", h.includes('class="fixp"') && h.includes('/guide/apply.html#bidding'));
+  ok("已租出、没写周租的不显示“广告价就是租金”", !LP.render({ ...x, status: "let" }, {}).includes('class="fixp"') && !LP.render({ ...x, rentWeekly: null }, {}).includes('class="fixp"'));
+  const r = fs.readFileSync(path.join(root, "rentals.html"), "utf8");
+  ok("租房详情也有“广告价就是租金”一行", r.includes('<p class="fixp">') && r.includes('/guide/apply.html#bidding'));
+  ok("指南有 #bidding 锚点", fs.readFileSync(path.join(root, "guide/apply.html"), "utf8").includes('id="bidding"'));
+  ok("英文界面翻了“广告价就是租金”", fs.readFileSync(path.join(root, "js/i18n-en.js"), "utf8").includes('"✅ 广告价就是租金，不接受加价抢房"')); }
 process.exit(fail ? 1 : 0);
