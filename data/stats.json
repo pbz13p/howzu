@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 516,
+ "views30": 502,
  "enquiries30": 0,
  "conversionPct": 0,
- "mobilePct": 85,
+ "mobilePct": 84,
  "viewChannels": [
   [
    "直接",
-   430
+   427
   ],
   [
    "站内跳转",
@@ -19,23 +19,23 @@
    20
   ]
  ],
- "entries30": 490,
+ "entries30": 476,
  "entryChannels": [
   [
    "直接",
-   430
+   427
   ],
   [
    "Google",
    20
   ],
   [
-   "Facebook",
-   19
-  ],
-  [
    "微信",
    17
+  ],
+  [
+   "Facebook",
+   8
   ],
   [
    "其它搜索",
@@ -49,7 +49,7 @@
   "买房咨询": 0,
   "回电请求": 0,
   "代看房": 0,
-  "找房订阅": 1
+  "找房订阅": 0
  },
  "liveListings": 4,
  "liveOwn": 4,
