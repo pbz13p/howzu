@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "山火中消防员保住一户民宅，另有三户被烧毁",
+   "s": "巴拉瑞特以南 Dereel 山火中，CFA 消防员保住了一名居民的房子，但至少三栋房屋被毁。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州政党年度捐款公布，Airbnb、Sportsbet 曾捐给工党",
+   "s": "新公布的年度申报显示，亿万富翁、工会和企业向维州主要政党捐款。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-23/billionaires-unions-business-donate-victoria-political-parties/107530984"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州自由党政府部分治安法案在上院受阻",
+   "s": "绿党、One Nation 和工党把警察驱离权等法案的上院辩论推迟到明年 2 月。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Narre Warren 车祸致孕妇死亡，被控少年否认飙车",
+   "s": "一名 19 岁男子被控危险驾驶致死，在墨尔本地方法院出庭，否认当时在街头飙车。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-23/teen-charged-fatal-narre-warren-crash-denies-street-racing/107531694"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "涉 100 万元加密货币赎金绑架案，两名男子被起诉",
+   "s": "警方称一名 16 岁少女被转移关押多处，后自行脱身并拨打 000 报警。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-23/victoria-teen-kidnapping-cryprocurrency-ransom-cardinia/107531436"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "墨尔本少年 William Calleja 夺欧洲卡丁车冠军",
+   "s": "墨尔本少年车手 Calleja 在瑞典赢得 FIA 欧洲卡丁车锦标赛，被看好有前途。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/teenage-kart-racer-australian-william-calleja-in-europe/107455500"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "南吉普斯兰连月小震，当地男孩终于感受到地震",
+   "s": "Korumburra 一带几个月来频繁出现震动，一名男孩这次终于亲身感受到地震。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "节礼日板球测试赛前，Renshaw 腿伤成疑",
+   "s": "Matt Renshaw 腿筋酸痛，跑步测试表现吃力，能否出战 MCG 节礼日测试赛未定。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-23/cricket-matt-renshaw-in-doubt-boxing-day-test-running-struggles/107532902"
+  },
+  {
+   "cat": "地产",
+   "t": "租客个人信息可能成黑客“金矿”",
+   "s": "申请租房要交大量个人资料，在数据泄露频发的当下风险不小。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630"
+  },
+  {
+   "cat": "地产",
+   "t": "探访南墨尔本新出租楼的私人看房",
+   "s": "文章介绍南墨尔本一处新建出租住宅如何用一对一看房取代传统集体看房。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/what-happens-on-a-private-tour-of-south-melbournes-newest-rental-homes/"
+  },
+  {
+   "cat": "地产",
+   "t": "墨尔本 2026 年最受关注区：半乡村大地块区居首",
+   "s": "realestate 浏览数据显示，一个不太知名的大地块区成了今年墨尔本最受追捧的地址。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/semirural-acreage-suburbs-top-melbournes-2026-most-viewed-list/"
+  },
+  {
+   "cat": "地产",
+   "t": "房价下跌为何要到 2027 年中才惠及买家",
+   "s": "文章认为，房价虽在下跌，但有现实障碍让多数人暂时难以趁低入市。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/why-home-price-falls-wont-benefit-aussies-until-mid2027/"
+  },
+  {
+   "cat": "地产",
+   "t": "税务新政下，投资者夫妇搁置 900 万元房产组合",
+   "s": "一对七年攒下 900 万元房产的投资者表示，新税务变化让他们决定调整计划。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/no-longer-worth-the-risk-investor-couple-shelve-9m-empire-over-tax-changes/"
+  },
+  {
+   "cat": "地产",
+   "t": "50 万元以下的潜力区：2027 年回报预测",
+   "s": "一份名单列出 50 个被看好的区，便宜单元房占多数。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/revealed-the-sub500k-property-hotspots-tipped-to-deliver-big-returns-in-2027/"
+  },
+  {
+   "cat": "地产",
+   "t": "“Help to Buy”低首付计划：谁受益最多",
+   "s": "数千人用小额首付参加政府共有产权计划，房价下跌后出现新的风险提醒。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/help-to-buy-biggest-winners-of-30k-deposit-scheme-revealed/"
+  },
+  {
+   "cat": "地产",
+   "t": "预测 2027 年房价上涨的区名单",
+   "s": "新数据列出预计明年升值较快的全澳各区。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/full-list-aus-suburbs-set-to-spike-in-value-in-2027/"
+  },
+  {
+   "cat": "地产",
+   "t": "阿德莱德部分区房价半年跌近三成",
+   "s": "阿德莱德一些区的房产价值六个月内最多下跌约 30%。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/adelaide-property-values-slump-suburb-hit-by-extreme-drop-revealed/"
+  },
+  {
+   "cat": "地产",
+   "t": "2026 年澳洲买家最想要的房屋配置",
+   "s": "文章盘点今年买家愿望清单上排名靠前的房屋特点。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/what-do-aussies-want-most-in-a-home-the-features-topping-buyers-wish-lists-in-2026/"
+  },
+  {
+   "cat": "地产",
+   "t": "吉朗 Belmont 新房挂牌 220 万元起，或破区内纪录",
+   "s": "吉朗一家建筑商的新建住宅上市，价格可能刷新 Belmont 独立屋纪录。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/geelong-builder-lew-group-eyes-record-with-22m-belmont-home/"
+  },
+  {
+   "cat": "地产",
+   "t": "悉尼一处长者社会住房圣诞前入住",
+   "s": "新州 850 万元的长者社会住房项目落成，20 名轮候住户迁入。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096"
+  },
+  {
+   "cat": "移民",
+   "t": "12 月签证变化汇总：境内申请费、485 家属、过渡签证",
+   "s": "汇总近期新规：境内申请部分签证每人加收 1500 元，485 家属随行收紧，过渡签证有效性新规等。",
+   "src": "Bravo Migration",
+   "link": "https://bravomigration.com.au/australian-visa-changes-december-2026/"
+  },
+  {
+   "cat": "移民",
+   "t": "雇主担保方报告变动，12 月 18 日起须用网页表格",
+   "s": "担保雇主不能再用电邮履行通知义务，须改用新的网页表格，期限仍为事件发生后 28 天内。",
+   "src": "Peak Migration",
+   "link": "https://www.peakmigration.com.au/news/2026/day/12/sponsor-notifications-retire-email-address-for-new-webform-from-18-december-2026"
+  },
+  {
+   "cat": "移民",
+   "t": "过渡签证改革法规出台",
+   "s": "新法规规定，过渡签证 A、B、C 类申请只有在主签证可在境内获批时才有效，E 类不受影响。",
+   "src": "Migration Alliance",
+   "link": "https://migrationalliance.com.au/immigration-daily-news/entry/2026-12-migration-amendment-bridging-visa-reform-regulations-2026.html"
+  },
+  {
+   "cat": "中澳",
+   "t": "G20 泄露笔记显示中国在台湾问题上的立场",
+   "s": "一张照片意外显示台湾问题对中国的重要性，另有言论暗示美国立场可能变化。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702"
+  },
+  {
+   "cat": "中澳",
+   "t": "中国游客增长 18%，带动澳洲旅游业",
+   "s": "截至 9 月一年，来澳度假旅行 370 万人次、增长 9%，中国游客增长 18%，占增量近四成。",
+   "src": "中国日报",
+   "link": "https://www.chinadaily.com.cn/a/202612/23/WS6b2b3bb3e4b03ebf851a3f63.html"
+  },
+  {
+   "cat": "中澳",
+   "t": "奥克兰市长被问及与中国关系后威胁记者，拒绝辞职",
+   "s": "奥克兰市议会谴责市长，他承诺戒酒但不辞职。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/auckland-mayor-refuses-to-quit-after-threat/107533638"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞天气：悉尼风雨交加，珀斯最热",
+   "s": "各首府圣诞天气预报：新州沿海浪大，珀斯将是全澳最热首府。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052"
+  },
+  {
+   "cat": "生活",
+   "t": "平安夜超级月亮，最佳观赏时间",
+   "s": "平安夜将出现超级月亮，文章列出各首府的观赏时间和地点建议。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/supermoon-australia-time-vantage-point-sunset-moon-rising-sydney-brisbane-melbourne-adelaide-hobart-darwin-perth"
+  },
+  {
+   "cat": "生活",
+   "t": "派对食物能放多久：两小时和四小时规则",
+   "s": "夏天聚会要了解食物离开冰箱后能安全存放多久。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/how-long-can-party-food-stay-out-unrefridgerated/107402792"
+  },
+  {
+   "cat": "生活",
+   "t": "节礼日促销提前，零售业日子不好过",
+   "s": "经济环境变化下，商家纷纷把节礼日促销提前以吸引顾客。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/retail-sector-struggling-with-tough-economy-before-boxing-day/107527444"
+  },
+  {
+   "cat": "生活",
+   "t": "生活成本压力下，海鲜仍是圣诞首选",
+   "s": "调查显示澳洲人今年圣诞会削减开支，但海鲜排在礼物和拉炮之前。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/christmas-prawns-popular-despite-cost-of-living/107526984"
+  },
+  {
+   "cat": "生活",
+   "t": "长期领 JobSeeker 的人数创十年新高",
+   "s": "Anglicare 发现，近 7.3 万人领取求职补助已超过十年。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare"
+  },
+  {
+   "cat": "生活",
+   "t": "全澳近 4000 名老人圣诞滞留医院，等养老院",
+   "s": "养老院床位紧缺，许多已可出院的老人只能在医院过节。",
+   "src": "realestate 新闻",
+   "link": "https://www.realestate.com.au/news/nearly-4000-older-australians-stuck-in-hospitals-over-christmas-while-waiting-on-aged-care-homes/"
+  },
+  {
+   "cat": "生活",
+   "t": "想删掉网上账户防黑客，实际有多难",
+   "s": "记者尝试注销各类网络账户，总结澳洲消费者如何保护个人数据。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia"
+  },
+  {
+   "cat": "生活",
+   "t": "轮椅乘客提前告知仍被困登机桥，捷星出错",
+   "s": "一名使用电动代步车的乘客讲述捷星员工失误的经历，残障旅客反映航空公司服务问题。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/business/2026/dec/24/jetstar-passenger-mobility-scooter-travelling-with-disabilities-australia"
+  },
+  {
+   "cat": "生活",
+   "t": "宠物保险值不值得买",
+   "s": "兽医账单不便宜，文章列出考虑买宠物保险前要问的五个问题。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/vet-bills-can-take-a-bite-out-of-your-budget-but-is-pet-insurance-worth-it-290817"
+  },
+  {
+   "cat": "生活",
+   "t": "圣诞家庭聚会如何少起冲突",
+   "s": "文章给出在家庭聚会中减少争执的建议。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/ho-ho-help-how-to-get-through-family-christmas-gatherings-without-conflict-298242"
+  },
+  {
+   "cat": "生活",
+   "t": "塔州东海岸搜寻五名出海未归者",
+   "s": "一艘船昨天未返回，警方正在海空搜寻船上五人，其中三名是儿童。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156"
+  },
+  {
+   "cat": "生活",
+   "t": "AI 已在悄悄参与你的医疗",
+   "s": "文章介绍人工智能已嵌入医疗系统的多个环节，不只是解答症状。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/ai-is-already-part-of-your-health-care-often-without-you-knowing-292600"
+  }
+ ]
+}
