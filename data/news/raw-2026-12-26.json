@@ -1,19 +1,75 @@
 {
-"fetched": "2026-12-25T20:30:12.491109+00:00",
+"fetched": "2026-12-25T23:23:54.319414+00:00",
 "log": [
 "ABC 新闻: 25",
-"ABC 新闻: 23",
+"ABC 新闻: 25",
 "SBS 新闻: 0",
 "SBS 中文: 失败 HTTPError",
 "卫报澳洲: 7",
 "The Conversation: 7",
 "澳联储 RBA: 0",
 "Domain 新闻: 失败 HTTPError",
-"realestate 新闻: 失败 HTTPError",
+"realestate 新闻: 10",
 "维州州长新闻稿: 失败 HTTPError",
 "移民局新闻: 失败 HTTPError"
 ],
 "items": [
+{
+"src": "ABC 新闻",
+"title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
+"link": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
+"when": "2026-12-25T22:52:10+00:00",
+"desc": "The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Live: Australia looks to respond against New Zealand as Boxing Day Test begins",
+"link": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+"when": "2026-12-25T22:51:52+00:00",
+"desc": "It is the biggest day on the Australian cricket calender, as Australia looks to bounce back against New Zealand on Boxing Day at the MCG. Follow live.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
+"link": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
+"when": "2026-12-25T21:24:17+00:00",
+"desc": "More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "ACT's most popular girl's name appeared for the first time this year",
+"link": "https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756",
+"when": "2026-12-25T21:15:25+00:00",
+"desc": "The names Lucy, Noah and Theodore have topped the charts as the most popular baby names in the ACT this year.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "What to know about the three-week closure of Brisbane's Story Bridge",
+"link": "https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736",
+"when": "2026-12-25T21:05:11+00:00",
+"desc": "In an unprecedented move, Brisbane's Story Bridge is closing for three weeks from December 27 with motorists encouraged to plan and alternate bus routes in place.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Late slip on advertising stickers costs Kings on Christmas Day",
+"link": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
+"when": "2026-12-25T21:00:55+00:00",
+"desc": "Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The year that showed Peter Malinauskas is no longer invincible",
+"link": "https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128",
+"when": "2026-12-25T21:00:24+00:00",
+"desc": "The Labor premier won a parliamentary majority in 2026 that could take more than a decade to dismantle, yet it was also the first year his political opponents had reason for optimism.",
+"cat": "澳洲"
+},
 {
 "src": "ABC 新闻",
 "title": "Drag queen's circus skills and Australian roots shine on global stage",
@@ -32,10 +88,18 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+"title": "Early shoppers trickle into Boxing Day sales after tough retail year",
 "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
 "when": "2026-12-25T19:44:17+00:00",
 "desc": "Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "New Sydney-made device that will save lives globally tested half a world away",
+"link": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484",
+"when": "2026-12-25T19:00:37+00:00",
+"desc": "Landmines are still scattered in fields in about 60 countries around the world, and the job of clearing them is time consuming and dangerous.",
 "cat": "澳洲"
 },
 {
@@ -95,6 +159,30 @@
 "cat": "澳洲"
 },
 {
+"src": "realestate 新闻",
+"title": "Melbourne’s wealthiest buyers spent $554m on just 30 homes",
+"link": "https://www.realestate.com.au/news/melbournes-wealthiest-buyers-spent-554m-on-just-30-homes/",
+"when": "2026-12-25T18:00:00+00:00",
+"desc": "Melbourne’s wealthiest buyers have splashed more than $554m on just 30 homes despite the city’s property downturn, led by a $41.2m Toorak estate sale. The post Melbourne’s wealthiest buyers spent $554",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "‘Best time to buy’: Beach house discounts emerge after price falls",
+"link": "https://www.realestate.com.au/news/best-time-to-buy-beach-house-discounts-emerge-after-price-falls/",
+"when": "2026-12-25T18:00:00+00:00",
+"desc": "Owning one of these luxury coastal homes is a pipedream for many, but this season could offer some of the best buying in years. The post ‘Best time to buy’: Beach house discounts emerge after price fa",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "Andrew Winter exposes brutal reality of Australia’s high-stakes property auctions",
+"link": "https://www.realestate.com.au/news/andrew-winter-exposes-brutal-reality-of-australias-highstakes-property-auctions/",
+"when": "2026-12-25T18:00:00+00:00",
+"desc": "Property guru Andrew Winter is lifting the lid on the devastating human cost of Australia’s toughest housing market in 40 years. The post Andrew Winter exposes brutal reality of Australia’s high-stake",
+"cat": "地产"
+},
+{
 "src": "ABC 新闻",
 "title": "ABC book lovers reveal what they're reading this summer",
 "link": "https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860",
@@ -109,6 +197,38 @@
 "when": "2026-12-25T17:30:00+00:00",
 "desc": "Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.",
 "cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Brisbane had its worst auction year on record in 2026",
+"link": "https://www.realestate.com.au/news/brisbane-had-its-worst-auction-year-on-record-in-2026/",
+"when": "2026-12-25T17:00:00+00:00",
+"desc": "Auction clearance rates dropped to record lows for Brisbane this year, with rate hikes and budget changes pushing thousands out of the market. The post Brisbane had its worst auction year on record in",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Mould, cockroaches and crimes: Australia’s five worst rental homes of 2026",
+"link": "https://www.realestate.com.au/news/mould-cockroaches-and-crimes-australias-five-worst-rental-homes-of-2026/",
+"when": "2026-12-25T17:00:00+00:00",
+"desc": "Australia’s worst rental homes have been revealed, with one so bad, a man said it “might kill you.” The post Mould, cockroaches and crimes: Australia’s five worst rental homes of 2026 appeared first o",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Vendors slash asking prices across Australia as buyers secure deep discounts",
+"link": "https://www.realestate.com.au/news/vendors-slash-asking-prices-across-australia-as-buyers-secure-deep-discounts/",
+"when": "2026-12-25T17:00:00+00:00",
+"desc": "New data reveals the suburbs where desperate vendors are handing buyers massive discounts - see the best bargain areas. The post Vendors slash asking prices across Australia as buyers secure deep disc",
+"cat": "生活"
+},
+{
+"src": "realestate 新闻",
+"title": "“You never know”: couple snags $3m success at auction despite city’s worst year on record",
+"link": "https://www.realestate.com.au/news/you-never-know-couple-snags-3m-success-at-auction-despite-citys-worst-year-on-record/",
+"when": "2026-12-25T17:00:00+00:00",
+"desc": "When a downsizing couple sold their home for more than $3m, they managed to defy the housing market during its worst year on record. The post “You never know”: couple snags $3m success at auction desp",
+"cat": "地产"
 },
 {
 "src": "ABC 新闻",
@@ -168,10 +288,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "A day of contrasts: how Australians marked Christmas across the country",
+"title": "A day of contrasts: How Australians marked Christmas across the country",
 "link": "https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556",
 "when": "2026-12-25T08:21:40+00:00",
-"desc": "From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.",
+"desc": "From the beach to the church, here's how Australians celebrated Christmas and braved wild weather across the country.",
 "cat": "生活"
 },
 {
@@ -184,18 +304,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
+"title": "Malicious code found on five Australian appliance shopping websites",
 "link": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
 "when": "2026-12-25T06:14:39+00:00",
 "desc": "Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town",
-"link": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642",
-"when": "2026-12-25T05:47:37+00:00",
-"desc": "Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.",
 "cat": "澳洲"
 },
 {
@@ -205,14 +317,6 @@
 "when": "2026-12-25T05:24:13+00:00",
 "desc": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While m",
 "cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Man drowns at Phillip Island in Christmas Day tragedy",
-"link": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948",
-"when": "2026-12-25T05:03:54+00:00",
-"desc": "A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.",
-"cat": "墨尔本"
 },
 {
 "src": "卫报澳洲",
@@ -232,54 +336,6 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Dramatic footage shows ute ramming police vehicles in escape bid near Darwin",
-"link": "https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618",
-"when": "2026-12-25T02:30:16+00:00",
-"desc": "A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Who will reign supreme in our Christmas quiz tournament?",
-"link": "https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316",
-"when": "2026-12-25T02:00:00+00:00",
-"desc": "Five quizzes, 50 questions ... and a partridge in a pear tree.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Pope hopes 'peace of Christmas' will spread around the world",
-"link": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
-"when": "2026-12-25T01:53:12+00:00",
-"desc": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Five dead in Tasmanian boat accident as two more bodies found",
-"link": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
-"when": "2026-12-25T01:04:36+00:00",
-"desc": "The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Doumbe hands Jake Paul another devastating knockout loss",
-"link": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
-"when": "2026-12-25T00:35:09+00:00",
-"desc": "Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Cummins and Hazlewood return for Boxing Day Test",
-"link": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
-"when": "2026-12-24T23:13:50+00:00",
-"desc": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
 "title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
 "link": "https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508",
 "when": "2026-12-24T23:08:24+00:00",
@@ -296,11 +352,11 @@
 },
 {
 "src": "ABC 新闻",
-"title": "The Coalition wanted to pass six bills before Christmas. It managed three",
-"link": "https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466",
-"when": "2026-12-24T20:21:39+00:00",
-"desc": "The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper hous",
-"cat": "墨尔本"
+"title": "How a sand grain's travel history tells a story about Earth's evolution",
+"link": "https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468",
+"when": "2026-12-24T20:56:17+00:00",
+"desc": "Far from the beach, a South Australian scientist is putting grains of sand under the microscope — and uncovering stories about the roads they've travelled.",
+"cat": "澳洲"
 },
 {
 "src": "The Conversation",
@@ -360,11 +416,35 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-"link": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
-"when": "2026-12-24T18:59:20+00:00",
-"desc": "After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.",
-"cat": "生活"
+"title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
+"link": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
+"when": "2026-12-24T18:30:00+00:00",
+"desc": "Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.",
+"cat": "澳洲"
+},
+{
+"src": "realestate 新闻",
+"title": "Best friends’ $250k renovation nightmare as property market turns",
+"link": "https://www.realestate.com.au/news/best-friends-250k-renovation-nightmare-as-property-market-turns/",
+"when": "2026-12-24T17:06:00+00:00",
+"desc": "Two best friends rushed into the market out of fear of being priced out - now they’re feeling trapped after a devastating turn. The post Best friends’ $250k renovation nightmare as property market tur",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "DIY hacks that will add $30k value to your home",
+"link": "https://www.realestate.com.au/news/diy-hacks-that-will-add-30k-value-to-your-home/",
+"when": "2026-12-24T17:00:00+00:00",
+"desc": "Aussie homeowners could unlock up to $30,000 in extra property value by tackling these simple, low-cost projects over the holidays. The post DIY hacks that will add $30k value to your home appeared fi",
+"cat": "地产"
+},
+{
+"src": "realestate 新闻",
+"title": "Inside property portfolios and net worths of Bewitched cast",
+"link": "https://www.realestate.com.au/news/inside-property-portfolios-and-net-worths-of-bewitched-cast/",
+"when": "2026-12-24T16:00:00+00:00",
+"desc": "Playing little Tabitha Stephens on Bewitched, Erin Murphy managed to avoid the infamous child-star curse by making one move. The post Inside property portfolios and net worths of Bewitched cast appear",
+"cat": "地产"
 },
 {
 "src": "卫报澳洲",
