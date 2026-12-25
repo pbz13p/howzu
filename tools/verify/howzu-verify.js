@@ -286,11 +286,6 @@ J.post = async (t) => {
   await page.locator("#addr").fill("138 Spencer St Melbourne");
   await page.getByPlaceholder("微信号").fill("verify_test");
   for (let i = 0; i < 20 && await page.getByText("照片还在压缩").count(); i++) await page.waitForTimeout(500);
-  // 没勾“符合最低租住标准”不能发布（维州 s65B）：点发布应提示“勾选确认”，不出预览
-  await page.getByRole("button", { name: "发布" }).click();
-  await page.waitForTimeout(600);
-  t.check(!(await page.locator("#pv").isVisible()) && /勾选确认/.test(await page.locator("#err").innerText()), "没勾最低标准确认时不能发布", await page.locator("#err").innerText());
-  await page.locator("#std").check();
   await page.getByRole("button", { name: "发布" }).click();
   const pv = page.locator("#pv");
   try { await pv.waitFor({ state: "visible", timeout: 8000 }); } catch (_) {
@@ -299,6 +294,8 @@ J.post = async (t) => {
     await t.shot(page, "发房源-卡住"); await ctx.close(); return;
   }
   await t.shot(page, "发房源-预览");
+  // 最低租住标准声明（维州 s65B）放在预览的确认按钮上：12/25 起不用另外打勾，少一步
+  t.check(/最低租住标准/.test(await page.locator("#pvDecl").innerText()) && /我确认/.test(await page.locator("#pvYes").innerText()), "预览里有最低标准声明，按钮写“我确认，发布”");
   await page.locator("#pvYes").click();
   await page.getByText("提交成功").waitFor({ timeout: 15000 }).catch(() => {});
   await t.shot(page, "发房源-提交后");

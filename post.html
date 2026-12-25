@@ -84,6 +84,7 @@ textarea{resize:vertical;min-height:110px}
 .pv .pr{font-size:20px;font-weight:700;margin-top:12px}.pv .pr small{font-size:14px;font-weight:400;color:var(--muted)}
 .pv .tt{font-size:15px;margin-top:2px}.pv .fx{font-size:14px;color:var(--muted);margin-top:4px}
 .pv .tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.pv .tg span{font-size:12px;padding:3px 9px;border-radius:10px;background:var(--accent2);color:var(--accent)}
+.pv .decl{font-size:13px;line-height:1.55;color:var(--ink);background:#f3faf6;border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin:14px 0 0}.pv .decl a{color:var(--accent)}
 .pv .bt{display:flex;gap:10px;margin-top:18px}.pv .bt button{flex:1;font-size:16px;padding:13px;border-radius:12px;border:0;cursor:pointer;font-weight:600}
 .pv .bt .back{flex:0 0 34%;background:#f1f3f2;color:var(--ink)}.pv .bt .yes{background:var(--accent);color:#fff}
 @keyframes pvf{from{opacity:0}}@keyframes pvu{from{transform:translateY(40px);opacity:.4}}
@@ -121,7 +122,7 @@ textarea{resize:vertical;min-height:110px}
 .ba-l{left:8px}.ba-r{right:8px;background:rgba(15,107,79,.9)}
 @media(min-width:721px){.demo{grid-template-columns:1fr 1.3fr;align-items:center}}
 </style>
-<script src="/js/i18n-en.js?v=20261128" defer></script><script src="/js/i18n.js?v=20261128" defer></script>
+<script src="/js/i18n-en.js?v=20261225" defer></script><script src="/js/i18n.js?v=20261128" defer></script>
 </head>
 <body>
 <nav class="nav"><div class="in">
@@ -254,8 +255,7 @@ textarea{resize:vertical;min-height:110px}
     <label class="l">称呼</label><input type="text" id="cname" maxlength="30" autocomplete="name" placeholder="如 王先生">
     <label class="l">微信号</label><input type="text" id="wechat" maxlength="40" placeholder="微信号" autocapitalize="off" autocorrect="off" spellcheck="false">
     <label class="l">手机</label><input type="tel" id="phone" maxlength="20" autocomplete="tel" placeholder="如 04xx xxx xxx">
-    <label class="chk" id="stdWrap"><input type="checkbox" id="std"><span>我确认：我是业主或已获业主同意出租；房子现在符合维州<a href="/guide/repairs.html#std" target="_blank" rel="noopener">最低租住标准</a>（门锁、暖气、厨房、卫浴、通风、照明、电气安全等）。</span></label>
-    <div class="hint">维州法律：不符合最低标准的房子不能打出租广告。</div>
+    <div class="hint">点“发布”先看预览，确认时会请你声明房子符合维州<a href="/guide/repairs.html#std" target="_blank" rel="noopener">最低租住标准</a>（维州法律：不符合的房子不能打出租广告）。</div>
   </section>
   <div class="err" id="err"></div>
 </main>
@@ -263,9 +263,10 @@ textarea{resize:vertical;min-height:110px}
   <h3 id="pvH">上线后长这样</h3><div class="sub">租客在房源列表里会看到这张卡片。没问题就发布，我们审核后上线。</div>
   <div class="im"><img id="pvImg" alt=""><span id="pvN"></span></div>
   <div class="pr" id="pvP"></div><div class="tt" id="pvT"></div><div class="fx" id="pvF"></div><div class="fx" id="pvM"></div><div class="tg" id="pvG"></div>
-  <div class="bt"><button class="back" id="pvBack">再改改</button><button class="yes" id="pvYes">确认发布</button></div>
+  <p class="decl" id="pvDecl">点“我确认，发布”即表示：我是业主或已获业主同意出租；房子现在符合维州<a href="/guide/repairs.html#std" target="_blank" rel="noopener">最低租住标准</a>（门锁、暖气、厨房、卫浴、通风、照明、电气安全等）。</p>
+  <div class="bt"><button class="back" id="pvBack">再改改</button><button class="yes" id="pvYes">我确认，发布</button></div>
 </div></div>
-<div class="bar"><span class="prog" id="prog">还差：照片、租金、地址、联系方式、勾选确认</span><button class="submit" id="go">发布</button></div>
+<div class="bar"><span class="prog" id="prog">还差：照片、租金、地址、联系方式</span><button class="submit" id="go">发布</button></div>
 
 <script src="js/post-form.js?v=20261112i"></script>
 <script src="js/post-parse.js?v=20261219"></script>
@@ -511,12 +512,10 @@ function missing() {
   if (!weekly()) m.push("租金");
   if ($("#addr").value.trim().length < 5) m.push("地址");
   if (!$("#wechat").value.trim() && !$("#phone").value.trim()) m.push("联系方式");
-  if (!$("#std").checked) m.push("勾选确认");
   return m;
 }
 function progress() { const m = missing(); $("#prog").textContent = m.length ? "还差：" + m.join("、") : "✅ 都填好了"; }
 ["#wechat", "#phone", "#cname", "#title", "#desc", "#descEn", "#date"].forEach(s => $(s).addEventListener("input", () => { progress(); save(); }));
-$("#std").addEventListener("change", progress);
 
 
 // ---------- 一键填好：粘贴自己写过的房源介绍 → 自动填表（js/post-parse.js，规则识别，识别不出的不填、不编） ----------
@@ -617,7 +616,7 @@ $("#go").onclick = async () => {
 };
 // 错误提示在页面最底下，手机上看不到：直接带用户去第一个没填的地方（点“发布”或点底部“还差…”都会跳）
 function jumpMissing(m) {
-    const el = $({ 照片: "#drop", 租金: "#rent", 地址: "#addr", 联系方式: "#wechat", 勾选确认: "#stdWrap" }[m[0]]);
+    const el = $({ 照片: "#drop", 租金: "#rent", 地址: "#addr", 联系方式: "#wechat" }[m[0]]);
     const pr = $("#prog"); pr.classList.add("bad"); setTimeout(() => pr.classList.remove("bad"), 2500);
     if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.remove("need"); void el.offsetWidth; el.classList.add("need"); setTimeout(() => el.classList.remove("need"), 2500); if (el.tagName === "INPUT") setTimeout(() => el.focus({ preventScroll: true }), 400); }
 }
