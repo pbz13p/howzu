@@ -1,0 +1,378 @@
+{
+"fetched": "2026-12-25T20:30:12.491109+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 23",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 7",
+"The Conversation: 7",
+"澳联储 RBA: 0",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 失败 HTTPError",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "Drag queen's circus skills and Australian roots shine on global stage",
+"link": "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378",
+"when": "2026-12-25T20:01:50+00:00",
+"desc": "Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+"link": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+"when": "2026-12-25T19:59:46+00:00",
+"desc": "Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+"link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+"when": "2026-12-25T19:44:17+00:00",
+"desc": "Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australian technology set to change detection of deadly leftovers from war",
+"link": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484",
+"when": "2026-12-25T19:00:37+00:00",
+"desc": "Landmines are still scattered in fields in about 60 countries around the world, and the job of clearing them is time consuming and dangerous.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Why Australia's first NBA coach has mixed feelings about getting the gig",
+"link": "https://www.abc.net.au/news/2026-12-26/boomers-adam-caporn-first-aussie-nba-coach-washington-wizards/107530350",
+"when": "2026-12-25T18:59:21+00:00",
+"desc": "Adam Caporn made history by becoming the first Australian-born head coach in the NBA, but he describes the moment as \"unfortunate\".",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The Sydney Hobart Yacht Race explained",
+"link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538",
+"when": "2026-12-25T18:57:26+00:00",
+"desc": "New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman",
+"link": "https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176",
+"when": "2026-12-25T18:52:11+00:00",
+"desc": "The actor and filmmaker talks community theatre, Oscar bait and why The Debut wouldn't exist without its star, Julianne Moore.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australia's housing crisis pushes would-be home owners overseas",
+"link": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
+"when": "2026-12-25T18:50:31+00:00",
+"desc": "Some Australians tell triple j hack they are looking to buy property overseas as a more affordable housing option.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Rare rainforest restored thanks to half a century of pulling weeds",
+"link": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+"when": "2026-12-25T18:45:04+00:00",
+"desc": "Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "I watched dozens of new movies in 2026. Here are the best and the worst",
+"link": "https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280",
+"when": "2026-12-25T18:30:00+00:00",
+"desc": "From horror to comedy to family films, 2026 was a great year for cinema and I've whittled it down to the 50 best (and six worst) movies of 2026.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "ABC book lovers reveal what they're reading this summer",
+"link": "https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860",
+"when": "2026-12-25T17:30:00+00:00",
+"desc": "Find out who wants to read the year's most talked-about book, who leans into self-help books in January, and who rips up books on holidays.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "ABC 50/50 quiz: Regrettable 90s #1s, Trivial Pursuit and Boxing Day at the 'G",
+"link": "https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982",
+"when": "2026-12-25T17:30:00+00:00",
+"desc": "Each question in the ABC 50/50 quiz has only two options: one is right, the other is wrong. But be warned: we might try to trick you.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "King warns of 'great harm' of new technology",
+"link": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
+"when": "2026-12-25T15:00:00+00:00",
+"desc": "King Charles say the \"light of humanity\" must not be eclipsed by new technology in his annual Christmas message.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Tackling antisemitism after the Bondi terror attack is a delicate balance. How will Australia achieve it in 2027?",
+"link": "https://www.theguardian.com/australia-news/2026/dec/26/antisemitism-after-bondi-terror-attack-delicate-balance-how-will-australia-achieve-it-in-2027-ntwnfb",
+"when": "2026-12-25T14:00:57+00:00",
+"desc": "Royal commission is just the beginning for some, who want to tougher action on protests, universities and ABC and SBS Israel-Palestine coverage Get our breaking news email , free app or daily news pod",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "My summer happy place: the house up north I’ve visited almost every year of my life",
+"link": "https://www.theguardian.com/australia-news/2026/dec/26/my-summer-happy-place-queensland-house-up-north",
+"when": "2026-12-25T14:00:56+00:00",
+"desc": "As the years go by and I change in whatever way, this old Queensland house, which sits empty for 10 months of the year, remains the same Once a year we head up north to a quiet little slice of paradis",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+"link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+"when": "2026-12-25T14:00:54+00:00",
+"desc": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year Get our breaking news email , free app or daily news podcast Australia earned a ",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Outback WA town evacuated as bushfire rips through farmland",
+"link": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204",
+"when": "2026-12-25T13:12:21+00:00",
+"desc": "More than 100 residents have been evacuated from the outback town of Ongerup in WA's south-west as crews battle a dangerous bushfire threatening to encircle the town.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Russian attack kills two, threatening fragile truce with Ukraine",
+"link": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+"when": "2026-12-25T13:06:13+00:00",
+"desc": "Ukraine and Russia have both accused each other of violating the ceasefire, but Moscow says the truce is holding.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+"link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+"when": "2026-12-25T08:50:57+00:00",
+"desc": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwave While north-west Europe experiences one of its warmest Christmases on record, one part of Australia, i",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "A day of contrasts: how Australians marked Christmas across the country",
+"link": "https://www.abc.net.au/news/2026-12-25/how-australians-are-spending-christmas-day/107536556",
+"when": "2026-12-25T08:21:40+00:00",
+"desc": "From the beach to the church, here's how Australians celebrated Christmas and braved wild weather all around the country.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Power outages, flood rescues in wild Chistmas Day weather for NSW",
+"link": "https://www.abc.net.au/news/2026-12-25/nsw-wild-christmas-day-weather-power-outages-flood-rescues/107536796",
+"when": "2026-12-25T07:24:30+00:00",
+"desc": "Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
+"link": "https://www.abc.net.au/news/2026-12-25/card-skimming-attack-confirmed-on-electrolux-australia-websites/107537006",
+"when": "2026-12-25T06:14:39+00:00",
+"desc": "Customers on Australian websites for global homewares manufacturer Electrolux have had their data exposed to card-skimming hackers, with one site exposed since late November, the ABC can reveal.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Gascoyne Junction left with fewer than 10 residents on Christmas Day as it becomes hottest town",
+"link": "https://www.abc.net.au/news/2026-12-25/hottest-town-on-christmas-day/107536642",
+"when": "2026-12-25T05:47:37+00:00",
+"desc": "Gascoyne Junction is set to be crowned the hottest place in Australia on Christmas Day, but the few locals who remain will keep spirits up with a hot roast meal.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+"link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+"when": "2026-12-25T05:24:13+00:00",
+"desc": "NSW bail court among the few Australian institutions operating as judges, lawyers and prisoners gather online from around the state Get our breaking news email , free app or daily news podcast While m",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Man drowns at Phillip Island in Christmas Day tragedy",
+"link": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948",
+"when": "2026-12-25T05:03:54+00:00",
+"desc": "A man has tragically drowned while swimming at a beach at Phillip Island, on Victoria's south-east coast.",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+"link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+"when": "2026-12-25T04:15:30+00:00",
+"desc": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Millions of",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The US is tightening its grip on AI chips. Here's what it means",
+"link": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+"when": "2026-12-25T02:45:23+00:00",
+"desc": "US President Donald Trump says he will sign legislation tightening restrictions on China's access to advanced American AI chips.",
+"cat": "中澳"
+},
+{
+"src": "ABC 新闻",
+"title": "Dramatic footage shows ute ramming police vehicles in escape bid near Darwin",
+"link": "https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618",
+"when": "2026-12-25T02:30:16+00:00",
+"desc": "A 33-year-old man has been arrested after he allegedly rammed two unmarked police vehicles in the Palmerston CBD, with video capturing the incident.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Who will reign supreme in our Christmas quiz tournament?",
+"link": "https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316",
+"when": "2026-12-25T02:00:00+00:00",
+"desc": "Five quizzes, 50 questions ... and a partridge in a pear tree.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Pope hopes 'peace of Christmas' will spread around the world",
+"link": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+"when": "2026-12-25T01:53:12+00:00",
+"desc": "While people in Bethlehem have celebrated with hopes for a better future after years of war, Christmas has brought a pause in fighting in Ukraine.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Five dead in Tasmanian boat accident as two more bodies found",
+"link": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
+"when": "2026-12-25T01:04:36+00:00",
+"desc": "The bodies of two men have been found washed up on a shore after an extensive search for a missing recreational boat and its five occupants, including three children.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Doumbe hands Jake Paul another devastating knockout loss",
+"link": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
+"when": "2026-12-25T00:35:09+00:00",
+"desc": "Jake Paul suffers a stunning knockout loss to Cedric Doumbe in their cruiserweight contest in Dubai, with the Cameroon-born French fighter bringing an abrupt end to an otherwise underwhelming fight.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Cummins and Hazlewood return for Boxing Day Test",
+"link": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+"when": "2026-12-24T23:13:50+00:00",
+"desc": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
+"link": "https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508",
+"when": "2026-12-24T23:08:24+00:00",
+"desc": "Declan McConchie wants the Australian government to formally declare the Reko Diq incident a terrorist attack so he and other Australians involved can access funds to help them move on.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Why young Australians are drinking less",
+"link": "https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030",
+"when": "2026-12-24T21:18:02+00:00",
+"desc": "Young Australians are embracing new ways to socialise and celebrate without alcohol, from coffee raves and Pilates to run clubs and line dancing.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The Coalition wanted to pass six bills before Christmas. It managed three",
+"link": "https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466",
+"when": "2026-12-24T20:21:39+00:00",
+"desc": "The Victorian premier has passed three significant pieces of legislation in her first sitting week, but the Greens, One Nation and Labor have blocked the swift passage of others through the upper hous",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "Why is it pink, and why does it smell like that? The chemistry of Christmas ham",
+"link": "https://theconversation.com/why-is-it-pink-and-why-does-it-smell-like-that-the-chemistry-of-christmas-ham-298875",
+"when": "2026-12-24T20:02:31+00:00",
+"desc": "To get the perfect glazed ham, we need the salts, smoke, spices, time and temperature to do their jobs.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "How mysterious Persian astrologers became the ‘three kings’ of Christmas",
+"link": "https://theconversation.com/how-mysterious-persian-astrologers-became-the-three-kings-of-christmas-298008",
+"when": "2026-12-24T20:02:17+00:00",
+"desc": "In the original gospel story, three Zoroastrian magi visited Jesus. Over time, this tale was embellished, absorbing Jewish and Christian traditions.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Why do we say ‘Merry Christmas’ but ‘Happy New Year’?",
+"link": "https://theconversation.com/why-do-we-say-merry-christmas-but-happy-new-year-297831",
+"when": "2026-12-24T20:02:05+00:00",
+"desc": "We would never say ‘Merry New Year’ or ‘Merry Easter’. But we would like you to have a very merry Christmas.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "The incoming gender equity policy that may change Aussie sport",
+"link": "https://theconversation.com/the-incoming-gender-equity-policy-that-may-change-aussie-sport-292234",
+"when": "2026-12-24T20:01:52+00:00",
+"desc": "Research shows gender balance on sports boards can strengthen governance and keep issues that matter to women and girls on the table.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Road trip, anyone? Here’s how to stay safe on our roads this holiday period",
+"link": "https://theconversation.com/road-trip-anyone-heres-how-to-stay-safe-on-our-roads-this-holiday-period-298353",
+"when": "2026-12-24T20:01:30+00:00",
+"desc": "There are two often overlooked safety strategies many drivers are unaware of which can help them avoid crashes.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Feeling sick at 3am? What AI can and can’t tell you",
+"link": "https://theconversation.com/feeling-sick-at-3am-what-ai-can-and-cant-tell-you-292783",
+"when": "2026-12-24T20:00:57+00:00",
+"desc": "If you wake up with a burning sensation in your chest, you can’t rely on AI for what to do. But in five years’ time, you might.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "The manosphere went mainstream in 2026, but are we any closer to stopping it?",
+"link": "https://theconversation.com/the-manosphere-went-mainstream-in-2026-but-are-we-any-closer-to-stopping-it-291454",
+"when": "2026-12-24T20:00:37+00:00",
+"desc": "Australia – and the world – spent much of the year talking about toxic masculinity, ‘manfluencers’ and how to help men and boys. But it’s time to switch gears.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
+"link": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338",
+"when": "2026-12-24T18:59:20+00:00",
+"desc": "After months of rising tensions between the Trump administration and Cuba, the US military is deployed for training exercises off the island's eastern coastline.",
+"cat": "生活"
+},
+{
+"src": "卫报澳洲",
+"title": "A healthy economy is one that improves the lives of all Australians. Or is that a Christmas wish too far? | Brad Chilcott",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/25/a-healthy-economy-is-one-that-improves-the-lives-of-all-australians",
+"when": "2026-12-24T14:00:25+00:00",
+"desc": "Company profits and prices soar as the quality of services goes down. It’s clear who is paying most for the broken economy I spent $4 on a single avocado last week. Priced by item, rather than weight.",
+"cat": "生活"
+}
+]
+}
