@@ -1,0 +1,330 @@
+{
+"fetched": "2026-12-26T20:30:18.880630+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 25",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 7",
+"The Conversation: 0",
+"澳联储 RBA: 失败 HTTPError",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 失败 HTTPError",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "Upcycling to slow down at tree changer's South Gippsland farm",
+"link": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308",
+"when": "2026-12-26T20:13:06+00:00",
+"desc": "Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materia",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "English import takes screamer to help Stars in Boxing Day BBL upset",
+"link": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656",
+"when": "2026-12-26T20:09:49+00:00",
+"desc": "Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Hobart stadium contract posted online, but 1,000 pages blacked out",
+"link": "https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838",
+"when": "2026-12-26T19:48:31+00:00",
+"desc": "The contract for Hobart’s new $1.25 billion stadium has been published online, but more than two-thirds of the 1,453-page document have been blacked out – and some details could remain secret until 20",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "El Niño may increase shark attack risk in NSW, marine ecologist says",
+"link": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
+"when": "2026-12-26T19:48:05+00:00",
+"desc": "There is no evidence of an increase in overall shark numbers, but their behaviour has changed, the professor says, as authorities urge beachgoers to take safety precautions.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "A doctor and his husband fled homophobic abuse in a regional Australian town. So why are some blaming them?",
+"link": "https://www.theguardian.com/australia-news/2026/dec/27/shepparton-doctor-homophobic-abuse-victoria-australia-ntwnfb",
+"when": "2026-12-26T19:00:31+00:00",
+"desc": "‘Whatever disagreements … may have existed, nobody is responsible for homophobic abuse, threats, intimidation or property damage directed at them,’ says local pride group after couple fled Shepparton ",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "We may live in a world of hatred and greed. But we must choose community and love – actually | Zoe Daniel",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/27/we-may-live-in-a-world-of-hatred-and-greed-but-we-must-choose-community-and-love-actually",
+"when": "2026-12-26T19:00:31+00:00",
+"desc": "Let’s make a new year’s resolution to not give in to the purveyors of gloom who fuel outrage and pessimism. It’s time to introduce some radical hope Sign up for our Change by Degrees newsletter What a",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Indigenous Australians face an ‘ongoing threat’ from racism, hate and violence. Can they trust the police for protection?",
+"link": "https://www.theguardian.com/australia-news/2026/dec/27/indigenous-australians-face-violent-extremism-police-protection-ntwnfb",
+"when": "2026-12-26T19:00:30+00:00",
+"desc": "After Perth’s Invasion Day incident, ‘it’s important that intelligence and law enforcement agencies are working with our mob’, Aboriginal activist says Sign up for the Breaking News Australia email Wh",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
+"link": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982",
+"when": "2026-12-26T18:57:58+00:00",
+"desc": "With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'What about your partner?': Travellers say going solo still brings scrutiny",
+"link": "https://www.abc.net.au/news/2026-12-27/solo-travel-while-in-relationship-challenges/107424308",
+"when": "2026-12-26T18:52:40+00:00",
+"desc": "Despite rising interest in solo travel, the reality of couples taking separate trips abroad still raises eyebrows.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Windsors weather a wild year of scandal, return and recovery",
+"link": "https://www.abc.net.au/news/2026-12-27/royal-2026-prince-harry-andrew-king-charles/107533776",
+"when": "2026-12-26T18:49:00+00:00",
+"desc": "Members of the royal family were never far from the headlines in 2026, even as King Charles tried his best to keep calm and carry on.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "What Labor's summer of discontent means for Albanese",
+"link": "https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030",
+"when": "2026-12-26T18:44:54+00:00",
+"desc": "When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges Australi",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'My heart sank': Family loses $7k in Booking.com scam",
+"link": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+"when": "2026-12-26T18:42:33+00:00",
+"desc": "As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "It's Hard Quiz tournament time",
+"link": "https://www.abc.net.au/news/2026-12-27/hard-quiz-tournament-weekly-trivia-tom-gleeson/107477412",
+"when": "2026-12-26T18:30:00+00:00",
+"desc": "Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I don't mean it.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "My music habits were getting stale. So I listened to 500 albums this year",
+"link": "https://www.abc.net.au/news/2026-12-27/albums-2026-music-listen-500-playlist-song-band/107510424",
+"when": "2026-12-26T18:00:00+00:00",
+"desc": "For too long I had leaned on the same playlists of the same songs by the same bands. This is what happened when I stuck to my New Year's resolution to listen to 500 albums in 2026.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Eight of the best podcasts to listen to this summer",
+"link": "https://www.abc.net.au/news/2026-12-27/best-podcasts-2026-blood-memory-book-club-dead-cant-sue/107504170",
+"when": "2026-12-26T17:30:00+00:00",
+"desc": "Our favourite podcasts of the year include a dive into a composer's relationship with AI, the story of a couple's strange surrogacy plot, and an upbeat book club.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Advice from a 'letter midwife' on writing life's five essential letters",
+"link": "https://www.abc.net.au/news/2026-12-27/the-five-essential-letters-of-your-life/107469672",
+"when": "2026-12-26T17:30:00+00:00",
+"desc": "We're more digitally connected than ever, so the idea of sitting down with paper and pen can feel almost archaic. But for dedicated letter writers, there are some occasions that call for connection th",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
+"link": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+"when": "2026-12-26T12:09:19+00:00",
+"desc": "The Democratic Republic of Congo's deadliest Ebola outbreak has claimed more than 7,000 since it was declared earlier this year.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Fielder taken in ambulance after 'nasty' BBL collision",
+"link": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278",
+"when": "2026-12-26T11:22:44+00:00",
+"desc": "Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+"link": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+"when": "2026-12-26T10:56:53+00:00",
+"desc": "One person has been killed and 13 more injured after Russia unleashed deadly airstrikes on Kyiv.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Telstra services being restored after mobile user issue",
+"link": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
+"when": "2026-12-26T08:37:57+00:00",
+"desc": "As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Police recover body after car drives over Darwin wharf",
+"link": "https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216",
+"when": "2026-12-26T08:21:33+00:00",
+"desc": "Northern Territory Police has recovered a man's body in Darwin Harbour after a car was driven off a popular wharf near the city centre.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Pope Leo urges world to 'wake up' in Christmas message",
+"link": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
+"when": "2026-12-26T07:43:34+00:00",
+"desc": "Pope Leo laments the \"darkness\" of the world's wars, urges people to \"wake up\" to human suffering and sounds the alarm about AI in his Christmas Day addresses.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Boxing Day rain saves Australia from another probing batting exam",
+"link": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
+"when": "2026-12-26T07:06:29+00:00",
+"desc": "Set for a tricky day on a tough pitch against New Zealand's probing pace attack, Australia's batting exam is postponed by some frustrating Melbourne rain.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Quick hits: The no ball that never was and an MCG slip 'n' slide",
+"link": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
+"when": "2026-12-26T06:36:07+00:00",
+"desc": "Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing ",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
+"link": "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990",
+"when": "2026-12-26T06:31:02+00:00",
+"desc": "An online fundraiser for the parents of 20-year-old Shehbaz Singh has identified him as the man who drowned at Gunnamatta Beach in Victoria earlier this week.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Electrolux says credit card-skimming code affected websites since September",
+"link": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
+"when": "2026-12-26T05:45:50+00:00",
+"desc": "Appliance company Electrolux Group says malicious code designed to steal customers' credit card details affected five of its websites for almost four months.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Melbourne to Hobart yacht race course re-routed",
+"link": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050",
+"when": "2026-12-26T05:32:01+00:00",
+"desc": "Organisers cancelled the race earlier today, but have since decided to run it along a different route down Tasmania's east coast, around Tasman Island.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "SA Police investigate death in custody in Adelaide's west",
+"link": "https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854",
+"when": "2026-12-26T04:58:58+00:00",
+"desc": "South Australia Police are investigating the death of an Aboriginal man during an arrest in Adelaide's inner-west.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
+"link": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks",
+"when": "2026-12-26T04:52:18+00:00",
+"desc": "The investigation follows a separate breach at fashion retailer Supré, which apologised to 32,000 online shoppers after hackers stole credit card details over six weeks Get our breaking news email , f",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Hitting the road or grabbing a flight this summer break? Here's what to expect",
+"link": "https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146",
+"when": "2026-12-26T04:39:00+00:00",
+"desc": "Where to fill up and what to know about flights if you're heading on holiday this week.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Object shot down likely a Russian cruise missile, Finland says",
+"link": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+"when": "2026-12-26T04:35:16+00:00",
+"desc": "Shot down in Finland's airspace two days ago, it is the first such reported intercept in the Nordic and Baltic region during the war in Ukraine.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Tributes for victims of Tasmania's worst recreational boating tragedy in decades",
+"link": "https://www.abc.net.au/news/2026-12-26/tributes-flow-for-victims-of-tasmania-boating-tragedy/107537790",
+"when": "2026-12-26T04:13:46+00:00",
+"desc": "Tasmanians have come together to pay tribute to the five lives lost in a boating accident in the days leading up to Christmas.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+"link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+"when": "2026-12-26T04:12:09+00:00",
+"desc": "Forecast comes as Sydney breaks record for coldest Christmas Day in more than 60 years and NSW SES attends 1,700 emergency callouts Get our breaking news email , free app or daily news podcast Million",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Firefighters praised for saving town on Christmas Day",
+"link": "https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690",
+"when": "2026-12-26T02:23:38+00:00",
+"desc": "Authorities hail the efforts of fire crews in Western Australia's Great Southern region, who saved a small town from a devastating bushfire on Christmas Day.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Iran designates Australian navy as terrorist organisation in political retaliation",
+"link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+"when": "2026-12-26T02:14:08+00:00",
+"desc": "Move is in response to Australia’s classification of the Iranian Revolutionary Guards Corps as a state sponsor of terrorism Get our breaking news email , free app or daily news podcast The Iranian gov",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Women turning to alternative porn and breaking the taboo",
+"link": "https://www.abc.net.au/news/2026-12-26/what-audio-porn-is-offering-women/107404916",
+"when": "2026-12-26T02:00:00+00:00",
+"desc": "Mainstream porn often lacks diversity and consent. Audio porn is offering women both, and the romantic yearning many crave.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Palm Beach XI takes the lead late on day one",
+"link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
+"when": "2026-12-26T00:58:12+00:00",
+"desc": "Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
+"link": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
+"when": "2026-12-25T21:24:17+00:00",
+"desc": "More than 1,000 emergency service volunteers have been out in the community since Christmas Eve when wild weather wreaked havoc across NSW.",
+"cat": "生活"
+},
+{
+"src": "卫报澳洲",
+"title": "Tackling antisemitism after the Bondi terror attack is a delicate balance. How will Australia achieve it in 2027?",
+"link": "https://www.theguardian.com/australia-news/2026/dec/26/antisemitism-after-bondi-terror-attack-delicate-balance-how-will-australia-achieve-it-in-2027-ntwnfb",
+"when": "2026-12-25T14:00:57+00:00",
+"desc": "Royal commission is just the beginning for some, who want to tougher action on protests, universities and ABC and SBS Israel-Palestine coverage Get our breaking news email , free app or daily news pod",
+"cat": "澳洲"
+}
+]
+}
