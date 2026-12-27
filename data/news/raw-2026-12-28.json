@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-27T20:30:23.181432+00:00",
+"fetched": "2026-12-27T22:50:18.275581+00:00",
 "log": [
 "ABC 新闻: 25",
 "ABC 新闻: 25",
@@ -16,7 +16,71 @@
 "items": [
 {
 "src": "ABC 新闻",
-"title": "Australia will not 'curl up' as US, China challenge rules, Wong says",
+"title": "Live: Australia hunting early breakthrough as day three begins",
+"link": "https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726",
+"when": "2026-12-27T22:44:07+00:00",
+"desc": "Australia's hopes of a series-levelling victory go on the line as New Zealand pushes towards a first-innings lead on day three of the Boxing Day Test at the MCG. Follow live.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Melbourne man dies after Christmas Day e-scooter crash",
+"link": "https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966",
+"when": "2026-12-27T22:12:44+00:00",
+"desc": "Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Songbird blamed for killing eucalypt trees",
+"link": "https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986",
+"when": "2026-12-27T21:21:46+00:00",
+"desc": "The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Landlord shocked to learn of difficult process to evict extra tenants after arrest",
+"link": "https://www.abc.net.au/news/2026-12-28/qld-landlord-learns-difficulty-of-evicting-unapproved-tenants/107471744",
+"when": "2026-12-27T21:18:52+00:00",
+"desc": "It has sparked calls to simplify the process, especially in extreme circumstances where a crime has been alleged to have occurred.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Heavy rain and strong winds expected from Tropical Low 04U",
+"link": "https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260",
+"when": "2026-12-27T20:42:11+00:00",
+"desc": "While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Concert stampede kills 21 people in Cameroon",
+"link": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+"when": "2026-12-27T20:35:02+00:00",
+"desc": "The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "This remote region's only swimming pool is at threat of closure",
+"link": "https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522",
+"when": "2026-12-27T20:33:41+00:00",
+"desc": "Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot su",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
+"link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+"when": "2026-12-27T20:29:48+00:00",
+"desc": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australia will not 'curl up' as US and China challenge rules, Wong says",
 "link": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158",
 "when": "2026-12-27T20:09:22+00:00",
 "desc": "Foreign Minister Penny Wong says Australia must build international partnerships to protect its interests when powerful nations disregard global rules.",
@@ -56,11 +120,11 @@
 },
 {
 "src": "ABC 新闻",
-"title": "PM avoids Trump blow-up while keeping China steady over 12 tumultuous months",
+"title": "Sleepy Canberra postings suddenly turned urgent as Albanese navigated a world in upheaval",
 "link": "https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724",
 "when": "2026-12-27T19:15:14+00:00",
 "desc": "Global upheaval rattled Australians' sense of security in 2026, but diplomatic efforts could leave the country better placed to face the year ahead.",
-"cat": "中澳"
+"cat": "澳洲"
 },
 {
 "src": "ABC 新闻",
@@ -89,6 +153,14 @@
 {
 "src": "ABC 新闻",
 "title": "Unravelling the demerit points scam promoted by a non-existent British lawyer",
+"link": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
+"when": "2026-12-27T18:52:41+00:00",
+"desc": "A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'This is not me': The deepfake at the centre of a demerit points racket",
 "link": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
 "when": "2026-12-27T18:52:41+00:00",
 "desc": "A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.",
@@ -248,26 +320,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Boomers duo hit the scoreboard in frustrating NBA defeats",
-"link": "https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390",
-"when": "2026-12-27T07:59:30+00:00",
-"desc": "Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
 "title": "Australia stumbles into untimely transition, with NZ poised to profit",
 "link": "https://www.abc.net.au/news/2026-12-27/australia-new-zealand-boxing-day-test-day-two-analysis/107539056",
 "when": "2026-12-27T07:52:18+00:00",
 "desc": "Australia's Test team is officially in transition, and New Zealand's methodical takeover suggests more pain could be ahead.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
-"link": "https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788",
-"when": "2026-12-27T07:39:27+00:00",
-"desc": "A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from ",
 "cat": "澳洲"
 },
 {
@@ -295,14 +351,6 @@
 "cat": "墨尔本"
 },
 {
-"src": "ABC 新闻",
-"title": "Perth AI freeway cameras fine 2,600 drivers in two weeks",
-"link": "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074",
-"when": "2026-12-27T06:13:45+00:00",
-"desc": "New AI cameras along Mitchell Freeway have captured more than 2,600 motorists flouting road rules during the first two weeks of December.",
-"cat": "澳洲"
-},
-{
 "src": "卫报澳洲",
 "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
 "link": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
@@ -312,67 +360,19 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Newcombe says de Minaur can crack world's top four",
-"link": "https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112",
-"when": "2026-12-27T03:50:03+00:00",
-"desc": "Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.",
+"title": "My fiancé's plane vanished when I was pregnant. I never stopped loving him",
+"link": "https://www.abc.net.au/news/2026-12-27/love-story-yvonne-was-pregnant-when-she-lost-her-fiance-philip/107526488",
+"when": "2026-12-26T23:00:00+00:00",
+"desc": "Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her l",
 "cat": "澳洲"
 },
 {
 "src": "ABC 新闻",
-"title": "Bunnings email raises possibility data breach is larger than first thought",
-"link": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
-"when": "2026-12-27T02:36:05+00:00",
-"desc": "Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified ea",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Electrolux says 18,000 customers' credit card details may be stolen",
-"link": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
-"when": "2026-12-27T01:41:29+00:00",
-"desc": "Electrolux Group will begin contacting customers who may have had their credit card details stolen in card-skimming code, which had affected its websites since September.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Nature's air-con and a spiritual guide: Inside the secret life of banyan trees",
-"link": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238",
-"when": "2026-12-27T01:00:35+00:00",
-"desc": "Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Late Carey brilliance keeps Australia in the game at stumps on day two",
-"link": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
-"when": "2026-12-26T22:42:23+00:00",
-"desc": "Alex Carey snaffles another sharp chance while up to the stumps as Australia just about stays in the fight against New Zealand at the MCG.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Mary Fowler and Nathan Cleary announce engagement on social media",
-"link": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
-"when": "2026-12-26T22:08:50+00:00",
-"desc": "Fowler has posted a series of photos to her Instagram, with text that says: \"Hi, this is my fiancé.\"",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Tropical low expected to reach category one off Far North Queensland",
-"link": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712",
-"when": "2026-12-26T22:04:53+00:00",
-"desc": "A tropical low is expected to intensify into a cyclone before making landfall on Monday morning between Cape Melville and Cape Tribulation, bringing damaging winds and heavy rain.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Sydney Hobart Yacht Race leaders bolting for finish",
-"link": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
-"when": "2026-12-26T20:34:58+00:00",
-"desc": "The leading yachts in the Sydney Hobart race are gunning across Bass Strait and headed for Hobart's River Derwent and the run to the finish line.",
-"cat": "澳洲"
+"title": "Catastrophic fire day forecast for two Victorian regions",
+"link": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesday/107538640",
+"when": "2026-12-26T21:25:37+00:00",
+"desc": "Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.",
+"cat": "墨尔本"
 },
 {
 "src": "卫报澳洲",
