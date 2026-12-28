@@ -104,3 +104,17 @@
 - 清单变化：最前面加第 0b 条（补准文字），末尾加第 21 条（不竞价，小改动）。其余顺序不变。
 - 自家数据：近 30 天 541 次浏览、表单和回电询盘 0、在线房源 4 套（data/stats.json 12/21）。真正的缺口是房源和流量，不是功能；本周新增两条都是小改动，不该挤占补房源、发引流帖的时间。
 用量：token 总计 1,902,527（输入 46 / 输出 33,965 / 缓存写 366,105 / 缓存读 1,502,411），折合约 $1.53（按 API 价折算，实际扣订阅额度）
+
+## 2026-12-28（每周需求周报）
+**本周没有新发现。** 圣诞假期这周，能读到的新内容都是上周已用过的数据或旧闻；小红书、知乎、豆瓣、亿忆网、Reddit、Whirlpool 仍没有可引用的近两周公开帖（搜不到、网页读不出或禁止抓取，按规则不登录）。不硬凑。
+
+| 观察 | 证据 | 来源 | 对好租 |
+|---|---|---|---|
+| 墨尔本仍是首都里最松的市场（和上周同一份数据） | SQM：11 月空置率 2.2%、11,653 套；截至 12/12 的 30 天公寓要价 $581/周、连跌三个月；全国空置 49,284 套，一年多 27%，SQM 认为是租客需求变弱、不只是房多了。Cotality：墨尔本租金一年 +3.9%，三个月 +0.2% | [Property Update 12/18](https://propertyupdate.com.au/rental-vacancy-rates/)、[Smart Property Investment 12/16](https://www.smartpropertyinvestment.com.au/investor-strategy/28440-rental-market-shake-up-softer-conditions-leave-50k-homes-vacant)、[PIP 年度回顾 12/19](https://propertyinvestmentprofessionals.com.au/blog/australian-property-market-2026-year-in-10-charts) | 已由第 16、18、19 条覆盖，不加条 |
+| 新政府暂无租房改动 | 截至 12/4 联盟党政府没宣布任何租房法规变化；现有时间表照旧（2027-03-01 节能、2027-06-01 押金直交 RTBA 等） | [Mark Gunther 12/4](https://www.markgunther.com.au/victorian-rental-law-changes-2026/)、[Element Property 11/28](https://www.elementpropertynetwork.com.au/post?post_id=19254) | 不用改 |
+| 假期租客求助渠道变少 | Tenants Victoria 12/22 发“我们放假期间去哪求助”（正文读不出，具体日期待核） | [Tenants Victoria 12/22](https://tenantsvic.org.au/news/where-to-find-help-while-were-closed/) | 只记录 |
+
+- 法规核对：CAV 新规页本周跳维护页，读不到。Mark Gunther（12/4，引 CAV 10/14 和 11/27 页面）称“提前退租赔偿上限、不能因家暴拒租”还没公布生效日期；网站 guide/rental-law-changes.html 已写“同样列在 2027-06-01 一栏……具体以官方公布为准”，说法留有余地，**不需要改正文字**。CAV 页恢复后再核一次。
+- 清单变化：无（goals.md 本周不改）。
+- 自家数据（data/stats.json 12/28）：近 30 天 440 次浏览、询盘 0、在线房源 4 套；近 7 天浏览 127（前 7 天 65）。卡点仍是房源和询盘，不是功能。
+用量：token 总计 1,520,800（输入 32 / 输出 13,915 / 缓存写 159,041 / 缓存读 1,347,812），折合约 $0.98（按 API 价折算，实际扣订阅额度）
