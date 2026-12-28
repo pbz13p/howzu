@@ -41,6 +41,10 @@ ok("找房订阅人数不受 30 天限制、订阅邮件浏览", s.alerts.subscr
 ok("询盘渠道", s.enquiryChannels.length === 2 && s.enquiryChannels.some(([k]) => k === "Google"));
 ok("需求热度：Box Hill 2房 3 条单列，中位数 $650", s.demand60.cells.length === 1 && s.demand60.cells[0].n === 3 && s.demand60.cells[0].budgetMedian === 650);
 ok("需求热度：不足 3 条的并入其它；超 60 天不算", s.demand60.otherN === 2 && s.demand60.total === 5);
+ok("近 7 天：浏览 7（去 404）、询盘 2（电话+回电）、表单 6（不算订阅）", s.last7.views === 7 && s.last7.enquiries === 2 && s.last7.forms === 6, JSON.stringify(s.last7));
+ok("前 7 天（第 8–14 天）为 0，专区近 7 天 2", s.prev7.views === 0 && s.prev7.enquiries === 0 && s.last7.studyAbroad === 2, JSON.stringify(s.prev7));
+const sB = S.summarize({ pv, leads, own, pub, now: now + 7 * 864e5 });
+ok("一周后再算：这些浏览落进前 7 天", sB.last7.views === 0 && sB.prev7.views === 7 && sB.prev7.enquiries === 2, JSON.stringify(sB.prev7));
 const js = JSON.stringify(s);
 ok("输出里没有电话、微信、姓名、原文", !/0412345678|abc123|张三|description|contact/.test(js));
 const md0 = "# x\n\n| 周（周一） | 月访问量（近 30 天浏览） | b |\n|---|---|---|\n| 2026-11-09 | 1 | 2 |\n\n## 其它\n";
@@ -48,5 +52,6 @@ const md1 = S.updateMetrics(md0, s, true), md2 = S.updateMetrics(md1, s, true);
 ok("METRICS 自动段落插在主表前", md1.indexOf("auto-stats:start") < md1.indexOf("| 周（周一）"));
 ok("周一追加一行，重复运行不重复", (md2.match(/（自动） \|/g) || []).length === 1 && md2.split("auto-stats:start").length === 2);
 ok("追加行在主表内", /\| 2026-11-09 \| 1 \| 2 \|\n\| 2026-11-30（自动）/.test(md1));
+ok("自动段落和周表都写近 7 天", /\*\*近 7 天\*\*（对比前 7 天）：浏览 7（0）↑/.test(md1) && /近 7 天浏览 7（前 7 天 0）/.test(md1));
 ok("非周一不追加", !/（自动） \|/.test(S.updateMetrics(md0, s, false)));
 console.log(fail ? `\n${fail} 项失败` : "\n全部通过"); process.exit(fail ? 1 : 0);

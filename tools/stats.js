@@ -36,6 +36,10 @@ function summarize({ pv = [], leads = [], own = [], pub = [], now = Date.now() }
   const demand = [], other = [];
   [...cells].forEach(([k, b]) => { if (b.length >= MIN_CELL) { const [area, room] = k.split("|"); demand.push({ area, room, n: b.length, budgetMedian: median(b.filter(Boolean)) }); } else other.push(...b); });
   demand.sort((a, b) => b.n - a.n);
+  // 近 7 天 vs 前 7 天（第 8–14 天）：30 天滚动窗口看不出这周是涨是跌，这里单独算
+  const t7 = now - 7 * 864e5, t14 = now - 14 * 864e5, inW = (r, a, b) => { const x = Date.parse(r.at); return x >= a && x < b; };
+  const wk = (a, b) => { const v = V.filter(r => inW(r, a, b)); return { views: v.length, entries: v.filter(r => r.ref !== SELF).length, enquiries: Q.filter(r => inW(r, a, b)).length,
+    forms: L30.filter(x => { const c = Date.parse(x.created_at); return c >= a && c < b && x.kind !== "找房订阅"; }).length, studyAbroad: v.filter(isSA).length }; };
   return {
     updated: melDay(now), window: "近 30 天（需求热度近 60 天）",
     views30: V.length, enquiries30: Q.length, conversionPct: V.length ? +(Q.length / V.length * 100).toFixed(1) : 0,
@@ -50,16 +54,19 @@ function summarize({ pv = [], leads = [], own = [], pub = [], now = Date.now() }
       enquiries: Q.filter(isSA).length, inspectRows: byKind["代看房"], channels: top(V.filter(isSA), r => refCh(r.ref)) },
     building: { views: V.filter(isB).length, enquiries: Q.filter(isB).length, subs: E.filter(r => isB(r) && /^alert:sub/.test(r.ev)).length },
     alerts: { subscribers: leads.filter(x => x.kind === "找房订阅" && x.status === "pending").length, views: V.filter(r => /utm_source=alert/.test(r.path || "") || /@alert$/.test(r.ev || "")).length, enquiries: Q.filter(r => /@alert$/.test(r.ev)).length },
+    last7: wk(t7, Infinity), prev7: wk(t14, t7),
     demand60: { total: D60.length, cells: demand, otherN: other.length, budgetMedianAll: median(D60.map(x => x.rent_weekly).filter(Boolean)) },
   };
 }
 
+const arrow = (a, b) => a > b ? "↑" : a < b ? "↓" : "持平";
 const fmtCh = a => a.length ? a.map(([k, n]) => `${k} ${n}`).join("、") : "—";
 function metricsBlock(s) {
   return [
     "<!-- auto-stats:start（tools/stats.js 每天自动写，别手改） -->",
     `## 📊 自动读数（${s.updated}，近 30 天，每天更新）`,
     `- **月访问量** ${s.views30} 次浏览（手机 ${s.mobilePct}%）· **月询盘** ${s.enquiries30} 次（转化 ${s.conversionPct}%）· **在线房源** ${s.liveListings} 套（自管 ${s.liveOwn} + 房东发布 ${s.livePublic}）`,
+    ...(s.last7 ? [`- **近 7 天**（对比前 7 天）：浏览 ${s.last7.views}（${s.prev7.views}）${arrow(s.last7.views, s.prev7.views)} · 进站 ${s.last7.entries}（${s.prev7.entries}）· 询盘 ${s.last7.enquiries}（${s.prev7.enquiries}）· 表单留资 ${s.last7.forms}（${s.prev7.forms}）· 开学季专区 ${s.last7.studyAbroad}（${s.prev7.studyAbroad}）`] : []),
     `- 浏览渠道前三：${fmtCh(s.viewChannels)}；询盘渠道前三：${fmtCh(s.enquiryChannels)}`,
     `- 进站 ${s.entries30} 次（去掉站内跳转；12/4 前的站内跳转仍算在“直接”里，月底才准），进站渠道：${fmtCh(s.entryChannels || [])}`,
     `- 表单留资：${Object.entries(s.forms30).map(([k, n]) => `${k} ${n}`).join("、")}`,
@@ -70,7 +77,7 @@ function metricsBlock(s) {
   ].join("\n");
 }
 function weeklyRow(s) {
-  return `| ${s.updated}（自动） | ${s.views30} | ${s.enquiries30} | ${s.liveListings} 套（自管 ${s.liveOwn} + 房东 ${s.livePublic}） | 待核 | 浏览：${fmtCh(s.viewChannels)} / 询盘：${fmtCh(s.enquiryChannels)} | ${s.forms30["房东托管咨询"]} | 待核 | tools/stats.js 自动读数 |`;
+  return `| ${s.updated}（自动） | ${s.views30} | ${s.enquiries30} | ${s.liveListings} 套（自管 ${s.liveOwn} + 房东 ${s.livePublic}） | 待核 | 浏览：${fmtCh(s.viewChannels)} / 询盘：${fmtCh(s.enquiryChannels)} | ${s.forms30["房东托管咨询"]} | 待核 | tools/stats.js 自动读数${s.last7 ? `；近 7 天浏览 ${s.last7.views}（前 7 天 ${s.prev7.views}）、询盘 ${s.last7.enquiries}` : ""} |`;
 }
 // 把自动段落放到 METRICS.md 第一张表前面；周一在主表末尾追加一行（同一天不重复）
 function updateMetrics(md, s, isMonday) {
