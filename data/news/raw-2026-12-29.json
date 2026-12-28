@@ -1,0 +1,490 @@
+{
+"fetched": "2026-12-28T20:30:11.735124+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 25",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 9",
+"The Conversation: 15",
+"澳联储 RBA: 0",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 失败 HTTPError",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "卫报澳洲",
+"title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+"link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+"when": "2026-12-28T20:02:43+00:00",
+"desc": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news e",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Socceroos door may still be open for Muscat following Popovic exit",
+"link": "https://www.abc.net.au/news/2026-12-29/socceroos-coach-tony-popovic-kevin-muscat/107542058",
+"when": "2026-12-28T20:00:27+00:00",
+"desc": "Football Australia may appoint a short-term Socceroos coach to replace Tony Popovic, allowing Kevin Muscat to potentially take up the role when available.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The South American bug keeping Queensland waterways weed-free",
+"link": "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376",
+"when": "2026-12-28T19:44:48+00:00",
+"desc": "In large water tanks on an empty lot in Brisbane's north, scientists are breeding weevils to keep an invasive weed from spreading.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Students to be taught most subjects in 'lost' Indigenous language",
+"link": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
+"when": "2026-12-28T19:37:54+00:00",
+"desc": "From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Buying a second-hand electric vehicle? Here's what to look for",
+"link": "https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430",
+"when": "2026-12-28T19:18:49+00:00",
+"desc": "Used electric vehicle (EV) sales are accelerating after years in the slow lane. Here's what to consider to avoid buying a lemon.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The invisible threat targeting Britain's critical infrastructure",
+"link": "https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358",
+"when": "2026-12-28T19:15:13+00:00",
+"desc": "Britain is racing to prepare for a growing threat of cyber attacks on its critical infrastructure. Experts warn Australia risks falling behind.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Man charged after body found in freezer",
+"link": "https://www.abc.net.au/news/2026-12-29/man-charged-after-body-found-in-freezer-cooma/107542032",
+"when": "2026-12-28T19:14:28+00:00",
+"desc": "Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The US and Cuba's fraught diplomacy stretches back more than a century",
+"link": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540",
+"when": "2026-12-28T19:05:31+00:00",
+"desc": "From Cuba's War for Independence to Donald Trump's actions, here are some of the defining events in more than a century of relations between Cuba and the US.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The 'fabulous group of women' behind Hobart's Sexual Assault Support Service",
+"link": "https://www.abc.net.au/news/2026-12-29/sexual-assault-support-service-sass-marks-40-years/107527804",
+"when": "2026-12-28T18:58:54+00:00",
+"desc": "Five women spent 10 years lobbying for funding to set up a rape crisis centre in Hobart. It opened in 1986 and has continued to evolve to support victim-survivors and advocate for change.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Aged care residents relocated just before Christmas despite $8m grant",
+"link": "https://www.abc.net.au/news/2026-12-29/charla-lodge-aged-care-residents-moved-before-christmas-sa/107527122",
+"when": "2026-12-28T18:56:51+00:00",
+"desc": "The families of residents at a regional SA aged care facility say it is deteriorating and no work to replace it has begun despite the government providing an $8 million grant two years ago.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "What makes the perfect plane movie?",
+"link": "https://theconversation.com/what-makes-the-perfect-plane-movie-296284",
+"when": "2026-12-28T18:44:45+00:00",
+"desc": "When it comes to picking a plane movie, there are a number of factors to consider.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "‘I’m booorrrred!’ How parents can approach this big feeling during school holidays",
+"link": "https://theconversation.com/im-booorrrred-how-parents-can-approach-this-big-feeling-during-school-holidays-298238",
+"when": "2026-12-28T18:44:27+00:00",
+"desc": "Although boredom can feel unpleasant, it can also prompt kids to look for something that interests them.",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "Trauma can transform some people for the better. But we shouldn’t idealise post-traumatic growth",
+"link": "https://theconversation.com/trauma-can-transform-some-people-for-the-better-but-we-shouldnt-idealise-post-traumatic-growth-297159",
+"when": "2026-12-28T18:42:58+00:00",
+"desc": "Going through something traumatic can shake you to your core, and challenge everything you thought was true. For some people, that opens up new possibilities.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Bots are writing 5-star reviews. Here’s how to spot the fakes",
+"link": "https://theconversation.com/bots-are-writing-5-star-reviews-heres-how-to-spot-the-fakes-297637",
+"when": "2026-12-28T18:42:40+00:00",
+"desc": "Spotting the difference is harder than most of us would like to believe.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "How a word for loneliness became a rallying point for misogyny",
+"link": "https://theconversation.com/how-a-word-for-loneliness-became-a-rallying-point-for-misogyny-297890",
+"when": "2026-12-28T18:42:23+00:00",
+"desc": "‘Incel’ began as a word for people struggling to find intimacy. How did it become associated with online communities that blame women for their rejection?",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "AI reached new heights last year. Here are 4 expert predictions for what will happen in 2027",
+"link": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501",
+"when": "2026-12-28T18:42:07+00:00",
+"desc": "There are two simple steps anyone who uses AI can follow to prepare for what’s to come.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "From hacking scandals to death threats to mathocalypse – a look back at 2026 in AI",
+"link": "https://theconversation.com/from-hacking-scandals-to-death-threats-to-mathocalypse-a-look-back-at-2026-in-ai-297394",
+"when": "2026-12-28T18:41:39+00:00",
+"desc": "This was a whirlwind year for generative AI, to say the least.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Power cut warning as South Australia braces for catastrophic fire day",
+"link": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+"when": "2026-12-28T18:38:07+00:00",
+"desc": "SA Power Networks says it is warning around 75,000 customers about the possibility of \"last resort\" power cuts as the state braces for another day of catastrophic fire danger.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Day 2 of resetting your finances for 2027: Time to slash your bills",
+"link": "https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178",
+"when": "2026-12-28T18:30:00+00:00",
+"desc": "About 18.1 million Australians have set a financial goal for 2027 and the top three answers boil down to the same thing: it's time to find some extra cash, fast.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Snow Patrol had a problem only Kylie Minogue could solve",
+"link": "https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044",
+"when": "2026-12-28T18:30:00+00:00",
+"desc": "Snow Patrol recorded a song they knew wasn't quite finished. There was only one person who could complete it.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Farmers hope AI will be the innovation of their lifetime for saving water",
+"link": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
+"when": "2026-12-28T18:30:00+00:00",
+"desc": "A Victorian nut grower using artificial intelligence to irrigate his trees says the technology could be the next big leap forward in farming productivity, despite a few teething issues.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Fancy yourself an art aficionado? Take our quiz to test yourself",
+"link": "https://www.abc.net.au/news/2026-12-29/quiz-visual-arts-trivia-questions/107523570",
+"when": "2026-12-28T18:30:00+00:00",
+"desc": "How many times did Brett Whiteley win the Archibald Prize? And what was the price tag of Lindy Lee's Ouroboros sculpture? Welcome to the arts quiz.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Victorian bushfire survivors say early preparation key to leaving safely",
+"link": "https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492",
+"when": "2026-12-28T18:21:27+00:00",
+"desc": "Authorities have forecast a catastrophic fire day for Victoria on Tuesday. These Victorians faced bushfires last summer and share what it was like to face fire or leave their properties.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Dry lightning, severe heatwave could bring 'erratic fire conditions' to Tasmania",
+"link": "https://www.abc.net.au/news/2026-12-29/heatwave-and-fire-warnings-tasmania/107540022",
+"when": "2026-12-28T18:20:14+00:00",
+"desc": "Fire crews are bracing for dangerous conditions across Tasmania, with 100km/h winds, dry lightning and a severe heatwave forecast to threaten containment efforts.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Remembering the public figures and celebrities who died in 2026",
+"link": "https://www.abc.net.au/news/2026-12-29/public-figures-celebrities-who-died-2026/107389428",
+"when": "2026-12-28T18:00:00+00:00",
+"desc": "From actors and designers to politicians and broadcasters, these men and women made their mark.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Live: Trump says US 'not finished' in Cuba as UN condemns strikes",
+"link": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+"when": "2026-12-28T17:57:13+00:00",
+"desc": "Cuba's president says Havana has \"neither acquired nor developed offensive weapons to attack US territory\". Follow live.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Live: US 'not finished' in Cuba, says Trump, as UN condemns strikes",
+"link": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+"when": "2026-12-28T17:57:13+00:00",
+"desc": "Cuba's president says Havana has \"neither acquired nor developed offensive weapons to attack US territory\". Follow live.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+"link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+"when": "2026-12-28T16:16:31+00:00",
+"desc": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the d",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
+"link": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960",
+"when": "2026-12-28T15:30:34+00:00",
+"desc": "The US president accuses Cuba of posing a direct threat to the US and claims \"something would have happened\" if he had not authorised a strike on its capital, Havana.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "In remote NT, prepaid electricity plans mean First Nations people are suffering dozens of power outages a year",
+"link": "https://www.theguardian.com/australia-news/2026/dec/29/first-nations-people-suffering-power-outages-remote-nt-ntwnfb",
+"when": "2026-12-28T14:00:24+00:00",
+"desc": "Power can be disconnected over debts as small as $21, leaving people to swelter and food to spoil in 40C heat Get our breaking news email , free app or daily news podcast In some of the hottest and mo",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+"when": "2026-12-28T14:00:23+00:00",
+"desc": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "The year in Australian politics: one moment made sure inflation would drive Labor to distraction",
+"link": "https://www.theguardian.com/australia-news/2026/dec/29/australian-politics-wrapped-inflation-drove-labor-to-distraction",
+"when": "2026-12-28T14:00:22+00:00",
+"desc": "US strikes on Iran in February triggered bruising economic fallout for Anthony Albanese, as One Nation and Coalition end year galvanised by wins in Victoria Get our breaking news email , free app or d",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "Return, regift, resale: what to do with presents you don’t want",
+"link": "https://www.theguardian.com/australia-news/2026/dec/29/return-regift-resale-what-to-do-with-presents-you-dont-want",
+"when": "2026-12-28T14:00:22+00:00",
+"desc": "While getting a refund for unwanted gifts may not always be possible; there are plenty of other options for you, or someone else, to get some value back Have you been given a Christmas present you hav",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
+"link": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
+"when": "2026-12-28T14:00:21+00:00",
+"desc": "Exclusive : Queensland Council of Unions general secretary, Jacqueline King, says state Labor needs ‘renewal’ ahead of 2028 election Get our breaking news email , free app or daily news podcast The he",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Man missing after boat capsizes in Murray River, New South Wales",
+"link": "https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674",
+"when": "2026-12-28T13:01:26+00:00",
+"desc": "A man is missing and three others have been rescued after their boat capsized in the Murray River this evening.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Trump has attacked Cuba – what does this mean for the US and its neighbour?",
+"link": "https://theconversation.com/trump-has-attacked-cuba-what-does-this-mean-for-the-us-and-its-neighbour-299639",
+"when": "2026-12-28T12:47:10+00:00",
+"desc": "Trump says it has launched strikes on a Cuban missiles program. This ramps up the US’ economic attacks on the Caribbean state.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "US launches 'precision strikes' on Cuba in 32-bomb operation",
+"link": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
+"when": "2026-12-28T12:03:56+00:00",
+"desc": "Under the cover of night, US military jets launch \"precision strikes\" on a Havana shipyard Donald Trump says had housed the island's \"offensive drone and missile program\".",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Two dead, two injured after jet ski hits swimmers at Melbourne beach",
+"link": "https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472",
+"when": "2026-12-28T08:15:03+00:00",
+"desc": "Four people were pulled from the water at Altona Beach but a man and girl died at the scene.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
+"link": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822",
+"when": "2026-12-28T08:08:25+00:00",
+"desc": "The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australia's fast bowlers go searching for trademark magic, but come up empty",
+"link": "https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452",
+"when": "2026-12-28T07:50:01+00:00",
+"desc": "With the MCG Test in the balance Australia's fast bowlers went searching for their trademark magic. This time, it was nowhere to be found.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Airnorth cancels multiple flights as engineers take protected action",
+"link": "https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870",
+"when": "2026-12-28T07:46:59+00:00",
+"desc": "Multiple Airnorth flights coming in and out of the Northern Territory have been cancelled today, amid protected industrial action by the company's engineers.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Ousted Bangladesh PM says she was turned back from border crossing",
+"link": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330",
+"when": "2026-12-28T06:32:59+00:00",
+"desc": "Ousted former prime minister Sheikh Hasina says she has been turned back while attempting to enter Bangladesh from India, where she has been living in exile for more than two years.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "David Jones shoppers snap up bargains as several stores open for last time",
+"link": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
+"when": "2026-12-28T05:20:38+00:00",
+"desc": "Affected communities say David Jones stores will be missed, limiting in-store retail experiences and impacting local jobs.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+"link": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
+"when": "2026-12-28T04:26:26+00:00",
+"desc": "Singapore prosecutors charge cloud-computing firm Megaspeed, under investigation on suspicion of helping to smuggle advanced Nvidia chips into China, with two offences.",
+"cat": "中澳"
+},
+{
+"src": "ABC 新闻",
+"title": "Canberra childcare centre 'heartbroken' after fire razes building",
+"link": "https://www.abc.net.au/news/2026-12-28/nans-early-learning-canberra-daycare-suspicious-fire/107540418",
+"when": "2026-12-28T04:16:57+00:00",
+"desc": "Nan's Early Learning Centre says it will rebuild and return to operations as soon as possible, after the site was destroyed by a fire deemed suspicious by authorities.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Scale of Bunnings cyber attack will take a long time to understand, expert warns",
+"link": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
+"when": "2026-12-28T03:24:19+00:00",
+"desc": "It could be some time before the true number of customers affected by a series of high-profile cyber attacks is known, a cybersecurity expert says.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The card or cash dilemma in the cyber attack world",
+"link": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
+"when": "2026-12-28T02:16:35+00:00",
+"desc": "While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Jacinda Ardern chose Sydney over Melbourne because it’s closer to New Zealand and has great beaches",
+"link": "https://www.theguardian.com/world/2026/dec/28/jacinda-ardern-sydney-beaches-over-melbourne-new-zealand",
+"when": "2026-12-28T00:25:56+00:00",
+"desc": "What job does the former PM write on her traveller declaration? ‘If I were to sum it up … I still do work on climate-related issues, violent extremism and terrorism’ Get our breaking news email , free",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "The island that is 'the nearest thing to utopia' is at a turning point",
+"link": "https://www.abc.net.au/news/2026-12-28/tourism-palm-island-walking-tracks-divisive/107382984",
+"when": "2026-12-27T23:37:50+00:00",
+"desc": "Next to a former leper colony on an island that was once home to a punitive government-run reserve, some residents want to open their tropical paradise to tourism. But the locals are divided.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Tribeca Loyal takes out Sydney Hobart Yacht Race Line Honours",
+"link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+"when": "2026-12-27T20:29:48+00:00",
+"desc": "Tribeca Loyal has taken Line Honours glory in the 2026 Sydney Hobart Yacht Race, with InfoTrack unable to close the gap on day three of the race.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'This is not me': The deepfake at the centre of a demerit points racket",
+"link": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
+"when": "2026-12-27T18:52:41+00:00",
+"desc": "A used car dealer in Cairns and a fraudulent demerit point scheme shared the same phone number. Calling it exposed a scam hidden within a tangled web of AI deepfakes.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Negging, peacocking and the pickup artists who helped build the manosphere",
+"link": "https://theconversation.com/negging-peacocking-and-the-pickup-artists-who-helped-build-the-manosphere-297877",
+"when": "2026-12-27T18:43:28+00:00",
+"desc": "In the 2000s, men paid pickup coaches to tell them what to say to women in clubs. This ‘seduction community’ helped lay the groundwork for the manosphere.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "China is leading the way on electric trucks, reducing its reliance on diesel. What can we learn?",
+"link": "https://theconversation.com/china-is-leading-the-way-on-electric-trucks-reducing-its-reliance-on-diesel-what-can-we-learn-293940",
+"when": "2026-12-27T18:43:11+00:00",
+"desc": "Electrifying road freight has long made environmental sense. The Iran war makes the economic case harder to ignore.",
+"cat": "中澳"
+},
+{
+"src": "The Conversation",
+"title": "Women aren’t ‘small men’ and people come in all sizes. So why does medicine use a 70kg male ‘reference body’?",
+"link": "https://theconversation.com/women-arent-small-men-and-people-come-in-all-sizes-so-why-does-medicine-use-a-70kg-male-reference-body-291368",
+"when": "2026-12-27T18:42:52+00:00",
+"desc": "The 70kg ‘reference man’ was created as a convenient scientific tool. But over time, it became health and medical research’s unspoken standard to measure against.",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "Swimming with kids this summer? Five myths around water safety",
+"link": "https://theconversation.com/swimming-with-kids-this-summer-five-myths-around-water-safety-298717",
+"when": "2026-12-27T18:42:31+00:00",
+"desc": "Parents and carers should be extra cautious around water as summer continues to heat up. Here’s what can help.",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "The ugly duckling of renewable energy can generate electricity – and save our beaches",
+"link": "https://theconversation.com/the-ugly-duckling-of-renewable-energy-can-generate-electricity-and-save-our-beaches-296480",
+"when": "2026-12-27T18:42:07+00:00",
+"desc": "Wave-energy converters are huge machines that generate electricity from ocean waves.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Indigenous rangers and scientists have joined forces to care for a vast patch of Sea Country",
+"link": "https://theconversation.com/indigenous-rangers-and-scientists-have-joined-forces-to-care-for-a-vast-patch-of-sea-country-296923",
+"when": "2026-12-27T18:41:48+00:00",
+"desc": "A cross-cultural research project is changing much of what we know about Australia’s understudied blue backyard.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "‘Am I a psychopath? Yes’: Patricia Highsmith toyed with murder in life, but committed it on the page",
+"link": "https://theconversation.com/am-i-a-psychopath-yes-patricia-highsmith-toyed-with-murder-in-life-but-committed-it-on-the-page-295972",
+"when": "2026-12-27T18:41:26+00:00",
+"desc": "Patricia Highsmith’s friends said she was her infamous literary creation, the manipulative Tom Ripley. But her real villainy was more complicated.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
+"link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+"when": "2026-12-27T14:00:56+00:00",
+"desc": "Is a recession on the cards – and where next for house prices? Let’s unpack the big economy questions for the year ahead Get our breaking news email , free app or daily news podcast One year of angst ",
+"cat": "生活"
+}
+]
+}
