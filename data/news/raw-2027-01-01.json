@@ -1,0 +1,434 @@
+{
+"fetched": "2026-12-31T20:30:17.815606+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 25",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 8",
+"The Conversation: 13",
+"澳联储 RBA: 0",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 失败 HTTPError",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "The world welcomes in 2027 with fireworks and celebrations",
+"link": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+"when": "2026-12-31T20:26:05+00:00",
+"desc": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Police generally happy with Victorian New Year's Eve revellers",
+"link": "https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054",
+"when": "2026-12-31T20:08:34+00:00",
+"desc": "A woman was seriously injured by illegal fireworks and police made more than 20 arrests, but crowds were generally well behaved.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "The youth podcast where interviewees range from sports stars to police",
+"link": "https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886",
+"when": "2026-12-31T20:01:49+00:00",
+"desc": "In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
+"link": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
+"when": "2026-12-31T19:50:41+00:00",
+"desc": "Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Post-custody program for women aims to tackle 'dirty little secret'",
+"link": "https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490",
+"when": "2026-12-31T19:26:47+00:00",
+"desc": "Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Base jumper successfully alters will by video day before dying",
+"link": "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140",
+"when": "2026-12-31T19:11:55+00:00",
+"desc": "South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Meet Kelvin – the thousand-kilometre wave you’ve never heard of",
+"link": "https://theconversation.com/meet-kelvin-the-thousand-kilometre-wave-youve-never-heard-of-298362",
+"when": "2026-12-31T19:10:12+00:00",
+"desc": "With one of the strongest El Niños on record expected this summer, Kelvin waves are already making headlines.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Australia’s first bushranger was a Black convict. Why isn’t he part of the legend?",
+"link": "https://theconversation.com/australias-first-bushranger-was-a-black-convict-why-isnt-he-part-of-the-legend-288395",
+"when": "2026-12-31T19:09:51+00:00",
+"desc": "Almost a century before Ned Kelly came John “Black” Caesar. There are two main reasons why the latter’s story isn’t as well known.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Iran 'ready for war' as Trump weighs fresh military action",
+"link": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+"when": "2026-12-31T19:09:38+00:00",
+"desc": "Oil prices rose 6 per cent following news the US president was considering a return to military action.",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "What is time? A philosopher explains",
+"link": "https://theconversation.com/what-is-time-a-philosopher-explains-296145",
+"when": "2026-12-31T19:09:32+00:00",
+"desc": "First, you need to understand how a rock can be a hammer.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "New year, new business? Why 2027’s best opportunity might be saving a local venture",
+"link": "https://theconversation.com/new-year-new-business-why-2027s-best-opportunity-might-be-saving-a-local-venture-298355",
+"when": "2026-12-31T19:09:13+00:00",
+"desc": "With thousands of Kiwi business owners nearing retirement, taking over an established firm could be 2027’s smartest route into entrepreneurship.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "How long will I live, doc? AI may one day tell you",
+"link": "https://theconversation.com/how-long-will-i-live-doc-ai-may-one-day-tell-you-291453",
+"when": "2026-12-31T19:08:52+00:00",
+"desc": "It might sound macabre, but AI might one day tell us when we’ll die.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Cabinet papers 2006: the super tax cuts, migration changes and media shake-ups that shaped the next two decades",
+"link": "https://theconversation.com/cabinet-papers-2006-the-super-tax-cuts-migration-changes-and-media-shake-ups-that-shaped-the-next-two-decades-296047",
+"when": "2026-12-31T19:08:27+00:00",
+"desc": "In 2006, the Howard government made changes to superannuation that Australia is still paying for today.",
+"cat": "移民"
+},
+{
+"src": "卫报澳洲",
+"title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
+"link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+"when": "2026-12-31T19:04:51+00:00",
+"desc": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily ne",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "UK's 'generational' smoking ban amid a raft of new rules to ring in 2027",
+"link": "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486",
+"when": "2026-12-31T18:59:40+00:00",
+"desc": "Countries around the world are introducing a range of new laws from today, from restrictions on social media to a ban on hidden car doorhandles.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Former number one starting quest for career grand slam in Brisbane",
+"link": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
+"when": "2026-12-31T18:45:45+00:00",
+"desc": "Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Welcome to the year 2570! Or is it 2019?",
+"link": "https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276",
+"when": "2026-12-31T18:44:03+00:00",
+"desc": "Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Eisenkot faces first test as anti-Arab protests grip Israel",
+"link": "https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758",
+"when": "2026-12-31T18:42:58+00:00",
+"desc": "Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader",
+"link": "https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742",
+"when": "2026-12-31T18:30:00+00:00",
+"desc": "Mark the new year with a crack at 2027's first Friday news quiz!",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Australia's 'native cat' needs more appreciation — and territory",
+"link": "https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360",
+"when": "2026-12-31T18:30:00+00:00",
+"desc": "Quolls once inhabited large parts of mainland Australia, but many people are unfamiliar with one of our spottiest marsupials. It is one of four under-appreciated Aussie animals we are profiling this m",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Murder file of Melbourne gangland figure released",
+"link": "https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032",
+"when": "2026-12-31T18:18:36+00:00",
+"desc": "Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "Childhood dementia among conditions causing kids to lose skills they once had",
+"link": "https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052",
+"when": "2026-12-31T18:07:26+00:00",
+"desc": "Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Four tips to win a pay rise this year — including using AI to help you",
+"link": "https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476",
+"when": "2026-12-31T18:00:00+00:00",
+"desc": "Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Popovic named coach of South Korean club after Socceroos exit",
+"link": "https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838",
+"when": "2026-12-31T16:43:02+00:00",
+"desc": "Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The 2006 super 'surprise' that shocked the finance minister",
+"link": "https://www.abc.net.au/news/2027-01-01/the-2006-super-surprise-that-shocked-the-finance-minister/107507444",
+"when": "2026-12-31T14:10:15+00:00",
+"desc": "It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Howard cabinet minister Minchin questions 9/11 Pentagon terror attack",
+"link": "https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332",
+"when": "2026-12-31T13:56:57+00:00",
+"desc": "Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the \"alleged\" Flight 77 crash into the Pentagon during ",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Former consul-general and former cabinet minister raises questions over 9/11 Pentagon attack",
+"link": "https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332",
+"when": "2026-12-31T13:56:57+00:00",
+"desc": "Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the \"alleged\" Flight 77 crash into the Pentagon during ",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Challenging states, datacentres and fossil fuel offenders: a year of climate court wins",
+"link": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
+"when": "2026-12-31T13:30:45+00:00",
+"desc": "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels. B",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "How Australia celebrated New Year's Eve and welcomed 2027",
+"link": "https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760",
+"when": "2026-12-31T13:17:55+00:00",
+"desc": "From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+"when": "2026-12-31T13:05:52+00:00",
+"desc": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, say",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+"link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
+"when": "2026-12-31T13:05:51+00:00",
+"desc": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ Cabinet papers: Austr",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+"when": "2026-12-31T13:05:51+00:00",
+"desc": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick ",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
+"when": "2026-12-31T13:05:50+00:00",
+"desc": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying ",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "US rapper Future accused of raping ex-girlfriend",
+"link": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552",
+"when": "2026-12-31T09:14:11+00:00",
+"desc": "US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "At least 65 feared dead after avalanche hits Indian Kashmir valley",
+"link": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
+"when": "2026-12-31T08:38:58+00:00",
+"desc": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Aussie coach addresses Smith's retirement speculation",
+"link": "https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836",
+"when": "2026-12-31T07:33:59+00:00",
+"desc": "Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Tributes for revered restaurateur who gave SA a taste of Vietnam",
+"link": "https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462",
+"when": "2026-12-31T07:09:20+00:00",
+"desc": "A restaurateur who arrived in Australia as a refugee \"with nothing but the clothes on his back\" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his deat",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "CommSec customers have passport details stolen in third-party hack",
+"link": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+"when": "2026-12-31T06:59:53+00:00",
+"desc": "An undisclosed number of Australian CommSec customers have had copies of their passports or photo ID stolen in a cyber attack on a foreign-owned ID verification provider.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "US bans Chinese cars until at least 2042",
+"link": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+"when": "2026-12-31T06:51:37+00:00",
+"desc": "The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.",
+"cat": "中澳"
+},
+{
+"src": "ABC 新闻",
+"title": "Shepparton's push to immortalise hometown hero Jarman Impey",
+"link": "https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172",
+"when": "2026-12-31T03:52:46+00:00",
+"desc": "Before an AFL preliminary final with the Hawthorn Football Club in 2026, and an All-Australian blazer, Jarman Impey was a talented footballer, winning a dual premiership with his boyhood club. Now his",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Epstein report exposes 'societal failures' for not investigating abuse",
+"link": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
+"when": "2026-12-31T02:44:04+00:00",
+"desc": "New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "In these uncertain times it’s easy to forget the good things in life. So I’ve made a list | Emily Mulligan",
+"link": "https://www.theguardian.com/commentisfree/2026/dec/31/list-of-gratitude-good-things-in-life-comment",
+"when": "2026-12-31T00:00:35+00:00",
+"desc": "Christmas mangoes, quokkas, Tasmania! The headlines may be grim but Australia is full of good things. Read on to discover my listicle of gratitude Get our weekend culture and lifestyle email There’s a",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "How creators build fantasy worlds that feel as real as our own",
+"link": "https://theconversation.com/how-creators-build-fantasy-worlds-that-feel-as-real-as-our-own-296591",
+"when": "2026-12-30T18:40:20+00:00",
+"desc": "Author J.R.R. Tolkien described fantasy storytelling as the most ‘potent’ form of art, as it makes us look differently at our own world.",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "Shared paths can get busy in summer. How cyclists and pedestrians can safely co-exist",
+"link": "https://theconversation.com/shared-paths-can-get-busy-in-summer-how-cyclists-and-pedestrians-can-safely-co-exist-296827",
+"when": "2026-12-30T18:40:01+00:00",
+"desc": "They’re an increasingly common part of Australia’s active transport system. But with fewer laws and regulations, it’s important to follow key rules and etiquette.",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "When should you ring your bike bell?",
+"link": "https://theconversation.com/when-should-you-ring-your-bike-bell-294481",
+"when": "2026-12-30T18:39:33+00:00",
+"desc": "In Australia, it’s illegal to ride a bike without a bell, horn or similar warning device. Here’s when to use it.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Australia’s forgotten Jewish pearl traders who helped transform a dusty colonial outpost into a boomtown",
+"link": "https://theconversation.com/australias-forgotten-jewish-pearl-traders-who-helped-transform-a-dusty-colonial-outpost-into-a-boomtown-297743",
+"when": "2026-12-30T18:39:15+00:00",
+"desc": "New research on Broome’s pearl industry offers a different perspective on Jewish migration, as well as Australia’s role in the global gem trade.",
+"cat": "地产"
+},
+{
+"src": "The Conversation",
+"title": "Want to improve your political knowledge in 2027? Here’s what to read, watch and listen to",
+"link": "https://theconversation.com/want-to-improve-your-political-knowledge-in-2027-heres-what-to-read-watch-and-listen-to-291666",
+"when": "2026-12-30T18:38:58+00:00",
+"desc": "Politics can be alienating, but sometimes all you need is the right entertainment to help you make sense of it. Five experts give their recommendations.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "When it comes to AI in health care, some say the future looks utopian. Others see a darker world",
+"link": "https://theconversation.com/when-it-comes-to-ai-in-health-care-some-say-the-future-looks-utopian-others-see-a-darker-world-291288",
+"when": "2026-12-30T18:38:33+00:00",
+"desc": "Health AI risks making corporations and entrepeneurs rich, and excluding people who need the most support. Is there a middle ground?",
+"cat": "生活"
+},
+{
+"src": "The Conversation",
+"title": "How AI fake news can shape our health system – if we let it",
+"link": "https://theconversation.com/how-ai-fake-news-can-shape-our-health-system-if-we-let-it-291661",
+"when": "2026-12-30T18:38:18+00:00",
+"desc": "What happens when misinformation taints AI in our clinics, hospitals and medical training?",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Older people sharper than their parents with 'aging postponed by a decade'",
+"link": "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056",
+"when": "2026-12-30T18:00:00+00:00",
+"desc": "A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "Child abuse victim-survivors 'appalled' after religious group granted $6m",
+"link": "https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608",
+"when": "2026-12-30T18:00:00+00:00",
+"desc": "Child sexual abuse survivors have been left \"appalled\" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+"link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+"when": "2026-12-30T14:00:25+00:00",
+"desc": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts s",
+"cat": "澳洲"
+}
+]
+}
