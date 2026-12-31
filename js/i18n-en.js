@@ -27,7 +27,7 @@ window.HOWZU_EN = {
 "{n} 车位": "{n} car", "车位": "Car spaces", "有空调": "Air con", "有车位": "Car space", "无车位": "No car space", "🚗 无车位": "🚗 No car space", "🚗 双车库": "🚗 Double garage",
 "一房一卫公寓": "1-bed 1-bath apartment", "两房一卫公寓": "2-bed 1-bath apartment", "两房两卫公寓": "2-bed 2-bath apartment", "三房两卫公寓": "3-bed 2-bath apartment", "两房一卫高层公寓": "2-bed 1-bath high-rise apartment",
 "{n} 层一房一卫高层公寓": "Level {n} 1-bed 1-bath high-rise apartment", "{n} 层一房一卫+书房": "Level {n} 1-bed + study", "开间": "Studio",
-"{n} 个": "{n}", "{n} 个月": "{n} months", "{n} 个月内": "within {n} months", "{n}–{n} 个月": "{n}–{n} months", "{n} 周": "{n} weeks", "{n} 套": "{n} listings", "套在租房源": "rentals available", "{n} 层": "Level {n}", "{n} 层以上": "Level {n}+", "{n}–{n} 层": "Levels {n}–{n}",
+"{n} 个": "{n}", "{n} 个月": "{n} months", "{n} 个月内": "within {n} months", "{n}–{n} 个月": "{n}–{n} months", "{n}–{n} 个月后": "in {n}–{n} months", "半年后": "in about 6 months", "1 个月内": "within 1 month", "{n} 周": "{n} weeks", "{n} 套": "{n} listings", "套在租房源": "rentals available", "{n} 层": "Level {n}", "{n} 层以上": "Level {n}+", "{n}–{n} 层": "Levels {n}–{n}",
 "{n} 以上": "{n}+", "{n} 以下": "under {n}", "{n} 年 {n} 月": "{n}/{n}", "{n} 年 {n} 月入住": "Available {n}/{n}", "{n} 年年中": "mid-{n}", "{n} 公里": "{n} km", "{n} 年 / 年": "{n} / year",
 "马上": "Now", "马上入住": "Available now", "可马上入住": "Available now", "尽快": "ASAP", "🔑 尽快": "🔑 ASAP", "两周内": "Within 2 weeks", "选日期": "Pick a date", "稍后入住": "Later", "越快越好": "ASAP",
 "现租约到 {n} 年 {n} 月": "Leased until {n}/{n}", "已租出": "Leased", "已租出 {n} 套 · 我们管理的同类房源": "{n} similar homes we manage are leased",

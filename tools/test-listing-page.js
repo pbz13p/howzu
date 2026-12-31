@@ -65,6 +65,12 @@ console.log(fail ? `listing-page：${fail} 项失败` : "listing-page：全部�
     const h = fs.readFileSync(path.join(gd, f), "utf8");
     ok(`文章 ${f}：栏目页有入口、有来源、有免责声明、有 og 卡片`, idx.includes(`/guide/${f}"`) && h.includes("官方来源") && /不构成/.test(h) && h.includes(`og:url" content="https://howzu.com.au/guide/${f}"`));
   } }
+// 留需求表单的“入住时间”选项不能写死年月（12/31 修：首页写死“2027 年 1 月 / 2027 年年中”，过了就过时）
+{ const fs = require("fs"), path = require("path");
+  for (const f of ["index.html", "rentals.html"]) {
+    const h = fs.readFileSync(path.join(__dirname, "..", f), "utf8");
+    ok(`${f}：入住时间选项用相对时间，不写死年月`, !/<option[^>]*>\s*20\d\d ?年/.test(h) && !/data-v="20\d\d ?年/.test(h));
+  } }
 // 列表“地图看房”：有开关和地图容器；状态变量要在 render 之前声明（否则首屏渲染报错）
 { const r = require("fs").readFileSync(require("path").join(__dirname, "..", "rentals.html"), "utf8");
   ok("留需求表单：入住时间用点选（不用打字）并随提交带上，区域有常用建议", r.includes('id="lWhen"') && /class="seg" id="lWhen"/.test(r) && r.includes('f.when=w?w.dataset.v:""') && r.includes('list="lAreas"'));
