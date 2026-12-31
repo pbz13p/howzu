@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 439,
+ "views30": 417,
  "enquiries30": 0,
  "conversionPct": 0,
  "mobilePct": 77,
  "viewChannels": [
   [
    "直接",
-   370
+   353
   ],
   [
    "站内跳转",
@@ -16,18 +16,18 @@
   ],
   [
    "Google",
-   20
+   19
   ]
  ],
- "entries30": 410,
+ "entries30": 388,
  "entryChannels": [
   [
    "直接",
-   370
+   353
   ],
   [
    "Google",
-   20
+   19
   ],
   [
    "微信",
@@ -35,11 +35,11 @@
   ],
   [
    "Facebook",
-   5
+   4
   ],
   [
    "其它搜索",
-   4
+   1
   ]
  ],
  "enquiryChannels": [],
@@ -87,15 +87,15 @@
   "enquiries": 0
  },
  "last7": {
-  "views": 133,
-  "entries": 130,
+  "views": 116,
+  "entries": 113,
   "enquiries": 0,
   "forms": 0,
   "studyAbroad": 4
  },
  "prev7": {
-  "views": 69,
-  "entries": 53,
+  "views": 83,
+  "entries": 67,
   "enquiries": 0,
   "forms": 0,
   "studyAbroad": 3
