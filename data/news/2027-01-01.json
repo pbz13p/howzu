@@ -1,0 +1,278 @@
+{
+"date": "2027-01-01",
+"items": [
+{
+"cat": "墨尔本",
+"t": "维州警方：跨年夜狂欢人群整体守规矩",
+"s": "警方表示今年维州跨年夜总体秩序良好，对大多数参与庆祝的市民表现满意。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054"
+},
+{
+"cat": "墨尔本",
+"t": "墨尔本黑帮人物 Michele Scriva 谋杀案档案公开",
+"s": "一份涉及墨尔本黑帮人物 Michele Scriva 的历史谋杀案档案近日对外公开。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032"
+},
+{
+"cat": "墨尔本",
+"t": "维州撤销 2027 年起的燃气禁令",
+"s": "原定 1 月 1 日起禁止新接燃气、旧燃气热水器须换电的规定被撤销，商业场所也可继续用气；新房燃气禁令将另以规划修订取消。",
+"src": "ESG News",
+"link": "https://esgnews.com/victoria-gas-ban-revoked-2027/"
+},
+{
+"cat": "墨尔本",
+"t": "元旦墨尔本哪些地方开门：维多利亚市场今天休市",
+"s": "1 月 1 日是维州公众假期，超市和多数商场照常营业，维多利亚女王市场休市、1 月 2 日重开；NGV 美术馆开放并免费入场。",
+"src": "MELB NOTE",
+"link": "https://melbnote.com/whats-open-new-years-day-melbourne-2027/"
+},
+{
+"cat": "墨尔本",
+"t": "2006 年内阁文件：墨尔本英联邦运动会期间军方获准击落被劫飞机",
+"s": "新解密的 2006 年内阁文件显示，墨尔本举办英联邦运动会时，澳洲军方曾获授权在必要时击落被劫持的飞机。",
+"src": "卫报澳洲",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal"
+},
+{
+"cat": "墨尔本",
+"t": "BBL：斯托克斯发挥出色，阿德莱德队大胜墨尔本明星队",
+"s": "跨年夜比赛中阿德莱德前锋队击败墨尔本明星队，登上大狂欢联赛积分榜首位。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078"
+},
+{
+"cat": "墨尔本",
+"t": "维州 Shepparton 想为家乡 AFL 球星 Jarman Impey 立纪念",
+"s": "Shepparton 当地正推动以某种方式纪念出身本地的 AFL 球员 Jarman Impey。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172"
+},
+{
+"cat": "地产",
+"t": "2026 年收官：五大首府房价较 4 月高点跌 12.2%，墨尔本跌 9.7%",
+"s": "据 Cotality 数据，悉尼和布里斯班跌幅超过 13%，墨尔本跌幅追平历史最大纪录；12 月季度五城合计跌 5.6%。",
+"src": "MacroBusiness",
+"link": "https://www.macrobusiness.com.au/2026/12/australian-housing-ends-2026-deep-underwater/"
+},
+{
+"cat": "地产",
+"t": "2027 年何时降息？四大行预测在 5 月到 8 月之间",
+"s": "利率目前为 4.85%，下次议息是 2 月 9 日；NAB 预计 5 月首降，ANZ 预计 6 月，联邦银行和西太预计 8 月。",
+"src": "Mortgage Professional Australia",
+"link": "https://www.mpamag.com/au/news/general/whats-in-store-for-the-cash-rate-in-2027/601770"
+},
+{
+"cat": "地产",
+"t": "央行：通胀 2027 年大部分时间仍高于 3%",
+"s": "储备银行 12 月维持利率不变，并表示金融条件需保持偏紧，预计通胀到 2027 年底才回到 2%–3% 目标区间。",
+"src": "Finimize",
+"link": "https://finimize.com/content/rba-held-rates-at-485-and-kept-the-pressure-on"
+},
+{
+"cat": "地产",
+"t": "全国空置率升至 2.5%，租金年涨幅放缓到 4.7%",
+"s": "Cotality 12 月报告显示，11 月全国房价单月跌 1.7%；墨尔本当月跌 0.9%，成交量同比少约三成。",
+"src": "PropertyUpdate",
+"link": "https://propertyupdate.com.au/national-housing-market-update-australia/"
+},
+{
+"cat": "地产",
+"t": "墨尔本独立屋中位价约 101 万，要价租金创 600 澳元/周新高",
+"s": "引用 Domain 9 月季度数据：墨尔本独立屋中位价季跌 3.3%，公寓中位价约 56 万；12 月季度报告将于 1 月发布。",
+"src": "Stupiddope",
+"link": "https://stupiddope.com/2026/12/melbourne-house-prices-in-2027-the-capital-city-median-that-slipped-back-toward-a1-million/"
+},
+{
+"cat": "地产",
+"t": "2027 年值得关注的墨尔本 5 个区",
+"s": "投资者观点文章点名 Sunshine、Frankston、Dandenong 等区，并列出各区中位价和毛租金回报率。",
+"src": "Savings.com.au",
+"link": "https://www.savings.com.au/news/melbourne-suburbs-to-watch-in-2027"
+},
+{
+"cat": "地产",
+"t": "7 月 1 日起负扣税只限新建住宅",
+"s": "按 SBS 汇总，2026 年 5 月 12 日之后购入的非新建投资房将不能负扣税，此前持有的不受影响。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "地产",
+"t": "资本利得税 50% 折扣将改为按通胀调整",
+"s": "同样从 2027 年 7 月 1 日起实施，只针对此后产生的增值；投资新建住宅可在新旧两种方式中选择。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "地产",
+"t": "维州租房提醒：房东扣押金须先给租客证据",
+"s": "自 2026 年 10 月 13 日起，退租时房东或中介申请押金前，必须提供发票、报价或照片等证明材料。",
+"src": "维州消费者事务局",
+"link": "https://www.consumer.vic.gov.au/latest-news/no-more-unsupported-bond-claims-under-new-rental-reforms"
+},
+{
+"cat": "移民",
+"t": "澳洲净移民降至疫情以来最低",
+"s": "ABS 数据显示，6 月季度净海外移民约 4.5 万，年度为 28.6 万，连续第三年下降，主要因留学生减少。",
+"src": "InDaily",
+"link": "https://www.indailysa.com.au/news/just-in/2026/12/17/net-migration-falls-to-lowest-level-since-pandemic"
+},
+{
+"cat": "移民",
+"t": "打工度假二签：所需工作天数从 88 天增至 120 天",
+"s": "3 月 1 日起实施，2 月 28 日前递交的仍按旧规则；二签、三签还需先获邀请，首轮邀请预计 1 月中旬。",
+"src": "VisaEnvoy",
+"link": "https://visaenvoy.com/upcoming-immigration-changes-2027/"
+},
+{
+"cat": "移民",
+"t": "2027 年留学生新生名额定为 29.5 万，与去年持平",
+"s": "另据介绍，政府 2027–28 年度净移民目标为 22.5 万，低于本年度的 24.5 万。",
+"src": "VisaEnvoy",
+"link": "https://visaenvoy.com/upcoming-immigration-changes-2027/"
+},
+{
+"cat": "移民",
+"t": "技术移民新打分表 7 月 1 日起适用",
+"s": "189、190、491 签证 7 月 1 日及之后递交的申请按新打分表计算，及格线尚未正式确定。",
+"src": "VisaEnvoy",
+"link": "https://visaenvoy.com/upcoming-immigration-changes-2027/"
+},
+{
+"cat": "移民",
+"t": "7 月起留学生换学校一般须重新申请签证",
+"s": "SBS 汇总的 2027 年变化之一：换院校以及跨学历层次转读的规定收紧。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "移民",
+"t": "多数留学生和毕业生签证持有人将不能再带家属",
+"s": "这是联邦政府 2027 年移民政策调整的一部分，具体生效时间以官方公布为准。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "中澳",
+"t": "462 打工度假签证：中国申请人抽签方式 4 月 30 日结束",
+"s": "中国、印度、越南三国的 462 签证抽签选拔将于 2027 年 4 月 30 日结束，后续安排待公布。",
+"src": "VisaEnvoy",
+"link": "https://visaenvoy.com/upcoming-immigration-changes-2027/"
+},
+{
+"cat": "中澳",
+"t": "美国立法禁止中国汽车至少到 2042 年",
+"s": "美国总统签署法律，在美国禁止中国品牌汽车，期限至少到 2042 年。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260"
+},
+{
+"cat": "生活",
+"t": "1 月 1 日起 PBS 药费封顶冻结",
+"s": "普通患者每张处方最多 25 澳元、优惠卡持有人 7.70 澳元，冻结到本个十年结束。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "生活",
+"t": "1 月 1 日起 Centrelink 福利上调 3.9%",
+"s": "按指数调整，青年津贴和照护津贴等每两周金额相应增加。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "生活",
+"t": "免费 TAFE 转为长期政策",
+"s": "1 月 1 日起免费 TAFE 永久化，每年至少提供 10 万个免学费名额。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "生活",
+"t": "打工族退税：7 月起新增 250 澳元抵扣",
+"s": "报税时可获得 250 澳元的工作者税收抵扣，相当于免税额度提高约 1800 澳元。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "生活",
+"t": "工作相关开支可直接抵扣 1000 澳元",
+"s": "取代原来不需收据的 300 澳元抵扣，从 2026–27 财年起适用。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "生活",
+"t": "1 月 1 日起政治捐款披露门槛降至 5000 澳元",
+"s": "原门槛为 17,300 澳元，同时加快竞选报告并设捐款和开支上限。",
+"src": "SBS",
+"link": "https://www.sbs.com.au/news/article/what-changes-in-australia-in-2027/wel2r2di5"
+},
+{
+"cat": "生活",
+"t": "CommSec 部分客户护照信息因第三方被黑泄露",
+"s": "联邦银行旗下券商 CommSec 表示，一家第三方服务商遭网络攻击，导致部分客户护照资料被盗。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
+},
+{
+"cat": "生活",
+"t": "新年想加薪？四个建议，包括用 AI 帮忙",
+"s": "文章给出 2027 年争取加薪的四条实用建议。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476"
+},
+{
+"cat": "生活",
+"t": "澳洲各地如何迎接 2027 年",
+"s": "各首府跨年夜烟花和庆祝活动回顾。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760"
+},
+{
+"cat": "生活",
+"t": "悉尼跨年冒雨观烟花，一名警察被非法烟花击中",
+"s": "大批市民冒雨到悉尼港迎新年，期间一名警员被非法燃放的烟花击中。",
+"src": "卫报澳洲",
+"link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks"
+},
+{
+"cat": "生活",
+"t": "儿童痴呆症：一些病会让孩子失去已学会的能力",
+"s": "报道关注儿童痴呆症等罕见病，患儿会逐渐丧失原本掌握的技能。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052"
+},
+{
+"cat": "生活",
+"t": "澳洲本土“袋鼬”需要更多关注和栖息地",
+"s": "科普文章介绍澳洲本土有袋动物袋鼬（quoll）及其保护现状。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360"
+},
+{
+"cat": "生活",
+"t": "认识 Kelvin：一种长达上千公里的海洋波",
+"s": "科普文章介绍鲜为人知的开尔文波及其对海洋和天气的影响。",
+"src": "The Conversation",
+"link": "https://theconversation.com/meet-kelvin-the-thousand-kilometre-wave-youve-never-heard-of-298362"
+},
+{
+"cat": "生活",
+"t": "新年创业新思路：接手一家本地老店",
+"s": "文章认为 2027 年值得考虑的商业机会之一，是接手并挽救本地现有的小生意。",
+"src": "The Conversation",
+"link": "https://theconversation.com/new-year-new-business-why-2027s-best-opportunity-might-be-saving-a-local-venture-298355"
+},
+{
+"cat": "生活",
+"t": "印控克什米尔雪崩，至少 65 人恐遇难",
+"s": "一场雪崩袭击克什米尔山谷，多人被埋，救援仍在进行。",
+"src": "ABC 新闻",
+"link": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"
+}
+]
+}
