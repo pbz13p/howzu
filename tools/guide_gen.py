@@ -17,7 +17,7 @@ def build(a):
     sums="".join(f"<li>{s}</li>" for s in a["sum"])
     # 房东卡片“我的房能租多少？”（js/landlord-card.js）：传 ll=区名 时加上
     ll = f'<div id="llCard" data-suburb="{a["ll"]}"></div>\n' if a.get("ll") else ""
-    llj = '<script src="/js/owner-lead.js?v=20261113"></script><script src="/js/landlord-card.js?v=20261116" defer></script>' if a.get("ll") else ""
+    llj = '<script src="/js/owner-lead.js?v=20261113"></script><script src="/js/landlord-card.js?v=20270101" defer></script>' if a.get("ll") else ""
     out=f'''<!DOCTYPE html>
 <html lang="zh-CN">
 <head>

@@ -1,6 +1,20 @@
 // 房东卡片“我是房东：我的房能租多少？”：选区和房型 → 显示政府公开的周租中位数 → 一键免费上架（预填 post.html）或留联系方式找托管。
 // 数据只用 data/rent_check.json（DFFH 租金报告，CC BY 4.0），只有中位数，不编区间。放在页面里：<div id="llCard" data-suburb="Box Hill"></div>
+// 区名 → DFFH 统计区下标（纯函数，tools/test-landlord-card.js 测）。
+// 1) 统计区名或所含区名完全一样；2) 常用叫法（Melbourne CBD / CBD / Melbourne = 统计区里的 MELBOURNE）；
+// 3) 去掉 East/West/North/South 再找（Caulfield East → Caulfield）。都找不到返回 -1（页面默认选 CBD 并提示换区），
+// 以前找不到就落到第 0 个（Albert Park），CBD、Caulfield East、Point Cook 区域页的卡片显示的是 Albert Park 的租金。
+function howzuLLFind(G, want) {
+  const w = String(want || "").trim().toLowerCase(); if (!w) return -1;
+  const hit = x => G.findIndex(g => g.name.toLowerCase() === x || (g.suburbs || []).some(s => s.toLowerCase() === x));
+  let i = hit(w); if (i >= 0) return i;
+  if (/^(melbourne cbd|cbd|melbourne|melbourne city)$/.test(w)) { i = hit("melbourne"); if (i >= 0) return i; }
+  const base = w.replace(/\s+(east|west|north|south)$/, "");
+  return base !== w ? hit(base) : -1;
+}
+if (typeof module !== "undefined") module.exports = { find: howzuLLFind };
 (function () {
+  if (typeof document === "undefined") return;
   const el = document.getElementById("llCard"); if (!el) return;
   const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const TYPES = [["2 bedroom flat", "2 房公寓", 2, "公寓"], ["1 bedroom flat", "1 房公寓", 1, "公寓"], ["3 bedroom flat", "3 房公寓", 3, "公寓"], ["2 bedroom house", "2 房独立屋", 2, "独立屋"], ["3 bedroom house", "3 房独立屋", 3, "独立屋"], ["4 bedroom house", "4 房独立屋", 4, "独立屋"]];
@@ -14,12 +28,12 @@
   fetch("/data/rent_check.json").then(r => r.json()).then(D => {
     const G = D.groups.slice().sort((a, b) => a.name.localeCompare(b.name));
     const want = (el.dataset.suburb || "").toLowerCase();
-    let gi = Math.max(0, G.findIndex(g => g.name.toLowerCase() === want || (g.suburbs || []).some(s => s.toLowerCase() === want)));
-    if (!want) gi = Math.max(0, G.findIndex(g => g.name === "Melbourne"));
+    const found = howzuLLFind(G, want), cbd = Math.max(0, howzuLLFind(G, "melbourne"));
+    const gi = found >= 0 ? found : cbd, miss = want && found < 0 ? el.dataset.suburb : "";
     el.innerHTML = `<h3>🔑 我是房东：我的房能租多少？</h3>
       <div class="g2"><select id="llS" aria-label="区">${G.map((g, i) => `<option value="${i}"${i === gi ? " selected" : ""}>${esc(g.name)}</option>`).join("")}</select>
       <select id="llT" aria-label="房型">${TYPES.map((t, i) => `<option value="${i}">${t[1]}</option>`).join("")}</select></div>
-      <div id="llR"></div>
+      ${miss ? `<div class="m" id="llMiss">政府数据里没有 ${esc(miss)} 单独的统计，请在上面选最近的区。</div>` : ""}<div id="llR"></div>
       <div class="b"><a class="p" id="llPost" href="/post.html">免费上架到好租</a><button class="s" id="llMg" type="button">想找人托管</button></div>
       <form id="llF" hidden style="margin-top:10px"><input name="contact" placeholder="微信号或手机" autocomplete="tel" required><input name="website" tabindex="-1" autocomplete="off" style="display:none"><button class="p" style="width:100%;padding:12px;border:0;border-radius:10px;font:600 15px inherit;font-family:inherit">提交，我们联系你</button><div class="m" id="llM"></div></form>`;
     const S = el.querySelector("#llS"), T = el.querySelector("#llT");
