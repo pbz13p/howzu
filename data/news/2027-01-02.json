@@ -1,0 +1,278 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "cat": "墨尔本",
+   "t": "今天起墨尔本公交每日封顶票价上调",
+   "s": "半价优惠 1 月 1 日结束，成人每日封顶工作日调到 11.60 澳元、周末和公众假期 8.40 澳元。",
+   "src": "Travel and Tour World",
+   "link": "https://www.travelandtourworld.com/news/article/australia-announces-higher-daily-fare-caps-for-melbourne-commuters-in-2027/"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "大洋路元旦车祸：一死三重伤",
+   "s": "元旦下午一辆轿车与卡车在大洋路相撞，造成一人死亡、三人重伤。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "维州警方将调查霍桑球员 Jarman Impey 墨累河身亡事件",
+   "s": "这名 31 岁的 AFL 球员周一在 Moama 附近墨累河翻船身亡，维州警方牵头调查。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "卡尔顿传奇球员 Rod Ashman 去世，终年 72 岁",
+   "s": "这位曾两夺 AFL 总冠军的卡尔顿名将于元旦传出去世消息。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "墨尔本 1 月活动汇总：澳网 10 日开打",
+   "s": "澳网 1 月 10 日至 31 日举行，Midsumma 艺术节 1 月 17 日开幕，月内全市和维州地区有 140 多项活动。",
+   "src": "Melbourning",
+   "link": "https://www.melbourning.com.au/2026/12/31/massive-list-of-whats-on-in-melbourne-and-regional-victoria-in-january-2027-140-activities-and-events/"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "Footscray 一家老酒吧，每周二唱起格鲁吉亚民歌",
+   "s": "墨尔本西区一间工人酒吧每周举办格鲁吉亚合唱，不少本地人借此放松身心。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052"
+  },
+  {
+   "cat": "墨尔本",
+   "t": "全澳老戏院、电影院的前世今生",
+   "s": "一些至今仍在营业的文物级戏院，过去曾是市场、马戏场或办公楼，躲过了拆楼潮。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534"
+  },
+  {
+   "cat": "地产",
+   "t": "维州新政府房产政策进展：多数仍停留在承诺阶段",
+   "s": "联盟党政府上任后已撤销燃气禁令，首置印花税和土地税等改动目前仍是竞选承诺，尚未立法。",
+   "src": "PremiumRea",
+   "link": "https://premiumrea.com.au/blog/victoria-new-government-property-policy-tracker"
+  },
+  {
+   "cat": "地产",
+   "t": "首置印花税：新政府承诺 7 月起免税门槛提到 70 万",
+   "s": "按竞选方案，首置免印花税门槛 2027-28 年为 70 万澳元，逐年升到 100 万，同时取消 1 万澳元首置补贴。",
+   "src": "Solomon Bloom",
+   "link": "https://solomonbloom.com/insights/victoria-new-government-property-policies-2026"
+  },
+  {
+   "cat": "地产",
+   "t": "土地税起征点拟从 5 万提高到 10 万澳元",
+   "s": "竞选方案计划 2027 年 7 月 1 日起把土地税起征点提到 10 万澳元，之后每年加 5 万，到 2031 年达 30 万。",
+   "src": "Solomon Bloom",
+   "link": "https://solomonbloom.com/insights/victoria-new-government-property-policies-2026"
+  },
+  {
+   "cat": "地产",
+   "t": "维州议会收到法案：拟恢复消防物业税",
+   "s": "12 月 21 日提交的法案拟从 2027-28 年起以原消防物业税取代紧急服务税，尚未通过，今明两年的税单照常要交。",
+   "src": "PremiumRea",
+   "link": "https://premiumrea.com.au/blog/victoria-new-government-property-policy-tracker"
+  },
+  {
+   "cat": "地产",
+   "t": "出租房能效新规 3 月 1 日生效",
+   "s": "按现行法律，出租房里坏掉的燃气暖气和热水器须换成电器；新政府承诺放宽，但还没看到法案。",
+   "src": "PremiumRea",
+   "link": "https://premiumrea.com.au/blog/victoria-new-government-property-policy-tracker"
+  },
+  {
+   "cat": "地产",
+   "t": "房东提醒：空置住宅土地税申报 2 月 15 日截止",
+   "s": "空置住宅土地税仍然有效，相关通知须在 2027 年 2 月 15 日前提交。",
+   "src": "PremiumRea",
+   "link": "https://premiumrea.com.au/blog/victoria-new-government-property-policy-tracker"
+  },
+  {
+   "cat": "地产",
+   "t": "楼花印花税优惠：合同须在 4 月 21 日前签",
+   "s": "现行楼花（off-the-plan）印花税减免只适用于 2027 年 4 月 21 日前签约的合同，新政府尚未表态是否延长。",
+   "src": "PremiumRea",
+   "link": "https://premiumrea.com.au/blog/victoria-new-government-property-policy-tracker"
+  },
+  {
+   "cat": "地产",
+   "t": "短租税拟分步取消",
+   "s": "新政府方案计划把 7.5% 的短租住宿税在 2028-29 年降到 5%，2030-31 年起取消。",
+   "src": "Solomon Bloom",
+   "link": "https://solomonbloom.com/insights/victoria-new-government-property-policies-2026"
+  },
+  {
+   "cat": "地产",
+   "t": "AMP 预测房价从高点跌 18%，墨尔本约跌 14%",
+   "s": "AMP 把全国房价高点到低点的跌幅预测从 15% 调到 18%；另有预测称墨尔本到 2027 年底较高点跌约 13.9%。",
+   "src": "World Today News",
+   "link": "https://www.world-today-news.com/australian-house-prices-expected-fall-through-2027-recovery-takes/"
+  },
+  {
+   "cat": "地产",
+   "t": "11 月全国房价跌 1.7%，比 4 月高点低 8.5%",
+   "s": "Cotality 数据显示 11 月房价继续下跌，现金利率在今年五次加息后维持 4.85%。",
+   "src": "Rockwell Financial",
+   "link": "https://rockwellfinancial.com.au/house-prices-falling-australia-december-2026/"
+  },
+  {
+   "cat": "移民",
+   "t": "留学生签证费一年内连涨：申请费 2500，境内再加 1500",
+   "s": "学生签证申请费去年 7 月起涨到 2500 澳元，11 月 28 日起境内递交部分签证另收 1500 澳元。",
+   "src": "The PIE News",
+   "link": "https://thepienews.com/the-year-in-review-the-stories-that-shaped-international-education-in-australia-in-2026/"
+  },
+  {
+   "cat": "移民",
+   "t": "访客签证新规：新申请一律附加“不得续留”条件",
+   "s": "自 2026 年 11 月 28 日起，新递交的访客签证都会带 8503 条件，持签者一般不能在境内转其他签证。",
+   "src": "Emigrate Lawyers",
+   "link": "https://emigratelawyers.com.au/blog/australian-immigration-updates-2026/"
+  },
+  {
+   "cat": "移民",
+   "t": "打工度假签证：3 月 1 日起须先获邀请",
+   "s": "417/462 二签、三签改为先登记后邀请，3 月 1 日起须获邀请才能递交，二签所需工作天数增至 120 天。",
+   "src": "Emigrate Lawyers",
+   "link": "https://emigratelawyers.com.au/blog/australian-immigration-updates-2026/"
+  },
+  {
+   "cat": "移民",
+   "t": "2006 年内阁文件：当年的移民改革影响至今",
+   "s": "The Conversation 解读刚解密的 2006 年内阁文件，涉及养老金减税、移民和媒体政策的变化。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/cabinet-papers-2006-the-super-tax-cuts-migration-changes-and-media-shake-ups-that-shaped-the-next-two-decades-296047"
+  },
+  {
+   "cat": "中澳",
+   "t": "直接从中国买家具：便宜但售后难",
+   "s": "越来越多澳洲人从中国工厂定制家具，价格低、可定制，但沟通和售后有时很费劲。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080"
+  },
+  {
+   "cat": "中澳",
+   "t": "习近平新年讲话谈统一，台湾呼吁维持现状",
+   "s": "中国国家主席在新年讲话中提到和平统一，台湾地区领导人随后呼吁和平、维持现状。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894"
+  },
+  {
+   "cat": "中澳",
+   "t": "美禄为何在东南亚家喻户晓",
+   "s": "这款澳洲国民饮品在东南亚部分地区随处可见，文章回顾它如何打开当地市场。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832"
+  },
+  {
+   "cat": "生活",
+   "t": "mycar、Peter Alexander、Smiggle 客户数据被盗",
+   "s": "mycar 称网上预约保养的客户部分信用卡信息可能外泄，另两家零售商也发生数据泄露。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748"
+  },
+  {
+   "cat": "生活",
+   "t": "心理健康求助人数创新高，重症需求仍有缺口",
+   "s": "焦虑和抑郁患者获得的支持创纪录，但复杂精神疾病患者的服务仍严重不足。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846"
+  },
+  {
+   "cat": "生活",
+   "t": "大部分地区禁烟花，为何仍有人丧命",
+   "s": "昆州一名男子跨年夜疑因自制烟花爆炸身亡，警方正在调查。",
+   "src": "卫报澳洲",
+   "link": "https://www.theguardian.com/australia-news/2027/jan/01/queensland-police-investigating-if-homemade-firework-killed-man-in-new-years-eve-explosion"
+  },
+  {
+   "cat": "生活",
+   "t": "珀斯将迎今夏最热一天，预报 42 度",
+   "s": "西澳北部热浪持续，珀斯明天预报最高 42°C。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594"
+  },
+  {
+   "cat": "生活",
+   "t": "北领地和昆州有热带低压，或发展为气旋",
+   "s": "气象局预报热带低压将给北领地东北部带来强降雨和雷暴，有中等机会形成气旋。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724"
+  },
+  {
+   "cat": "生活",
+   "t": "新州洪水导致污水入河，蚝场停采",
+   "s": "纽卡斯尔以北受淹水域担心粪便污染，蚝养殖场暂停采收。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456"
+  },
+  {
+   "cat": "生活",
+   "t": "西澳随机袭击致一女子死亡，嫌犯已落网",
+   "s": "西澳偏远公路上发生随机袭击，一死一重伤，37 岁嫌犯经大规模搜捕后被捕。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250"
+  },
+  {
+   "cat": "生活",
+   "t": "南澳医院事件致九名员工不适，警方介入",
+   "s": "Mount Barker 医院上月发生事件导致九名员工身体不适，卫生部门已把物品交警方化验。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440"
+  },
+  {
+   "cat": "生活",
+   "t": "南澳原住民男子羁押中死亡，州长称视频令人不安",
+   "s": "阿德莱德西区一名原住民男子在被捕后死亡，南澳州长表示逮捕视频令人不安。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲板球男女队确定参加 2028 洛杉矶奥运",
+   "s": "板球时隔一百多年重返奥运，澳洲男女队均获参赛资格。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078"
+  },
+  {
+   "cat": "生活",
+   "t": "德米纳尔布里斯班赛首轮对阵阿根廷选手",
+   "s": "德米纳尔将在布里斯班国际赛迎来新赛季首战，为澳网热身。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442"
+  },
+  {
+   "cat": "生活",
+   "t": "2027 年澳洲大事小测验",
+   "s": "今年澳洲将主办哪项世界杯？哪些大牌乐队来巡演？ABC 出题考考你。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320"
+  },
+  {
+   "cat": "生活",
+   "t": "医生能告诉你还能活多久吗？AI 或许可以",
+   "s": "研究者探讨 AI 将来预测寿命的可能性和带来的问题。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/how-long-will-i-live-doc-ai-may-one-day-tell-you-291453"
+  },
+  {
+   "cat": "生活",
+   "t": "澳洲第一个丛林大盗是黑人囚犯",
+   "s": "比 Ned Kelly 早近百年的 John Caesar 鲜为人知，文章分析其中原因。",
+   "src": "The Conversation",
+   "link": "https://theconversation.com/australias-first-bushranger-was-a-black-convict-why-isnt-he-part-of-the-legend-288395"
+  },
+  {
+   "cat": "生活",
+   "t": "前部长质疑 9·11 事件言论引批评",
+   "s": "前联邦部长 Nick Minchin 对五角大楼遇袭提出质疑，遇难者家属称其言论荒谬、冒犯。",
+   "src": "ABC 新闻",
+   "link": "https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194"
+  }
+ ]
+}
