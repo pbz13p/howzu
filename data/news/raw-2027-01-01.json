@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-31T20:30:17.815606+00:00",
+"fetched": "2027-01-01T00:15:42.854259+00:00",
 "log": [
 "ABC 新闻: 25",
 "ABC 新闻: 25",
@@ -16,7 +16,143 @@
 "items": [
 {
 "src": "ABC 新闻",
+"title": "Community garden digs deep to ease cost-of-living pressures",
+"link": "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924",
+"when": "2027-01-01T00:01:53+00:00",
+"desc": "At this community garden in WA, every carrot volunteers pull from the ground will end up on the plate of someone who needs it",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "1996 cabinet records show NT grappling with same issues as today",
+"link": "https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134",
+"when": "2026-12-31T23:18:27+00:00",
+"desc": "Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.",
+"cat": "地产"
+},
+{
+"src": "ABC 新闻",
+"title": "This year, what if I decide not to improve myself?",
+"link": "https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512",
+"when": "2026-12-31T23:00:00+00:00",
+"desc": "While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Ukraine says three people killed during new year truce with Russia",
+"link": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+"when": "2026-12-31T22:40:07+00:00",
+"desc": "Russia and Ukraine accuse each other of breaking their new year truce as another prisoner-of-war swap sees 700 people returned to their homelands.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Woman makes history as first Yolŋu mental health first aid instructor",
+"link": "https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732",
+"when": "2026-12-31T21:53:31+00:00",
+"desc": "As the Northern Territory grapples with high mental illness and suicide rates, the East Arnhem region is embracing Yolŋu-led solutions.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Spirit overcomes injury to clinch WNBL thriller against Fire",
+"link": "https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190",
+"when": "2026-12-31T21:34:51+00:00",
+"desc": "The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "After grim 2026, SA road safety advocates call for strategy rethink",
+"link": "https://www.abc.net.au/news/2027-01-01/calls-for-road-safety-reset-after-2026-worst-road-deaths/107545490",
+"when": "2026-12-31T21:31:44+00:00",
+"desc": "Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a \"reset\" in road safety strategy.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Baz's workday in paradise is over by 10am, but he never gets a day off",
+"link": "https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836",
+"when": "2026-12-31T21:20:37+00:00",
+"desc": "Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Musicians lament 'obscenely unfair' AI training amid venue closures",
+"link": "https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536",
+"when": "2026-12-31T21:19:54+00:00",
+"desc": "Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Cooler change on the way for south-east Queensland",
+"link": "https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120",
+"when": "2026-12-31T21:17:35+00:00",
+"desc": "Temperatures are set to ease across south-east Queensland this weekend after a sweltering New Year's Day, while the state's north braces for potentially heavy rainfall from two tropical lows.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'Resurgence of interest' in group activities helping to curb phone addiction",
+"link": "https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156",
+"when": "2026-12-31T21:14:39+00:00",
+"desc": "Looking to escape addictive social media algorithms, Australians are increasingly ditching their screens and embracing in-person hobbies like crafts and sports to foster more meaningful connections in",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "What these unsealed 1996 documents reveal about Queensland",
+"link": "https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388",
+"when": "2026-12-31T21:14:00+00:00",
+"desc": "The cabinet documents were originally sealed in 1996. Today, they shed light on the decision-making processes of the Borbidge government.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "E-tagging for sheep and goats among changes in agriculture in 2027",
+"link": "https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692",
+"when": "2026-12-31T21:00:17+00:00",
+"desc": "Electronic tagging of all sheep and goats nationwide comes into effect today, as well as new targets for foreign investment.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Bushfire burning near Tasmanian hike contained, track to reopen",
+"link": "https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932",
+"when": "2026-12-31T20:48:53+00:00",
+"desc": "A bushfire sparked by a band of dry lightning in the state's remote south-west has been contained, allowing a multi-day hiking track to be reopened to new walkers.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "'I've never been able to buy a toy': Cuban mother despairs for kids' future",
+"link": "https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042",
+"when": "2026-12-31T20:47:18+00:00",
+"desc": "In Cuba's capital, Havana, radiographer Susana Morúa is filled with despair when she thinks about the future for her three-year-old twins.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Taipans coach to face NBL probe after expletive-laden tirade at referee",
+"link": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
+"when": "2026-12-31T20:41:23+00:00",
+"desc": "Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
 "title": "The world welcomes in 2027 with fireworks and celebrations",
+"link": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+"when": "2026-12-31T20:26:05+00:00",
+"desc": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Landmarks light up around the world to welcome 2027",
 "link": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
 "when": "2026-12-31T20:26:05+00:00",
 "desc": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.",
@@ -56,10 +192,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Base jumper successfully alters will by video day before dying",
+"title": "Base jumper who suffered catastrophic injuries used video to change will",
 "link": "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140",
 "when": "2026-12-31T19:11:55+00:00",
-"desc": "South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries which rendered him a quadriplegic.",
+"desc": "South Australia's Supreme Court has found that a man involved in a base jumping accident overseas successfully altered his will a day before he died from injuries that rendered him a quadriplegic.",
 "cat": "澳洲"
 },
 {
@@ -160,14 +296,6 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader",
-"link": "https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742",
-"when": "2026-12-31T18:30:00+00:00",
-"desc": "Mark the new year with a crack at 2027's first Friday news quiz!",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
 "title": "Australia's 'native cat' needs more appreciation — and territory",
 "link": "https://www.abc.net.au/news/science/2027-01-01/what-you-should-know-about-australias-quoll/107418360",
 "when": "2026-12-31T18:30:00+00:00",
@@ -176,35 +304,19 @@
 },
 {
 "src": "ABC 新闻",
-"title": "Murder file of Melbourne gangland figure released",
+"title": "A key figure in Melbourne's early mafia days stabbed a good Samaritan to death",
 "link": "https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032",
 "when": "2026-12-31T18:18:36+00:00",
-"desc": "Michele Scriva was a key figure in the early days of Melbourne's mafia, but the murder that saw him sentenced to death had no links to the criminal underworld.",
-"cat": "墨尔本"
+"desc": "After migrating to Australia in 1937, Michele Scriva became involved with the mafia. But the murder that saw him sentenced to death had no links to the criminal underworld.",
+"cat": "移民"
 },
 {
 "src": "ABC 新闻",
-"title": "Childhood dementia among conditions causing kids to lose skills they once had",
+"title": "Experts push for greater awareness around childhood developmental regression",
 "link": "https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052",
 "when": "2026-12-31T18:07:26+00:00",
 "desc": "Hux's parents Liska and Kel Bendon soon learned their son was experiencing what is known as developmental regression, estimated to affect at least one child a day in Australia.",
 "cat": "地产"
-},
-{
-"src": "ABC 新闻",
-"title": "Four tips to win a pay rise this year — including using AI to help you",
-"link": "https://www.abc.net.au/news/2027-01-01/how-to-get-a-pay-rise-in-2027/107531476",
-"when": "2026-12-31T18:00:00+00:00",
-"desc": "Whether it's AI bots coming to steal your job or the growing queue of jobless Australians, employees have more than a few reasons to feel a bit nervous entering into pay negotiations this year.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Popovic named coach of South Korean club after Socceroos exit",
-"link": "https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838",
-"when": "2026-12-31T16:43:02+00:00",
-"desc": "Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.",
-"cat": "澳洲"
 },
 {
 "src": "ABC 新闻",
@@ -213,14 +325,6 @@
 "when": "2026-12-31T14:10:15+00:00",
 "desc": "It's budget night in 2006, and a bombshell is coming. Even the finance minister is in the dark.",
 "cat": "生活"
-},
-{
-"src": "ABC 新闻",
-"title": "Howard cabinet minister Minchin questions 9/11 Pentagon terror attack",
-"link": "https://www.abc.net.au/news/2027-01-01/nick-minchin-questions-september-11-pentagon-attack/107511332",
-"when": "2026-12-31T13:56:57+00:00",
-"desc": "Nick Minchin, a former Australian consul-general in New York, uses a speech marking the latest release of cabinet papers to air his doubts about the \"alleged\" Flight 77 crash into the Pentagon during ",
-"cat": "澳洲"
 },
 {
 "src": "ABC 新闻",
@@ -236,14 +340,6 @@
 "link": "https://www.theguardian.com/environment/2026/dec/31/challenging-states-datacentres-fossil-fuel-offenders-climate-court-wins-2026",
 "when": "2026-12-31T13:30:45+00:00",
 "desc": "With Cop31 stalled, legal action is proving more effective in holding polluters to account The Cop31 climate talks in Antalya collapsed in November after an impasse over the mention of fossil fuels. B",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "How Australia celebrated New Year's Eve and welcomed 2027",
-"link": "https://www.abc.net.au/news/2027-01-01/how-australia-celebrated-nye-2027/107527760",
-"when": "2026-12-31T13:17:55+00:00",
-"desc": "From backyard parties to quiet nights reflecting, here are some of the unique ways Australians rang in the new year and the aspirations they hope will shape 2027.",
 "cat": "澳洲"
 },
 {
@@ -280,34 +376,10 @@
 },
 {
 "src": "ABC 新闻",
-"title": "US rapper Future accused of raping ex-girlfriend",
-"link": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552",
-"when": "2026-12-31T09:14:11+00:00",
-"desc": "US rapper Future is accused of raping and assaulting an ex-girlfriend over several years, including when she was pregnant with his child.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "At least 65 feared dead after avalanche hits Indian Kashmir valley",
+"title": "Dozens dead after avalanche hits Indian Kashmir Valley",
 "link": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
 "when": "2026-12-31T08:38:58+00:00",
 "desc": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Aussie coach addresses Smith's retirement speculation",
-"link": "https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836",
-"when": "2026-12-31T07:33:59+00:00",
-"desc": "Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.",
-"cat": "澳洲"
-},
-{
-"src": "ABC 新闻",
-"title": "Tributes for revered restaurateur who gave SA a taste of Vietnam",
-"link": "https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462",
-"when": "2026-12-31T07:09:20+00:00",
-"desc": "A restaurateur who arrived in Australia as a refugee \"with nothing but the clothes on his back\" is being remembered for helping introduce Vietnamese culture and cuisine to Adelaide, following his deat",
 "cat": "澳洲"
 },
 {
@@ -325,14 +397,6 @@
 "when": "2026-12-31T06:51:37+00:00",
 "desc": "The US president, Donald Trump, has signed legislation banning the import and sale of Chinese cars for 15 years.",
 "cat": "中澳"
-},
-{
-"src": "ABC 新闻",
-"title": "Shepparton's push to immortalise hometown hero Jarman Impey",
-"link": "https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172",
-"when": "2026-12-31T03:52:46+00:00",
-"desc": "Before an AFL preliminary final with the Hawthorn Football Club in 2026, and an All-Australian blazer, Jarman Impey was a talented footballer, winning a dual premiership with his boyhood club. Now his",
-"cat": "澳洲"
 },
 {
 "src": "ABC 新闻",
@@ -405,22 +469,6 @@
 "when": "2026-12-30T18:38:18+00:00",
 "desc": "What happens when misinformation taints AI in our clinics, hospitals and medical training?",
 "cat": "生活"
-},
-{
-"src": "ABC 新闻",
-"title": "Older people sharper than their parents with 'aging postponed by a decade'",
-"link": "https://www.abc.net.au/news/health/2026-12-31/aging-retirement-memory-brain-better-than-previous-generations/107501056",
-"when": "2026-12-30T18:00:00+00:00",
-"desc": "A recent study suggests people entering old age now have better memory than their parents. We asked experts about how to prepare your mind and body for retirement.",
-"cat": "地产"
-},
-{
-"src": "ABC 新闻",
-"title": "Child abuse victim-survivors 'appalled' after religious group granted $6m",
-"link": "https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608",
-"when": "2026-12-30T18:00:00+00:00",
-"desc": "Child sexual abuse survivors have been left \"appalled\" after a religious group was tapped to run an anonymous service for those concerned about their own sexual thoughts about children.",
-"cat": "澳洲"
 },
 {
 "src": "卫报澳洲",
