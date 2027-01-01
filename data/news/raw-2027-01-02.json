@@ -1,0 +1,370 @@
+{
+"fetched": "2027-01-01T20:30:03.222834+00:00",
+"log": [
+"ABC 新闻: 25",
+"ABC 新闻: 20",
+"SBS 新闻: 0",
+"SBS 中文: 失败 HTTPError",
+"卫报澳洲: 10",
+"The Conversation: 6",
+"澳联储 RBA: 0",
+"Domain 新闻: 失败 HTTPError",
+"realestate 新闻: 失败 HTTPError",
+"维州州长新闻稿: 失败 HTTPError",
+"移民局新闻: 失败 HTTPError"
+],
+"items": [
+{
+"src": "ABC 新闻",
+"title": "Sewage discharge in flooded waterways stops oyster harvesting",
+"link": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+"when": "2027-01-01T20:03:31+00:00",
+"desc": "Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "History of cinemas and theatres spared by 'demolition spree' unearthed",
+"link": "https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534",
+"when": "2027-01-01T20:02:25+00:00",
+"desc": "Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Luciana Arrighi obituary",
+"link": "https://www.theguardian.com/film/2027/jan/01/luciana-arrighi-obituary",
+"when": "2027-01-01T19:58:29+00:00",
+"desc": "Production designer behind the lavish and historically accurate film adaptations of Howards End and Remains of the Day The production designer Luciana Arrighi, who has died aged 85, worked on film and",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Heat goes top of BBL as Hobart suffers injury blow",
+"link": "https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974",
+"when": "2027-01-01T19:51:52+00:00",
+"desc": "Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Marco Rubio wanted to take Cuba long before Trump became president",
+"link": "https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574",
+"when": "2027-01-01T18:49:16+00:00",
+"desc": "Marco Rubio dreams of regime change in Cuba but it might derail his presidential bid.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Attacks against Palestinians in Israel raise safety fears",
+"link": "https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290",
+"when": "2027-01-01T18:48:09+00:00",
+"desc": "A spate of violence targeting Palestinians in Israel has left some fearing for their safety.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "The TV episode that had Dr Karl down on his knee",
+"link": "https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840",
+"when": "2027-01-01T18:30:00+00:00",
+"desc": "From going behind the scenes on a cruise ship to wielding a fire hose solo, Dr Karl shares what he learnt on his new How Things Work series and what he'd like to explore next.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "At a gritty Melbourne pub, Georgian folk music has found an unlikely home",
+"link": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052",
+"when": "2027-01-01T18:30:00+00:00",
+"desc": "The sounds of Europe emanate from a working class Australian pub every Tuesday, as locals use foreign rhythms and harmony to escape the chaos of daily life.",
+"cat": "墨尔本"
+},
+{
+"src": "ABC 新闻",
+"title": "How did Milo become a household name in South-East Asia?",
+"link": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832",
+"when": "2027-01-01T18:30:00+00:00",
+"desc": "It's a source of national pride in Australia, but Milo is ubiquitous in parts South-East Asia.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "World Cup, new films and big birthdays: can you ace our 2027 quiz?",
+"link": "https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320",
+"when": "2027-01-01T18:30:00+00:00",
+"desc": "Australia is hosting which World Cup in October and November? And which big-name bands are due to tour?",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Mental health presentations hit record highs, but complex needs unmet",
+"link": "https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846",
+"when": "2027-01-01T18:00:00+00:00",
+"desc": "Australians with anxiety and depression are getting record-high supports, but huge gap remains for complex mental illness.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "'Like pulling teeth': The reality of buying furniture direct from China",
+"link": "https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080",
+"when": "2027-01-01T18:00:00+00:00",
+"desc": "It is cheap, customisable, and made thousands of kilometres away. Are there any drawbacks for Australians turning to China to furnish their homes?",
+"cat": "中澳"
+},
+{
+"src": "ABC 新闻",
+"title": "Taiwan urges peace as Xi pushes reunification in New Year address",
+"link": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+"when": "2027-01-01T15:48:22+00:00",
+"desc": "Taiwan president's plea to maintain the status quo comes after Chinese President Xi Jinping called for peaceful reunification and for Taiwanese people to join the cause.",
+"cat": "中澳"
+},
+{
+"src": "卫报澳洲",
+"title": "London offers ‘message of togetherness’ as world welcomes in new year",
+"link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+"when": "2027-01-01T14:59:01+00:00",
+"desc": "Sadiq Khan offers apparent riposte to city’s critics in display that included ‘critical warning’ from David Attenborough London’s annual new year fireworks display were intended to be a “powerful mess",
+"cat": "地产"
+},
+{
+"src": "卫报澳洲",
+"title": "‘People said we couldn’t do this show with a huntaway’: meet the new breed coming to ABC’s Muster Dogs",
+"link": "https://www.theguardian.com/tv-and-radio/2027/jan/02/abc-muster-dogs-new-breed-huntaway",
+"when": "2027-01-01T14:00:24+00:00",
+"desc": "They may be less well-known than kelpies or border collies, but the fast-growing New Zealand breed has a mighty bark and ‘their work ethic is unreal’ Get our weekend culture and lifestyle email Big do",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Pauline Hanson has released an AI-generated story of her life. What does it say about One Nation’s pitch to voters?",
+"link": "https://www.theguardian.com/australia-news/2027/jan/02/pauline-hanson-has-released-an-ai-generated-story-of-her-life-what-does-it-say-about-one-nations-pitch-to-voters-ntwnfb",
+"when": "2027-01-01T14:00:23+00:00",
+"desc": "The Quiet One shows an idealised vision of Hanson’s rise as a champion of neglected battlers, softening the aggressive side of her policies and rhetoric The woman with distinctive red hair has her bac",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
+"when": "2027-01-01T10:56:01+00:00",
+"desc": "Western Australian police are searching for Tristan Lemuel Archer, 37, in the Wagin and Dumbleyung area south of Perth Get our breaking news email , free app or daily news podcast A major manhunt is u",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Woman and child among 18 killed in Gaza strikes, officials say",
+"link": "https://www.abc.net.au/news/2027-01-01/fresh-strikes-in-gaza-city-12-killed/107550508",
+"when": "2027-01-01T09:58:48+00:00",
+"desc": "Near-daily Israeli attacks in Gaza have continued ​since Israeli Prime Minister Gadi Eisenkot took office on December 10.",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Fireworks are banned across most of Australia most of the time. So why are people still dying?",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/queensland-police-investigating-if-homemade-firework-killed-man-in-new-years-eve-explosion",
+"when": "2027-01-01T08:51:44+00:00",
+"desc": "Man dies in Queensland on New Year’s Eve after what is believed to be homemade firework exploded Get our breaking news email , free app or daily news podcast As Australia prepared to count down to 202",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference",
+"link": "https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476",
+"when": "2027-01-01T08:50:55+00:00",
+"desc": "Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as \"extraordinary\" and his leadership \"terrific\".",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Police investigate hospital 'incident' that left nine staff members unwell",
+"link": "https://www.abc.net.au/news/2027-01-01/mount-barker-hospital-incident-staff-ill/107550440",
+"when": "2027-01-01T08:30:58+00:00",
+"desc": "SA Health says it has supplied items to police for forensic testing after an incident at Mount Barker Hospital last month left nine staff members unwell.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Carlton legend Rod Ashman dies aged 72",
+"link": "https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460",
+"when": "2027-01-01T08:29:13+00:00",
+"desc": "Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Alex de Minaur begins 2027 against Argentine in Brisbane",
+"link": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442",
+"when": "2027-01-01T08:20:50+00:00",
+"desc": "Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "India's heaviest snowfall in decades claims 72 lives in Kashmir",
+"link": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
+"when": "2027-01-01T07:47:51+00:00",
+"desc": "At least 72 people have been killed by a massive avalanche in a remote village in Indian-administered Kashmir, after \"too much snow\" fell.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "One dead, three serious after Great Ocean Road crash",
+"link": "https://www.abc.net.au/news/2027-01-01/vic-fatal-truck-car-crash-great-ocean-road/107550398",
+"when": "2027-01-01T07:47:44+00:00",
+"desc": "A car and truck collided on the tourist road on New Year's afternoon.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Former MP's 9/11 comments labelled 'absurd and offensive'",
+"link": "https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194",
+"when": "2027-01-01T06:53:26+00:00",
+"desc": "Nick Minchin, a former finance minister and the former Australian consul-general in New York, has questioned whether American Airlines flight 77 flew into the Pentagon on September 11.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Man arrested after woman killed and another seriously injured in random WA attack",
+"link": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250",
+"when": "2027-01-01T05:49:12+00:00",
+"desc": "Tristan Archer, 37, was taken into custody in the Darkan area after a major manhunt in WA over a random attack on a remote road that left one woman dead and another seriously injured.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Man killed by suspected homemade firework on NYE",
+"link": "https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770",
+"when": "2027-01-01T04:43:53+00:00",
+"desc": "Police are investigating whether homemade fireworks caused the man's death.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Perth set to swelter through 42C on hottest summer day",
+"link": "https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594",
+"when": "2027-01-01T04:42:15+00:00",
+"desc": "Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Aussie cricketers confirm spot in LA 2028 Olympic Games",
+"link": "https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078",
+"when": "2027-01-01T04:36:02+00:00",
+"desc": "There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it con",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Death-in-custody arrest footage 'confronting', SA premier says",
+"link": "https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548",
+"when": "2027-01-01T04:25:17+00:00",
+"desc": "Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as \"confronting\", with Peter Malinauskas saying the incident has to ",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Tropical low developing with heavy rainfall forecast for NT, Qld",
+"link": "https://www.abc.net.au/news/2027-01-01/nt-bom-tropical-low-moderate-chance-cyclone/107549724",
+"when": "2027-01-01T04:05:45+00:00",
+"desc": "The BOM forecasts a tropical low will bring heavy rainfall and storms to the NT's north east Arnhem Land region, with a moderate chance the weather system will develop into a cyclone on Sunday.",
+"cat": "生活"
+},
+{
+"src": "ABC 新闻",
+"title": "Data stolen as cyber breaches impact mycar, Peter Alexander and Smiggle",
+"link": "https://www.abc.net.au/news/2027-01-01/smiggle-peter-alexander-hacks-customer-data-taken/107549748",
+"when": "2027-01-01T04:01:08+00:00",
+"desc": "mycar says partial credit card information for customers who booked services online may have been accessed, while Peter Alexander and Smiggle say the breach of their systems was limited to names, emai",
+"cat": "澳洲"
+},
+{
+"src": "ABC 新闻",
+"title": "Victorian authorities to investigate Jarman Impey's death on Murray River",
+"link": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
+"when": "2027-01-01T00:10:05+00:00",
+"desc": "The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.",
+"cat": "墨尔本"
+},
+{
+"src": "The Conversation",
+"title": "Meet Kelvin – the thousand-kilometre wave you’ve never heard of",
+"link": "https://theconversation.com/meet-kelvin-the-thousand-kilometre-wave-youve-never-heard-of-298362",
+"when": "2026-12-31T19:10:12+00:00",
+"desc": "With one of the strongest El Niños on record expected this summer, Kelvin waves are already making headlines.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Australia’s first bushranger was a Black convict. Why isn’t he part of the legend?",
+"link": "https://theconversation.com/australias-first-bushranger-was-a-black-convict-why-isnt-he-part-of-the-legend-288395",
+"when": "2026-12-31T19:09:51+00:00",
+"desc": "Almost a century before Ned Kelly came John “Black” Caesar. There are two main reasons why the latter’s story isn’t as well known.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "What is time? A philosopher explains",
+"link": "https://theconversation.com/what-is-time-a-philosopher-explains-296145",
+"when": "2026-12-31T19:09:32+00:00",
+"desc": "First, you need to understand how a rock can be a hammer.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "New year, new business? Why 2027’s best opportunity might be saving a local venture",
+"link": "https://theconversation.com/new-year-new-business-why-2027s-best-opportunity-might-be-saving-a-local-venture-298355",
+"when": "2026-12-31T19:09:13+00:00",
+"desc": "With thousands of Kiwi business owners nearing retirement, taking over an established firm could be 2027’s smartest route into entrepreneurship.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "How long will I live, doc? AI may one day tell you",
+"link": "https://theconversation.com/how-long-will-i-live-doc-ai-may-one-day-tell-you-291453",
+"when": "2026-12-31T19:08:52+00:00",
+"desc": "It might sound macabre, but AI might one day tell us when we’ll die.",
+"cat": "澳洲"
+},
+{
+"src": "The Conversation",
+"title": "Cabinet papers 2006: the super tax cuts, migration changes and media shake-ups that shaped the next two decades",
+"link": "https://theconversation.com/cabinet-papers-2006-the-super-tax-cuts-migration-changes-and-media-shake-ups-that-shaped-the-next-two-decades-296047",
+"when": "2026-12-31T19:08:27+00:00",
+"desc": "In 2006, the Howard government made changes to superannuation that Australia is still paying for today.",
+"cat": "移民"
+},
+{
+"src": "卫报澳洲",
+"title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+"when": "2026-12-31T13:05:52+00:00",
+"desc": "Despite assessing likelihood of an airborne terrorist attack on Melbourne as low, government warned its consequences could be catastrophic Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, say",
+"cat": "墨尔本"
+},
+{
+"src": "卫报澳洲",
+"title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+"link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
+"when": "2026-12-31T13:05:51+00:00",
+"desc": "Former Liberal minister says he is not a conspiracy theorist, but promotes false claim no wreckage was found and says suggestion it was an inside job is an ‘interesting question’ Cabinet papers: Austr",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+"when": "2026-12-31T13:05:51+00:00",
+"desc": "Cabinet papers reveal Howard government lobbied the UN for Australia to lead military and policing operations during political crisis, despite opposition from Timor-Leste leaders Cabinet papers: Nick ",
+"cat": "澳洲"
+},
+{
+"src": "卫报澳洲",
+"title": "Revelation of John Howard-Peter Costello leadership ‘deal’ sparked huge cabinet row in 2006, former minister says",
+"link": "https://www.theguardian.com/australia-news/2027/jan/01/revelation-of-john-howard-peter-costello-leadership-deal-sparked-huge-cabinet-row-in-2006-former-minister-says",
+"when": "2026-12-31T13:05:50+00:00",
+"desc": "Speaking at the release of the cabinet papers, Nick Minchin says he was furious with the PM and treasurer for not discussing the leaks Cabinet papers: Nick Minchin casts doubt on 9/11 attacks, saying ",
+"cat": "澳洲"
+}
+]
+}
