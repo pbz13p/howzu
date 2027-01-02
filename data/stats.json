@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "window": "近 30 天（需求热度近 60 天）",
- "views30": 479,
+ "views30": 525,
  "enquiries30": 0,
  "conversionPct": 0,
- "mobilePct": 65,
+ "mobilePct": 58,
  "viewChannels": [
   [
    "直接",
-   414
+   460
   ],
   [
    "站内跳转",
@@ -19,11 +19,11 @@
    20
   ]
  ],
- "entries30": 450,
+ "entries30": 496,
  "entryChannels": [
   [
    "直接",
-   414
+   460
   ],
   [
    "Google",
@@ -55,8 +55,8 @@
  "liveOwn": 4,
  "livePublic": 0,
  "studyAbroad": {
-  "views": 18,
-  "inspectOpen": 3,
+  "views": 19,
+  "inspectOpen": 4,
   "inspectStart": 0,
   "inspectBook": 0,
   "enquiries": 0,
@@ -64,7 +64,7 @@
   "channels": [
    [
     "直接",
-    13
+    14
    ],
    [
     "Google",
@@ -77,7 +77,7 @@
   ]
  },
  "building": {
-  "views": 43,
+  "views": 52,
   "enquiries": 0,
   "subs": 0
  },
@@ -87,18 +87,18 @@
   "enquiries": 0
  },
  "last7": {
-  "views": 205,
-  "entries": 202,
+  "views": 264,
+  "entries": 261,
   "enquiries": 0,
   "forms": 0,
-  "studyAbroad": 6
+  "studyAbroad": 7
  },
  "prev7": {
-  "views": 83,
-  "entries": 67,
+  "views": 84,
+  "entries": 74,
   "enquiries": 0,
   "forms": 0,
-  "studyAbroad": 3
+  "studyAbroad": 1
  },
  "demand60": {
   "total": 0,
